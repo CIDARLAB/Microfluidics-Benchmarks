@@ -2,8 +2,10 @@ DEVICE device5
 
 # Transcribed from device5.jpg (blue = FLOW, pink = CONTROL).
 # Two inlets (left) converge into a central chamber. The chamber exits right to
-# port_out1 and from its bottom to a T-node that splits to port_out2 (right)
-# and port_out3 (down).
+# port_out1 and from its bottom to a T-node that continues to port_out2 (right)
+# and drops into chamber_det (down): the small dead-end detection chamber where
+# Magchains are collected (Xiong et al., Nat Commun 2018, Fig. 1a/1b). It is a
+# chamber, not a punched port: the unit has four fluid ports.
 # Control: Cport_0 is one shared line that drives both inlet valves AND the
 # right-outlet valve. Cport_1 drives the bottom-outlet valve.
 
@@ -14,7 +16,7 @@ PORT port_in1 componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
 PORT port_in2 componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
 PORT port_out1 componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
 PORT port_out2 componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
-PORT port_out3 componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
+REACTION CHAMBER chamber_det componentSpacing=1000.0 width=1000.0 length=1000.0 height=250.0 cornerRadius=500.0 rotation=0.0 mirrorByX=0.0 mirrorByY=0.0 ;
 NODE node_1 componentSpacing=0.0 height=100.0 radius=0.0 ;
 
 CHANNEL channel_1 from port_in1 1 to chamber_1 4 RoundedChannel=1 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 channelWidth=600 width=600  ;
@@ -22,7 +24,7 @@ CHANNEL channel_2 from port_in2 1 to chamber_1 4 RoundedChannel=1 length=1000.0 
 CHANNEL channel_3 from chamber_1 2 to port_out1 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 channelWidth=600 width=600  ;
 CHANNEL channel_4 from chamber_1 3 to node_1 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 channelWidth=600 width=600  ;
 CHANNEL channel_5 from node_1 1 to port_out2 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 channelWidth=600 width=600  ;
-CHANNEL channel_6 from node_1 1 to port_out3 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 channelWidth=600 width=600  ;
+CHANNEL channel_6 from node_1 1 to chamber_det 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 channelWidth=600 width=600  ;
 
 END LAYER
 

@@ -3,7 +3,13 @@ DEVICE device7
 # Transcribed from device7.png (blue = FLOW, pink = CONTROL).
 # port_top -> mixer_A (top serpentine) -> mixer_B (right, vertical serpentine)
 #   -> long loop back to node_J0 (top centre).
-# node_J0 also connects to port_bot by two perimeter channels (left and right).
+# node_J0 is the picoliter droplet-generation junction: droplet-generation oil
+# reaches it from both sides along the left and right perimeter channels.
+# In the drawing both perimeter channels start at one oil port (port_bot), which
+# closes a loop in the flow layer (TREE-PLACE needs a forest). The oil inlet is
+# therefore split into two ports, port_bot_L and port_bot_R, one per perimeter
+# channel. In the experiment both ports are connected to the same external oil
+# syringe, which gives the same function as the single port.
 # A vertical trunk runs down from node_J0:
 #   valve_0 -> mixer_C -> node_1 -> node_2 -> node_3 -> node_4 -> node_5
 # Branches off the trunk:
@@ -18,7 +24,8 @@ DEVICE device7
 LAYER FLOW
 
 PORT port_top componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
-PORT port_bot componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
+PORT port_bot_L componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
+PORT port_bot_R componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
 PORT port_in_d componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
 PORT port_in_v componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
 PORT port_in_g componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
@@ -47,9 +54,9 @@ NODE node_J2 componentSpacing=0.0 height=100.0 radius=0.0 ;
 CHANNEL channel_1 from port_top 1 to mixer_A 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 channelWidth=600 width=600  ;
 CHANNEL channel_2 from mixer_A 2 to mixer_B 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 channelWidth=600 width=600  ;
 CHANNEL channel_3 from mixer_B 2 to node_J0 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 channelWidth=600 width=600  ;
-# Perimeter rectangle: node_J0 -> port_bot along both left and right sides
-CHANNEL channel_4 from node_J0 1 to port_bot 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 channelWidth=600 width=600  ;
-CHANNEL channel_5 from node_J0 1 to port_bot 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 channelWidth=600 width=600  ;
+# Perimeter: oil from port_bot_L (left) and port_bot_R (right) to the junction node_J0
+CHANNEL channel_4 from port_bot_L 1 to node_J0 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 channelWidth=600 width=600  ;
+CHANNEL channel_5 from port_bot_R 1 to node_J0 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 channelWidth=600 width=600  ;
 
 # Trunk
 CHANNEL channel_6 from node_J0 1 to mixer_C 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 channelWidth=600 width=600  ;
