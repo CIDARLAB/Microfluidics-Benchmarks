@@ -3,57 +3,6 @@
     "IsPlacedAndRouted": true,
     "components": [
         {
-            "name": "diycomponent_1",
-            "id": "diycomponent_1",
-            "entity": "DIYCOMPONENT",
-            "layers": [
-                "0"
-            ],
-            "params": {
-                "position": [
-                    16300.0,
-                    16300.0
-                ],
-                "componentSpacing": 2000.0,
-                "length": 10000.0,
-                "width": 10000.0,
-                "depth": 2000.0,
-                "cornerRadius": 200.0,
-                "rotation": 0,
-                "mirrorByX": 1,
-                "mirrorByY": 0.0,
-                "ID": "diycomponent_1"
-            },
-            "ports": [
-                {
-                    "x": 5000.0,
-                    "y": 0.0,
-                    "label": "1",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 10000.0,
-                    "y": 5000.0,
-                    "label": "2",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 5000.0,
-                    "y": 10000.0,
-                    "label": "3",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 0.0,
-                    "y": 5000.0,
-                    "label": "4",
-                    "layer": "FLOW"
-                }
-            ],
-            "x-span": 10000,
-            "y-span": 10000
-        },
-        {
             "name": "port_1",
             "id": "port_1",
             "entity": "PORT",
@@ -172,6 +121,57 @@
             ],
             "x-span": 2000,
             "y-span": 2000
+        },
+        {
+            "name": "diycomponent_1",
+            "id": "diycomponent_1",
+            "entity": "DIYCOMPONENT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "position": [
+                    16300.0,
+                    16300.0
+                ],
+                "componentSpacing": 2000.0,
+                "length": 10000.0,
+                "width": 10000.0,
+                "depth": 2000.0,
+                "cornerRadius": 200.0,
+                "mirrorByX": 1,
+                "mirrorByY": 0.0,
+                "ID": "diycomponent_1",
+                "rotation": 0
+            },
+            "ports": [
+                {
+                    "x": 5000.0,
+                    "y": 0.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 10000.0,
+                    "y": 5000.0,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 5000.0,
+                    "y": 10000.0,
+                    "label": "3",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 0.0,
+                    "y": 5000.0,
+                    "label": "4",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 10000,
+            "y-span": 10000
         }
     ],
     "connections": [
@@ -179,106 +179,11 @@
             "sinks": [
                 {
                     "component": "diycomponent_1",
-                    "port": "3"
+                    "port": "1"
                 }
             ],
             "name": "channel_1",
             "id": "channel_1",
-            "source": {
-                "component": "port_2",
-                "port": "1"
-            },
-            "params": {
-                "crossSection": 1,
-                "length": 1000.0,
-                "minChannelLength": 1000.0,
-                "connectionSpacing": 1000,
-                "channelWidth": 600,
-                "width": 600,
-                "start": [
-                    16300.0,
-                    26600.0
-                ],
-                "end": [
-                    16300.0,
-                    21300.0
-                ],
-                "wayPoints": [
-                    [
-                        16300.0,
-                        26600.0
-                    ],
-                    [
-                        16300.0,
-                        23600.0
-                    ],
-                    [
-                        16300.0,
-                        21300.0
-                    ]
-                ],
-                "segments": [
-                    [
-                        [
-                            16300.0,
-                            26600.0
-                        ],
-                        [
-                            16300.0,
-                            23600.0
-                        ]
-                    ],
-                    [
-                        [
-                            16300.0,
-                            23600.0
-                        ],
-                        [
-                            16300.0,
-                            21300.0
-                        ]
-                    ]
-                ],
-                "ID": "channel_1"
-            },
-            "layer": "0",
-            "paths": [
-                {
-                    "source": {
-                        "component": "port_2",
-                        "port": "1"
-                    },
-                    "sink": {
-                        "component": "diycomponent_1",
-                        "port": "3"
-                    },
-                    "wayPoints": [
-                        [
-                            16300.0,
-                            26600.0
-                        ],
-                        [
-                            16300.0,
-                            23600.0
-                        ],
-                        [
-                            16300.0,
-                            21300.0
-                        ]
-                    ]
-                }
-            ],
-            "entity": "ROUNDED CHANNEL"
-        },
-        {
-            "sinks": [
-                {
-                    "component": "diycomponent_1",
-                    "port": "1"
-                }
-            ],
-            "name": "channel_2",
-            "id": "channel_2",
             "source": {
                 "component": "port_1",
                 "port": "1"
@@ -334,7 +239,7 @@
                         ]
                     ]
                 ],
-                "ID": "channel_2"
+                "ID": "channel_1"
             },
             "layer": "0",
             "paths": [
@@ -359,6 +264,101 @@
                         [
                             16300.0,
                             11300.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "ROUNDED CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "diycomponent_1",
+                    "port": "3"
+                }
+            ],
+            "name": "channel_2",
+            "id": "channel_2",
+            "source": {
+                "component": "port_2",
+                "port": "1"
+            },
+            "params": {
+                "crossSection": 1,
+                "length": 1000.0,
+                "minChannelLength": 1000.0,
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "start": [
+                    16300.0,
+                    26600.0
+                ],
+                "end": [
+                    16300.0,
+                    21300.0
+                ],
+                "wayPoints": [
+                    [
+                        16300.0,
+                        26600.0
+                    ],
+                    [
+                        16300.0,
+                        23600.0
+                    ],
+                    [
+                        16300.0,
+                        21300.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            16300.0,
+                            26600.0
+                        ],
+                        [
+                            16300.0,
+                            23600.0
+                        ]
+                    ],
+                    [
+                        [
+                            16300.0,
+                            23600.0
+                        ],
+                        [
+                            16300.0,
+                            21300.0
+                        ]
+                    ]
+                ],
+                "ID": "channel_2"
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "port_2",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "diycomponent_1",
+                        "port": "3"
+                    },
+                    "wayPoints": [
+                        [
+                            16300.0,
+                            26600.0
+                        ],
+                        [
+                            16300.0,
+                            23600.0
+                        ],
+                        [
+                            16300.0,
+                            21300.0
                         ]
                     ]
                 }

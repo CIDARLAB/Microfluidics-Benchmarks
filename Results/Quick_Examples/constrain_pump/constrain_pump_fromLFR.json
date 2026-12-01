@@ -2,66 +2,6 @@
     "name": "constrain_pump",
     "components": [
         {
-            "name": "pump_1",
-            "id": "pump_1",
-            "entity": "PUMP",
-            "layers": [
-                "0"
-            ],
-            "params": {
-                "valveWidthY": 800.0,
-                "componentSpacing": 2000.0,
-                "rotation": 0.0,
-                "width": 1600.0,
-                "length": 800.0,
-                "spacing": 2000.0,
-                "flowChannelWidth": 600.0,
-                "mirrorByX": 0.0,
-                "mirrorByY": 0.0,
-                "valveWidthX": 1600.0,
-                "depth": 250.0,
-                "position": [
-                    -1,
-                    -1
-                ],
-                "ID": "pump_1"
-            },
-            "ports": [
-                {
-                    "x": 800,
-                    "y": 0,
-                    "label": "1",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 800,
-                    "y": 4800,
-                    "label": "2",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 800,
-                    "y": 400,
-                    "label": "3",
-                    "layer": "CONTROL"
-                },
-                {
-                    "x": 800,
-                    "y": 2400,
-                    "label": "4",
-                    "layer": "CONTROL"
-                },
-                {
-                    "x": 800,
-                    "y": 4400,
-                    "label": "5",
-                    "layer": "CONTROL"
-                }
-            ],
-            "x-span": 1600,
-            "y-span": 4800
-        },
-        {
             "name": "port_1",
             "id": "port_1",
             "entity": "PORT",
@@ -116,6 +56,65 @@
             ],
             "x-span": 2000,
             "y-span": 2000
+        },
+        {
+            "name": "pump_1",
+            "id": "pump_1",
+            "entity": "PUMP",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "valveWidthY": 800.0,
+                "componentSpacing": 2000.0,
+                "width": 1600.0,
+                "length": 800.0,
+                "spacing": 2000.0,
+                "flowChannelWidth": 600.0,
+                "mirrorByX": 0.0,
+                "mirrorByY": 0.0,
+                "valveWidthX": 1600.0,
+                "depth": 250.0,
+                "position": [
+                    -1,
+                    -1
+                ],
+                "ID": "pump_1"
+            },
+            "ports": [
+                {
+                    "x": 800,
+                    "y": 0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 800,
+                    "y": 4800,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 800,
+                    "y": 400,
+                    "label": "3",
+                    "layer": "CONTROL"
+                },
+                {
+                    "x": 800,
+                    "y": 2400,
+                    "label": "4",
+                    "layer": "CONTROL"
+                },
+                {
+                    "x": 800,
+                    "y": 4400,
+                    "label": "5",
+                    "layer": "CONTROL"
+                }
+            ],
+            "x-span": 1600,
+            "y-span": 4800
         },
         {
             "name": "cp1",
@@ -206,15 +205,15 @@
         {
             "sinks": [
                 {
-                    "component": "port_2",
+                    "component": "pump_1",
                     "port": "1"
                 }
             ],
             "name": "channel_1",
             "id": "channel_1",
             "source": {
-                "component": "pump_1",
-                "port": "2"
+                "component": "port_1",
+                "port": "1"
             },
             "params": {
                 "crossSection": 1,
@@ -259,15 +258,15 @@
         {
             "sinks": [
                 {
-                    "component": "pump_1",
+                    "component": "port_2",
                     "port": "1"
                 }
             ],
             "name": "channel_2",
             "id": "channel_2",
             "source": {
-                "component": "port_1",
-                "port": "1"
+                "component": "pump_1",
+                "port": "2"
             },
             "params": {
                 "crossSection": 1,

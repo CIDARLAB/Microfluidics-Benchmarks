@@ -192,12 +192,12 @@
                 "valveRadius": 1200,
                 "gap": 600,
                 "depth": 250,
-                "rotation": 0,
                 "position": [
                     8500.0,
                     14000.0
                 ],
-                "ID": "valve_0"
+                "ID": "valve_0",
+                "rotation": 0
             },
             "ports": [
                 {
@@ -268,12 +268,12 @@
                 "valveRadius": 1200,
                 "gap": 600,
                 "depth": 250,
-                "rotation": 0,
                 "position": [
                     16500.0,
                     14000.0
                 ],
-                "ID": "valve_1"
+                "ID": "valve_1",
+                "rotation": 0
             },
             "ports": [
                 {
@@ -344,12 +344,12 @@
                 "valveRadius": 1200,
                 "gap": 600,
                 "depth": 250,
-                "rotation": 0,
                 "position": [
                     24500.0,
                     14000.0
                 ],
-                "ID": "valve_2"
+                "ID": "valve_2",
+                "rotation": 0
             },
             "ports": [
                 {
@@ -420,12 +420,12 @@
                 "valveRadius": 1200,
                 "gap": 600,
                 "depth": 250,
-                "rotation": 0,
                 "position": [
                     32500.0,
                     14000.0
                 ],
-                "ID": "valve_3"
+                "ID": "valve_3",
+                "rotation": 0
             },
             "ports": [
                 {
@@ -467,119 +467,6 @@
             ],
             "name": "channel_1",
             "id": "channel_1",
-            "source": {
-                "component": "port_2",
-                "port": "1"
-            },
-            "params": {
-                "crossSection": 1,
-                "length": 1000.0,
-                "minChannelLength": 1000.0,
-                "connectionSpacing": 1000,
-                "channelWidth": 600,
-                "width": 600,
-                "start": [
-                    16500.0,
-                    19200.0
-                ],
-                "end": [
-                    20500.0,
-                    6000.0
-                ],
-                "wayPoints": [
-                    [
-                        16500.0,
-                        19200.0
-                    ],
-                    [
-                        16500.0,
-                        11500.0
-                    ],
-                    [
-                        20500.0,
-                        11500.0
-                    ],
-                    [
-                        20500.0,
-                        6000.0
-                    ]
-                ],
-                "segments": [
-                    [
-                        [
-                            16500.0,
-                            19200.0
-                        ],
-                        [
-                            16500.0,
-                            11500.0
-                        ]
-                    ],
-                    [
-                        [
-                            16500.0,
-                            11500.0
-                        ],
-                        [
-                            20500.0,
-                            11500.0
-                        ]
-                    ],
-                    [
-                        [
-                            20500.0,
-                            11500.0
-                        ],
-                        [
-                            20500.0,
-                            6000.0
-                        ]
-                    ]
-                ],
-                "ID": "channel_1"
-            },
-            "layer": "0",
-            "paths": [
-                {
-                    "source": {
-                        "component": "port_2",
-                        "port": "1"
-                    },
-                    "sink": {
-                        "component": "port_5",
-                        "port": "1"
-                    },
-                    "wayPoints": [
-                        [
-                            16500.0,
-                            19200.0
-                        ],
-                        [
-                            16500.0,
-                            11500.0
-                        ],
-                        [
-                            20500.0,
-                            11500.0
-                        ],
-                        [
-                            20500.0,
-                            6000.0
-                        ]
-                    ]
-                }
-            ],
-            "entity": "ROUNDED CHANNEL"
-        },
-        {
-            "sinks": [
-                {
-                    "component": "port_5",
-                    "port": "1"
-                }
-            ],
-            "name": "channel_2",
-            "id": "channel_2",
             "source": {
                 "component": "port_1",
                 "port": "1"
@@ -649,7 +536,7 @@
                         ]
                     ]
                 ],
-                "ID": "channel_2"
+                "ID": "channel_1"
             },
             "layer": "0",
             "paths": [
@@ -691,10 +578,10 @@
                     "port": "1"
                 }
             ],
-            "name": "channel_3",
-            "id": "channel_3",
+            "name": "channel_2",
+            "id": "channel_2",
             "source": {
-                "component": "port_4",
+                "component": "port_2",
                 "port": "1"
             },
             "params": {
@@ -705,7 +592,7 @@
                 "channelWidth": 600,
                 "width": 600,
                 "start": [
-                    32500.0,
+                    16500.0,
                     19200.0
                 ],
                 "end": [
@@ -714,11 +601,11 @@
                 ],
                 "wayPoints": [
                     [
-                        32500.0,
+                        16500.0,
                         19200.0
                     ],
                     [
-                        32500.0,
+                        16500.0,
                         11500.0
                     ],
                     [
@@ -733,17 +620,17 @@
                 "segments": [
                     [
                         [
-                            32500.0,
+                            16500.0,
                             19200.0
                         ],
                         [
-                            32500.0,
+                            16500.0,
                             11500.0
                         ]
                     ],
                     [
                         [
-                            32500.0,
+                            16500.0,
                             11500.0
                         ],
                         [
@@ -762,13 +649,13 @@
                         ]
                     ]
                 ],
-                "ID": "channel_3"
+                "ID": "channel_2"
             },
             "layer": "0",
             "paths": [
                 {
                     "source": {
-                        "component": "port_4",
+                        "component": "port_2",
                         "port": "1"
                     },
                     "sink": {
@@ -777,11 +664,11 @@
                     },
                     "wayPoints": [
                         [
-                            32500.0,
+                            16500.0,
                             19200.0
                         ],
                         [
-                            32500.0,
+                            16500.0,
                             11500.0
                         ],
                         [
@@ -804,8 +691,8 @@
                     "port": "1"
                 }
             ],
-            "name": "channel_4",
-            "id": "channel_4",
+            "name": "channel_3",
+            "id": "channel_3",
             "source": {
                 "component": "port_3",
                 "port": "1"
@@ -875,7 +762,7 @@
                         ]
                     ]
                 ],
-                "ID": "channel_4"
+                "ID": "channel_3"
             },
             "layer": "0",
             "paths": [
@@ -895,6 +782,119 @@
                         ],
                         [
                             24500.0,
+                            11500.0
+                        ],
+                        [
+                            20500.0,
+                            11500.0
+                        ],
+                        [
+                            20500.0,
+                            6000.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "ROUNDED CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "port_5",
+                    "port": "1"
+                }
+            ],
+            "name": "channel_4",
+            "id": "channel_4",
+            "source": {
+                "component": "port_4",
+                "port": "1"
+            },
+            "params": {
+                "crossSection": 1,
+                "length": 1000.0,
+                "minChannelLength": 1000.0,
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "start": [
+                    32500.0,
+                    19200.0
+                ],
+                "end": [
+                    20500.0,
+                    6000.0
+                ],
+                "wayPoints": [
+                    [
+                        32500.0,
+                        19200.0
+                    ],
+                    [
+                        32500.0,
+                        11500.0
+                    ],
+                    [
+                        20500.0,
+                        11500.0
+                    ],
+                    [
+                        20500.0,
+                        6000.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            32500.0,
+                            19200.0
+                        ],
+                        [
+                            32500.0,
+                            11500.0
+                        ]
+                    ],
+                    [
+                        [
+                            32500.0,
+                            11500.0
+                        ],
+                        [
+                            20500.0,
+                            11500.0
+                        ]
+                    ],
+                    [
+                        [
+                            20500.0,
+                            11500.0
+                        ],
+                        [
+                            20500.0,
+                            6000.0
+                        ]
+                    ]
+                ],
+                "ID": "channel_4"
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "port_4",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "port_5",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            32500.0,
+                            19200.0
+                        ],
+                        [
+                            32500.0,
                             11500.0
                         ],
                         [
@@ -1486,25 +1486,25 @@
     "valves": [
         {
             "componentid": "valve_0",
-            "connectionid": "channel_2",
+            "connectionid": "channel_1",
             "type": "NORMALLY_OPEN",
             "controlportid": "Cport_0"
         },
         {
             "componentid": "valve_1",
-            "connectionid": "channel_1",
+            "connectionid": "channel_2",
             "type": "NORMALLY_OPEN",
             "controlportid": "Cport_1"
         },
         {
             "componentid": "valve_2",
-            "connectionid": "channel_4",
+            "connectionid": "channel_3",
             "type": "NORMALLY_OPEN",
             "controlportid": "Cport_2"
         },
         {
             "componentid": "valve_3",
-            "connectionid": "channel_3",
+            "connectionid": "channel_4",
             "type": "NORMALLY_OPEN",
             "controlportid": "Cport_3"
         }

@@ -2,57 +2,6 @@
     "name": "incubator",
     "components": [
         {
-            "name": "reaction_chamber_1",
-            "id": "reaction_chamber_1",
-            "entity": "REACTION CHAMBER",
-            "layers": [
-                "0"
-            ],
-            "params": {
-                "componentSpacing": 2000.0,
-                "width": 5000.0,
-                "length": 5000.0,
-                "cornerRadius": 200.0,
-                "rotation": 0.0,
-                "mirrorByX": 0.0,
-                "mirrorByY": 0.0,
-                "depth": 250.0,
-                "position": [
-                    -1,
-                    -1
-                ],
-                "ID": "reaction_chamber_1"
-            },
-            "ports": [
-                {
-                    "x": 2500,
-                    "y": 0,
-                    "label": "1",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 5000,
-                    "y": 2500,
-                    "label": "2",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 2500,
-                    "y": 5000,
-                    "label": "3",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 0,
-                    "y": 2500,
-                    "label": "4",
-                    "layer": "FLOW"
-                }
-            ],
-            "x-span": 5000,
-            "y-span": 5000
-        },
-        {
             "name": "port_1",
             "id": "port_1",
             "entity": "PORT",
@@ -107,21 +56,71 @@
             ],
             "x-span": 2000,
             "y-span": 2000
+        },
+        {
+            "name": "reaction_chamber_1",
+            "id": "reaction_chamber_1",
+            "entity": "REACTION CHAMBER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "width": 5000.0,
+                "length": 5000.0,
+                "cornerRadius": 200.0,
+                "mirrorByX": 0.0,
+                "mirrorByY": 0.0,
+                "depth": 250.0,
+                "position": [
+                    -1,
+                    -1
+                ],
+                "ID": "reaction_chamber_1"
+            },
+            "ports": [
+                {
+                    "x": 2500,
+                    "y": 0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 5000,
+                    "y": 2500,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 2500,
+                    "y": 5000,
+                    "label": "3",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 0,
+                    "y": 2500,
+                    "label": "4",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 5000,
+            "y-span": 5000
         }
     ],
     "connections": [
         {
             "sinks": [
                 {
-                    "component": "port_2",
+                    "component": "reaction_chamber_1",
                     "port": "1"
                 }
             ],
             "name": "channel_1",
             "id": "channel_1",
             "source": {
-                "component": "reaction_chamber_1",
-                "port": "3"
+                "component": "port_1",
+                "port": "1"
             },
             "params": {
                 "crossSection": 1,
@@ -166,15 +165,15 @@
         {
             "sinks": [
                 {
-                    "component": "reaction_chamber_1",
+                    "component": "port_2",
                     "port": "1"
                 }
             ],
             "name": "channel_2",
             "id": "channel_2",
             "source": {
-                "component": "port_1",
-                "port": "1"
+                "component": "reaction_chamber_1",
+                "port": "3"
             },
             "params": {
                 "crossSection": 1,

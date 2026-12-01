@@ -3,111 +3,6 @@
     "IsPlacedAndRouted": true,
     "components": [
         {
-            "name": "nozzle_droplet_generator_1",
-            "id": "nozzle_droplet_generator_1",
-            "entity": "NOZZLE DROPLET GENERATOR",
-            "layers": [
-                "0"
-            ],
-            "params": {
-                "rotation": 90,
-                "componentSpacing": 2000.0,
-                "orificeSize": 200.0,
-                "orificeLength": 400.0,
-                "oilInputWidth": 800.0,
-                "waterInputWidth": 600.0,
-                "outputWidth": 600.0,
-                "outputLength": 600.0,
-                "mirrorByX": 0,
-                "mirrorByY": 0.0,
-                "depth": 250.0,
-                "position": [
-                    13500.0,
-                    39400.0
-                ],
-                "ID": "nozzle_droplet_generator_1"
-            },
-            "ports": [
-                {
-                    "x": 400,
-                    "y": 0,
-                    "label": "1",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 1800,
-                    "y": 300,
-                    "label": "2",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 400,
-                    "y": 600,
-                    "label": "3",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 0,
-                    "y": 300,
-                    "label": "4",
-                    "layer": "FLOW"
-                }
-            ],
-            "x-span": 1800,
-            "y-span": 600
-        },
-        {
-            "name": "reaction_chamber_1",
-            "id": "reaction_chamber_1",
-            "entity": "REACTION CHAMBER",
-            "layers": [
-                "0"
-            ],
-            "params": {
-                "componentSpacing": 2000.0,
-                "width": 5000.0,
-                "length": 5000.0,
-                "cornerRadius": 200.0,
-                "rotation": 0,
-                "mirrorByX": 0,
-                "mirrorByY": 0.0,
-                "depth": 250.0,
-                "position": [
-                    13500.0,
-                    54200.0
-                ],
-                "ID": "reaction_chamber_1"
-            },
-            "ports": [
-                {
-                    "x": 2500,
-                    "y": 0,
-                    "label": "1",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 5000,
-                    "y": 2500,
-                    "label": "2",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 2500,
-                    "y": 5000,
-                    "label": "3",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 0,
-                    "y": 2500,
-                    "label": "4",
-                    "layer": "FLOW"
-                }
-            ],
-            "x-span": 5000,
-            "y-span": 5000
-        },
-        {
             "name": "port_1",
             "id": "port_1",
             "entity": "PORT",
@@ -136,48 +31,6 @@
             ],
             "x-span": 2000,
             "y-span": 2000
-        },
-        {
-            "name": "mixer_1",
-            "id": "mixer_1",
-            "entity": "MIXER",
-            "layers": [
-                "0"
-            ],
-            "params": {
-                "componentSpacing": 2000.0,
-                "rotation": 0,
-                "channelWidth": 600.0,
-                "bendSpacing": 1400.0,
-                "numberOfBends": 1.0,
-                "bendLength": 2000.0,
-                "mirrorByX": 1,
-                "mirrorByY": 0.0,
-                "depth": 250.0,
-                "edgeBend1": 300.0,
-                "edgeBend2": 300.0,
-                "position": [
-                    13500.0,
-                    27200.0
-                ],
-                "ID": "mixer_1"
-            },
-            "ports": [
-                {
-                    "x": 1600.0,
-                    "y": 300.0,
-                    "label": "1",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 1600.0,
-                    "y": 4300.0,
-                    "label": "2",
-                    "layer": "FLOW"
-                }
-            ],
-            "x-span": 3200,
-            "y-span": 4600
         },
         {
             "name": "port_2",
@@ -270,48 +123,6 @@
             "y-span": 2000
         },
         {
-            "name": "mixer_2",
-            "id": "mixer_2",
-            "entity": "MIXER",
-            "layers": [
-                "0"
-            ],
-            "params": {
-                "componentSpacing": 2000.0,
-                "rotation": 0,
-                "channelWidth": 600.0,
-                "bendSpacing": 1400.0,
-                "numberOfBends": 1.0,
-                "bendLength": 2000.0,
-                "mirrorByX": 1,
-                "mirrorByY": 0.0,
-                "depth": 250.0,
-                "edgeBend1": 300.0,
-                "edgeBend2": 300.0,
-                "position": [
-                    13500.0,
-                    13600.0
-                ],
-                "ID": "mixer_2"
-            },
-            "ports": [
-                {
-                    "x": 1600.0,
-                    "y": 300.0,
-                    "label": "1",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 1600.0,
-                    "y": 4300.0,
-                    "label": "2",
-                    "layer": "FLOW"
-                }
-            ],
-            "x-span": 3200,
-            "y-span": 4600
-        },
-        {
             "name": "port_5",
             "id": "port_5",
             "entity": "PORT",
@@ -372,6 +183,195 @@
             "y-span": 2000
         },
         {
+            "name": "reaction_chamber_1",
+            "id": "reaction_chamber_1",
+            "entity": "REACTION CHAMBER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "width": 5000.0,
+                "length": 5000.0,
+                "cornerRadius": 200.0,
+                "mirrorByX": 0,
+                "mirrorByY": 0.0,
+                "depth": 250.0,
+                "position": [
+                    13500.0,
+                    54200.0
+                ],
+                "ID": "reaction_chamber_1",
+                "rotation": 0
+            },
+            "ports": [
+                {
+                    "x": 2500,
+                    "y": 0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 5000,
+                    "y": 2500,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 2500,
+                    "y": 5000,
+                    "label": "3",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 0,
+                    "y": 2500,
+                    "label": "4",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 5000,
+            "y-span": 5000
+        },
+        {
+            "name": "mixer_1",
+            "id": "mixer_1",
+            "entity": "MIXER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "channelWidth": 600.0,
+                "bendSpacing": 1400.0,
+                "numberOfBends": 1.0,
+                "bendLength": 2000.0,
+                "mirrorByX": 1,
+                "mirrorByY": 0.0,
+                "depth": 250.0,
+                "edgeBend1": 300.0,
+                "edgeBend2": 300.0,
+                "position": [
+                    13500.0,
+                    13600.0
+                ],
+                "ID": "mixer_1",
+                "rotation": 0
+            },
+            "ports": [
+                {
+                    "x": 1600.0,
+                    "y": 300.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 1600.0,
+                    "y": 4300.0,
+                    "label": "2",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 3200,
+            "y-span": 4600
+        },
+        {
+            "name": "mixer_2",
+            "id": "mixer_2",
+            "entity": "MIXER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "channelWidth": 600.0,
+                "bendSpacing": 1400.0,
+                "numberOfBends": 1.0,
+                "bendLength": 2000.0,
+                "mirrorByX": 1,
+                "mirrorByY": 0.0,
+                "depth": 250.0,
+                "edgeBend1": 300.0,
+                "edgeBend2": 300.0,
+                "position": [
+                    13500.0,
+                    27200.0
+                ],
+                "ID": "mixer_2",
+                "rotation": 0
+            },
+            "ports": [
+                {
+                    "x": 1600.0,
+                    "y": 300.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 1600.0,
+                    "y": 4300.0,
+                    "label": "2",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 3200,
+            "y-span": 4600
+        },
+        {
+            "name": "nozzle_droplet_generator_1",
+            "id": "nozzle_droplet_generator_1",
+            "entity": "NOZZLE DROPLET GENERATOR",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "rotation": 90,
+                "componentSpacing": 2000.0,
+                "orificeSize": 200.0,
+                "orificeLength": 400.0,
+                "oilInputWidth": 800.0,
+                "waterInputWidth": 600.0,
+                "outputWidth": 600.0,
+                "outputLength": 600.0,
+                "mirrorByX": 0,
+                "mirrorByY": 0.0,
+                "depth": 250.0,
+                "position": [
+                    13500.0,
+                    39400.0
+                ],
+                "ID": "nozzle_droplet_generator_1"
+            },
+            "ports": [
+                {
+                    "x": 400,
+                    "y": 0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 1800,
+                    "y": 300,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 400,
+                    "y": 600,
+                    "label": "3",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 0,
+                    "y": 300,
+                    "label": "4",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 1800,
+            "y-span": 600
+        },
+        {
             "name": "Cport_0",
             "id": "Cport_0",
             "entity": "PORT",
@@ -411,12 +411,12 @@
                 "valveRadius": 1200,
                 "gap": 600,
                 "depth": 250,
-                "rotation": 0,
                 "position": [
                     13500.0,
                     47000.0
                 ],
-                "ID": "valve_0"
+                "ID": "valve_0",
+                "rotation": 0
             },
             "ports": [
                 {
@@ -487,12 +487,12 @@
                 "valveRadius": 1200,
                 "gap": 600,
                 "depth": 250,
-                "rotation": 0,
                 "position": [
                     13500.0,
                     63400.0
                 ],
-                "ID": "valve_1"
+                "ID": "valve_1",
+                "rotation": 0
             },
             "ports": [
                 {
@@ -528,636 +528,12 @@
         {
             "sinks": [
                 {
-                    "component": "nozzle_droplet_generator_1",
-                    "port": "2"
+                    "component": "mixer_1",
+                    "port": "1"
                 }
             ],
             "name": "channel_1",
             "id": "channel_1",
-            "source": {
-                "component": "reaction_chamber_1",
-                "port": "1"
-            },
-            "params": {
-                "crossSection": 1,
-                "length": 1000.0,
-                "minChannelLength": 1000.0,
-                "connectionSpacing": 1000,
-                "channelWidth": 600,
-                "width": 600,
-                "start": [
-                    13500.0,
-                    51700.0
-                ],
-                "end": [
-                    13500.0,
-                    40300.0
-                ],
-                "wayPoints": [
-                    [
-                        13500.0,
-                        51700.0
-                    ],
-                    [
-                        13500.0,
-                        49400.0
-                    ],
-                    [
-                        13500.0,
-                        42600.0
-                    ],
-                    [
-                        13500.0,
-                        40300.0
-                    ]
-                ],
-                "segments": [
-                    [
-                        [
-                            13500.0,
-                            51700.0
-                        ],
-                        [
-                            13500.0,
-                            49400.0
-                        ]
-                    ],
-                    [
-                        [
-                            13500.0,
-                            49400.0
-                        ],
-                        [
-                            13500.0,
-                            42600.0
-                        ]
-                    ],
-                    [
-                        [
-                            13500.0,
-                            42600.0
-                        ],
-                        [
-                            13500.0,
-                            40300.0
-                        ]
-                    ]
-                ],
-                "ID": "channel_1"
-            },
-            "layer": "0",
-            "paths": [
-                {
-                    "source": {
-                        "component": "reaction_chamber_1",
-                        "port": "1"
-                    },
-                    "sink": {
-                        "component": "nozzle_droplet_generator_1",
-                        "port": "2"
-                    },
-                    "wayPoints": [
-                        [
-                            13500.0,
-                            51700.0
-                        ],
-                        [
-                            13500.0,
-                            49400.0
-                        ],
-                        [
-                            13500.0,
-                            42600.0
-                        ],
-                        [
-                            13500.0,
-                            40300.0
-                        ]
-                    ]
-                }
-            ],
-            "entity": "ROUNDED CHANNEL"
-        },
-        {
-            "sinks": [
-                {
-                    "component": "mixer_1",
-                    "port": "2"
-                }
-            ],
-            "name": "channel_2",
-            "id": "channel_2",
-            "source": {
-                "component": "nozzle_droplet_generator_1",
-                "port": "4"
-            },
-            "params": {
-                "crossSection": 1,
-                "length": 1000.0,
-                "minChannelLength": 1000.0,
-                "connectionSpacing": 1000,
-                "channelWidth": 600,
-                "width": 600,
-                "start": [
-                    13500.0,
-                    38500.0
-                ],
-                "end": [
-                    13500.0,
-                    29200.0
-                ],
-                "wayPoints": [
-                    [
-                        13500.0,
-                        38500.0
-                    ],
-                    [
-                        13500.0,
-                        36200.0
-                    ],
-                    [
-                        13500.0,
-                        31800.0
-                    ],
-                    [
-                        13500.0,
-                        29200.0
-                    ]
-                ],
-                "segments": [
-                    [
-                        [
-                            13500.0,
-                            38500.0
-                        ],
-                        [
-                            13500.0,
-                            36200.0
-                        ]
-                    ],
-                    [
-                        [
-                            13500.0,
-                            36200.0
-                        ],
-                        [
-                            13500.0,
-                            31800.0
-                        ]
-                    ],
-                    [
-                        [
-                            13500.0,
-                            31800.0
-                        ],
-                        [
-                            13500.0,
-                            29200.0
-                        ]
-                    ]
-                ],
-                "ID": "channel_2"
-            },
-            "layer": "0",
-            "paths": [
-                {
-                    "source": {
-                        "component": "nozzle_droplet_generator_1",
-                        "port": "4"
-                    },
-                    "sink": {
-                        "component": "mixer_1",
-                        "port": "2"
-                    },
-                    "wayPoints": [
-                        [
-                            13500.0,
-                            38500.0
-                        ],
-                        [
-                            13500.0,
-                            36200.0
-                        ],
-                        [
-                            13500.0,
-                            31800.0
-                        ],
-                        [
-                            13500.0,
-                            29200.0
-                        ]
-                    ]
-                }
-            ],
-            "entity": "ROUNDED CHANNEL"
-        },
-        {
-            "sinks": [
-                {
-                    "component": "nozzle_droplet_generator_1",
-                    "port": "3"
-                }
-            ],
-            "name": "channel_3",
-            "id": "channel_3",
-            "source": {
-                "component": "port_4",
-                "port": "1"
-            },
-            "params": {
-                "crossSection": 1,
-                "length": 1000.0,
-                "minChannelLength": 1000.0,
-                "connectionSpacing": 1000,
-                "channelWidth": 600,
-                "width": 600,
-                "start": [
-                    6200.0,
-                    38900.0
-                ],
-                "end": [
-                    13200.0,
-                    38900.0
-                ],
-                "wayPoints": [
-                    [
-                        6200.0,
-                        38900.0
-                    ],
-                    [
-                        10900.0,
-                        38900.0
-                    ],
-                    [
-                        13200.0,
-                        38900.0
-                    ]
-                ],
-                "segments": [
-                    [
-                        [
-                            6200.0,
-                            38900.0
-                        ],
-                        [
-                            10900.0,
-                            38900.0
-                        ]
-                    ],
-                    [
-                        [
-                            10900.0,
-                            38900.0
-                        ],
-                        [
-                            13200.0,
-                            38900.0
-                        ]
-                    ]
-                ],
-                "ID": "channel_3"
-            },
-            "layer": "0",
-            "paths": [
-                {
-                    "source": {
-                        "component": "port_4",
-                        "port": "1"
-                    },
-                    "sink": {
-                        "component": "nozzle_droplet_generator_1",
-                        "port": "3"
-                    },
-                    "wayPoints": [
-                        [
-                            6200.0,
-                            38900.0
-                        ],
-                        [
-                            10900.0,
-                            38900.0
-                        ],
-                        [
-                            13200.0,
-                            38900.0
-                        ]
-                    ]
-                }
-            ],
-            "entity": "ROUNDED CHANNEL"
-        },
-        {
-            "sinks": [
-                {
-                    "component": "nozzle_droplet_generator_1",
-                    "port": "1"
-                }
-            ],
-            "name": "channel_4",
-            "id": "channel_4",
-            "source": {
-                "component": "port_5",
-                "port": "1"
-            },
-            "params": {
-                "crossSection": 1,
-                "length": 1000.0,
-                "minChannelLength": 1000.0,
-                "connectionSpacing": 1000,
-                "channelWidth": 600,
-                "width": 600,
-                "start": [
-                    20800.0,
-                    38900.0
-                ],
-                "end": [
-                    13800.0,
-                    38900.0
-                ],
-                "wayPoints": [
-                    [
-                        20800.0,
-                        38900.0
-                    ],
-                    [
-                        16100.0,
-                        38900.0
-                    ],
-                    [
-                        13800.0,
-                        38900.0
-                    ]
-                ],
-                "segments": [
-                    [
-                        [
-                            20800.0,
-                            38900.0
-                        ],
-                        [
-                            16100.0,
-                            38900.0
-                        ]
-                    ],
-                    [
-                        [
-                            16100.0,
-                            38900.0
-                        ],
-                        [
-                            13800.0,
-                            38900.0
-                        ]
-                    ]
-                ],
-                "ID": "channel_4"
-            },
-            "layer": "0",
-            "paths": [
-                {
-                    "source": {
-                        "component": "port_5",
-                        "port": "1"
-                    },
-                    "sink": {
-                        "component": "nozzle_droplet_generator_1",
-                        "port": "1"
-                    },
-                    "wayPoints": [
-                        [
-                            20800.0,
-                            38900.0
-                        ],
-                        [
-                            16100.0,
-                            38900.0
-                        ],
-                        [
-                            13800.0,
-                            38900.0
-                        ]
-                    ]
-                }
-            ],
-            "entity": "ROUNDED CHANNEL"
-        },
-        {
-            "sinks": [
-                {
-                    "component": "reaction_chamber_1",
-                    "port": "3"
-                }
-            ],
-            "name": "channel_5",
-            "id": "channel_5",
-            "source": {
-                "component": "port_6",
-                "port": "1"
-            },
-            "params": {
-                "crossSection": 1,
-                "length": 1000.0,
-                "minChannelLength": 1000.0,
-                "connectionSpacing": 1000,
-                "channelWidth": 600,
-                "width": 600,
-                "start": [
-                    13500.0,
-                    68900.0
-                ],
-                "end": [
-                    13500.0,
-                    56700.0
-                ],
-                "wayPoints": [
-                    [
-                        13500.0,
-                        68900.0
-                    ],
-                    [
-                        13500.0,
-                        59000.0
-                    ],
-                    [
-                        13500.0,
-                        56700.0
-                    ]
-                ],
-                "segments": [
-                    [
-                        [
-                            13500.0,
-                            68900.0
-                        ],
-                        [
-                            13500.0,
-                            59000.0
-                        ]
-                    ],
-                    [
-                        [
-                            13500.0,
-                            59000.0
-                        ],
-                        [
-                            13500.0,
-                            56700.0
-                        ]
-                    ]
-                ],
-                "ID": "channel_5"
-            },
-            "layer": "0",
-            "paths": [
-                {
-                    "source": {
-                        "component": "port_6",
-                        "port": "1"
-                    },
-                    "sink": {
-                        "component": "reaction_chamber_1",
-                        "port": "3"
-                    },
-                    "wayPoints": [
-                        [
-                            13500.0,
-                            68900.0
-                        ],
-                        [
-                            13500.0,
-                            59000.0
-                        ],
-                        [
-                            13500.0,
-                            56700.0
-                        ]
-                    ]
-                }
-            ],
-            "entity": "ROUNDED CHANNEL"
-        },
-        {
-            "sinks": [
-                {
-                    "component": "mixer_1",
-                    "port": "1"
-                }
-            ],
-            "name": "channel_6",
-            "id": "channel_6",
-            "source": {
-                "component": "mixer_2",
-                "port": "2"
-            },
-            "params": {
-                "crossSection": 1,
-                "length": 1000.0,
-                "minChannelLength": 1000.0,
-                "connectionSpacing": 1000,
-                "channelWidth": 600,
-                "width": 600,
-                "start": [
-                    13500.0,
-                    15600.0
-                ],
-                "end": [
-                    13500.0,
-                    25200.0
-                ],
-                "wayPoints": [
-                    [
-                        13500.0,
-                        15600.0
-                    ],
-                    [
-                        13500.0,
-                        18200.0
-                    ],
-                    [
-                        13500.0,
-                        22600.0
-                    ],
-                    [
-                        13500.0,
-                        25200.0
-                    ]
-                ],
-                "segments": [
-                    [
-                        [
-                            13500.0,
-                            15600.0
-                        ],
-                        [
-                            13500.0,
-                            18200.0
-                        ]
-                    ],
-                    [
-                        [
-                            13500.0,
-                            18200.0
-                        ],
-                        [
-                            13500.0,
-                            22600.0
-                        ]
-                    ],
-                    [
-                        [
-                            13500.0,
-                            22600.0
-                        ],
-                        [
-                            13500.0,
-                            25200.0
-                        ]
-                    ]
-                ],
-                "ID": "channel_6"
-            },
-            "layer": "0",
-            "paths": [
-                {
-                    "source": {
-                        "component": "mixer_2",
-                        "port": "2"
-                    },
-                    "sink": {
-                        "component": "mixer_1",
-                        "port": "1"
-                    },
-                    "wayPoints": [
-                        [
-                            13500.0,
-                            15600.0
-                        ],
-                        [
-                            13500.0,
-                            18200.0
-                        ],
-                        [
-                            13500.0,
-                            22600.0
-                        ],
-                        [
-                            13500.0,
-                            25200.0
-                        ]
-                    ]
-                }
-            ],
-            "entity": "ROUNDED CHANNEL"
-        },
-        {
-            "sinks": [
-                {
-                    "component": "mixer_2",
-                    "port": "1"
-                }
-            ],
-            "name": "channel_7",
-            "id": "channel_7",
             "source": {
                 "component": "port_1",
                 "port": "1"
@@ -1227,7 +603,7 @@
                         ]
                     ]
                 ],
-                "ID": "channel_7"
+                "ID": "channel_1"
             },
             "layer": "0",
             "paths": [
@@ -1237,7 +613,7 @@
                         "port": "1"
                     },
                     "sink": {
-                        "component": "mixer_2",
+                        "component": "mixer_1",
                         "port": "1"
                     },
                     "wayPoints": [
@@ -1265,12 +641,12 @@
         {
             "sinks": [
                 {
-                    "component": "mixer_2",
+                    "component": "mixer_1",
                     "port": "1"
                 }
             ],
-            "name": "channel_8",
-            "id": "channel_8",
+            "name": "channel_2",
+            "id": "channel_2",
             "source": {
                 "component": "port_2",
                 "port": "1"
@@ -1340,7 +716,7 @@
                         ]
                     ]
                 ],
-                "ID": "channel_8"
+                "ID": "channel_2"
             },
             "layer": "0",
             "paths": [
@@ -1350,7 +726,7 @@
                         "port": "1"
                     },
                     "sink": {
-                        "component": "mixer_2",
+                        "component": "mixer_1",
                         "port": "1"
                     },
                     "wayPoints": [
@@ -1378,12 +754,12 @@
         {
             "sinks": [
                 {
-                    "component": "mixer_1",
+                    "component": "mixer_2",
                     "port": "1"
                 }
             ],
-            "name": "channel_9",
-            "id": "channel_9",
+            "name": "channel_3",
+            "id": "channel_3",
             "source": {
                 "component": "port_3",
                 "port": "1"
@@ -1439,7 +815,7 @@
                         ]
                     ]
                 ],
-                "ID": "channel_9"
+                "ID": "channel_3"
             },
             "layer": "0",
             "paths": [
@@ -1449,7 +825,7 @@
                         "port": "1"
                     },
                     "sink": {
-                        "component": "mixer_1",
+                        "component": "mixer_2",
                         "port": "1"
                     },
                     "wayPoints": [
@@ -1464,6 +840,630 @@
                         [
                             13500.0,
                             25200.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "ROUNDED CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "nozzle_droplet_generator_1",
+                    "port": "3"
+                }
+            ],
+            "name": "channel_4",
+            "id": "channel_4",
+            "source": {
+                "component": "port_4",
+                "port": "1"
+            },
+            "params": {
+                "crossSection": 1,
+                "length": 1000.0,
+                "minChannelLength": 1000.0,
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "start": [
+                    6200.0,
+                    38900.0
+                ],
+                "end": [
+                    13200.0,
+                    38900.0
+                ],
+                "wayPoints": [
+                    [
+                        6200.0,
+                        38900.0
+                    ],
+                    [
+                        10900.0,
+                        38900.0
+                    ],
+                    [
+                        13200.0,
+                        38900.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            6200.0,
+                            38900.0
+                        ],
+                        [
+                            10900.0,
+                            38900.0
+                        ]
+                    ],
+                    [
+                        [
+                            10900.0,
+                            38900.0
+                        ],
+                        [
+                            13200.0,
+                            38900.0
+                        ]
+                    ]
+                ],
+                "ID": "channel_4"
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "port_4",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "nozzle_droplet_generator_1",
+                        "port": "3"
+                    },
+                    "wayPoints": [
+                        [
+                            6200.0,
+                            38900.0
+                        ],
+                        [
+                            10900.0,
+                            38900.0
+                        ],
+                        [
+                            13200.0,
+                            38900.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "ROUNDED CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "nozzle_droplet_generator_1",
+                    "port": "1"
+                }
+            ],
+            "name": "channel_5",
+            "id": "channel_5",
+            "source": {
+                "component": "port_5",
+                "port": "1"
+            },
+            "params": {
+                "crossSection": 1,
+                "length": 1000.0,
+                "minChannelLength": 1000.0,
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "start": [
+                    20800.0,
+                    38900.0
+                ],
+                "end": [
+                    13800.0,
+                    38900.0
+                ],
+                "wayPoints": [
+                    [
+                        20800.0,
+                        38900.0
+                    ],
+                    [
+                        16100.0,
+                        38900.0
+                    ],
+                    [
+                        13800.0,
+                        38900.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            20800.0,
+                            38900.0
+                        ],
+                        [
+                            16100.0,
+                            38900.0
+                        ]
+                    ],
+                    [
+                        [
+                            16100.0,
+                            38900.0
+                        ],
+                        [
+                            13800.0,
+                            38900.0
+                        ]
+                    ]
+                ],
+                "ID": "channel_5"
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "port_5",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "nozzle_droplet_generator_1",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            20800.0,
+                            38900.0
+                        ],
+                        [
+                            16100.0,
+                            38900.0
+                        ],
+                        [
+                            13800.0,
+                            38900.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "ROUNDED CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "reaction_chamber_1",
+                    "port": "3"
+                }
+            ],
+            "name": "channel_6",
+            "id": "channel_6",
+            "source": {
+                "component": "port_6",
+                "port": "1"
+            },
+            "params": {
+                "crossSection": 1,
+                "length": 1000.0,
+                "minChannelLength": 1000.0,
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "start": [
+                    13500.0,
+                    68900.0
+                ],
+                "end": [
+                    13500.0,
+                    56700.0
+                ],
+                "wayPoints": [
+                    [
+                        13500.0,
+                        68900.0
+                    ],
+                    [
+                        13500.0,
+                        59000.0
+                    ],
+                    [
+                        13500.0,
+                        56700.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            13500.0,
+                            68900.0
+                        ],
+                        [
+                            13500.0,
+                            59000.0
+                        ]
+                    ],
+                    [
+                        [
+                            13500.0,
+                            59000.0
+                        ],
+                        [
+                            13500.0,
+                            56700.0
+                        ]
+                    ]
+                ],
+                "ID": "channel_6"
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "port_6",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "reaction_chamber_1",
+                        "port": "3"
+                    },
+                    "wayPoints": [
+                        [
+                            13500.0,
+                            68900.0
+                        ],
+                        [
+                            13500.0,
+                            59000.0
+                        ],
+                        [
+                            13500.0,
+                            56700.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "ROUNDED CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "nozzle_droplet_generator_1",
+                    "port": "2"
+                }
+            ],
+            "name": "channel_7",
+            "id": "channel_7",
+            "source": {
+                "component": "reaction_chamber_1",
+                "port": "1"
+            },
+            "params": {
+                "crossSection": 1,
+                "length": 1000.0,
+                "minChannelLength": 1000.0,
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "start": [
+                    13500.0,
+                    51700.0
+                ],
+                "end": [
+                    13500.0,
+                    40300.0
+                ],
+                "wayPoints": [
+                    [
+                        13500.0,
+                        51700.0
+                    ],
+                    [
+                        13500.0,
+                        49400.0
+                    ],
+                    [
+                        13500.0,
+                        42600.0
+                    ],
+                    [
+                        13500.0,
+                        40300.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            13500.0,
+                            51700.0
+                        ],
+                        [
+                            13500.0,
+                            49400.0
+                        ]
+                    ],
+                    [
+                        [
+                            13500.0,
+                            49400.0
+                        ],
+                        [
+                            13500.0,
+                            42600.0
+                        ]
+                    ],
+                    [
+                        [
+                            13500.0,
+                            42600.0
+                        ],
+                        [
+                            13500.0,
+                            40300.0
+                        ]
+                    ]
+                ],
+                "ID": "channel_7"
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "reaction_chamber_1",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "nozzle_droplet_generator_1",
+                        "port": "2"
+                    },
+                    "wayPoints": [
+                        [
+                            13500.0,
+                            51700.0
+                        ],
+                        [
+                            13500.0,
+                            49400.0
+                        ],
+                        [
+                            13500.0,
+                            42600.0
+                        ],
+                        [
+                            13500.0,
+                            40300.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "ROUNDED CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "mixer_2",
+                    "port": "1"
+                }
+            ],
+            "name": "channel_8",
+            "id": "channel_8",
+            "source": {
+                "component": "mixer_1",
+                "port": "2"
+            },
+            "params": {
+                "crossSection": 1,
+                "length": 1000.0,
+                "minChannelLength": 1000.0,
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "start": [
+                    13500.0,
+                    15600.0
+                ],
+                "end": [
+                    13500.0,
+                    25200.0
+                ],
+                "wayPoints": [
+                    [
+                        13500.0,
+                        15600.0
+                    ],
+                    [
+                        13500.0,
+                        18200.0
+                    ],
+                    [
+                        13500.0,
+                        22600.0
+                    ],
+                    [
+                        13500.0,
+                        25200.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            13500.0,
+                            15600.0
+                        ],
+                        [
+                            13500.0,
+                            18200.0
+                        ]
+                    ],
+                    [
+                        [
+                            13500.0,
+                            18200.0
+                        ],
+                        [
+                            13500.0,
+                            22600.0
+                        ]
+                    ],
+                    [
+                        [
+                            13500.0,
+                            22600.0
+                        ],
+                        [
+                            13500.0,
+                            25200.0
+                        ]
+                    ]
+                ],
+                "ID": "channel_8"
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "mixer_1",
+                        "port": "2"
+                    },
+                    "sink": {
+                        "component": "mixer_2",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            13500.0,
+                            15600.0
+                        ],
+                        [
+                            13500.0,
+                            18200.0
+                        ],
+                        [
+                            13500.0,
+                            22600.0
+                        ],
+                        [
+                            13500.0,
+                            25200.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "ROUNDED CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "mixer_2",
+                    "port": "2"
+                }
+            ],
+            "name": "channel_9",
+            "id": "channel_9",
+            "source": {
+                "component": "nozzle_droplet_generator_1",
+                "port": "4"
+            },
+            "params": {
+                "crossSection": 1,
+                "length": 1000.0,
+                "minChannelLength": 1000.0,
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "start": [
+                    13500.0,
+                    38500.0
+                ],
+                "end": [
+                    13500.0,
+                    29200.0
+                ],
+                "wayPoints": [
+                    [
+                        13500.0,
+                        38500.0
+                    ],
+                    [
+                        13500.0,
+                        36200.0
+                    ],
+                    [
+                        13500.0,
+                        31800.0
+                    ],
+                    [
+                        13500.0,
+                        29200.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            13500.0,
+                            38500.0
+                        ],
+                        [
+                            13500.0,
+                            36200.0
+                        ]
+                    ],
+                    [
+                        [
+                            13500.0,
+                            36200.0
+                        ],
+                        [
+                            13500.0,
+                            31800.0
+                        ]
+                    ],
+                    [
+                        [
+                            13500.0,
+                            31800.0
+                        ],
+                        [
+                            13500.0,
+                            29200.0
+                        ]
+                    ]
+                ],
+                "ID": "channel_9"
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "nozzle_droplet_generator_1",
+                        "port": "4"
+                    },
+                    "sink": {
+                        "component": "mixer_2",
+                        "port": "2"
+                    },
+                    "wayPoints": [
+                        [
+                            13500.0,
+                            38500.0
+                        ],
+                        [
+                            13500.0,
+                            36200.0
+                        ],
+                        [
+                            13500.0,
+                            31800.0
+                        ],
+                        [
+                            13500.0,
+                            29200.0
                         ]
                     ]
                 }
@@ -1771,13 +1771,13 @@
     "valves": [
         {
             "componentid": "valve_0",
-            "connectionid": "channel_1",
+            "connectionid": "channel_7",
             "type": "NORMALLY_OPEN",
             "controlportid": "Cport_0"
         },
         {
             "componentid": "valve_1",
-            "connectionid": "channel_5",
+            "connectionid": "channel_6",
             "type": "NORMALLY_OPEN",
             "controlportid": "Cport_1"
         }
