@@ -8,9 +8,12 @@ DEVICE Device_14_mRNA_Isolation
 # vertical channels: beads in/out at J1, cells in/out at J2, and air in / lysing
 # buffer out at J3. Cells and beads are routed through the crossings, the lysate
 # passes the trapped oligo-dT beads, and mRNA leaves through the output.
-# Valves: the figure has 11 control lines; here one valve sits on each of the 10
-# channel segments (v_trap is the bead-trapping sieve valve between J1 and J2). The
-# valve-to-line numbering of the figure is not reproduced. One control port per valve.
+# Valves: the figure has 11 control lines. One valve sits on each of the 10 channel
+# segments (v_trap is the bead-trapping sieve valve between J1 and J2), and an 11th
+# valve v_outlet sits on channel_10 between v_output and port_output (next to the
+# output port; it is declared before v_output, which TREE-PLACE uses to put it on the
+# port side). The valve-to-line numbering of the figure is not reproduced. One
+# control port per valve.
 
 LAYER FLOW
 
@@ -51,6 +54,7 @@ PORT Cport_6 componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
 PORT Cport_7 componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
 PORT Cport_8 componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
 PORT Cport_9 componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
+PORT Cport_10 componentSpacing=2000.0 portRadius=1000.0 height=1100.0 ;
 
 VALVE3D v_lysis_in on channel_1 componentSpacing=1000.0 valveRadius=1200 gap=600 width=2400 length=2400 height=250 ;
 VALVE3D v_air_in on channel_2 componentSpacing=1000.0 valveRadius=1200 gap=600 width=2400 length=2400 height=250 ;
@@ -61,6 +65,7 @@ VALVE3D v_cells_out on channel_6 componentSpacing=1000.0 valveRadius=1200 gap=60
 VALVE3D v_trap on channel_7 componentSpacing=1000.0 valveRadius=1200 gap=600 width=2400 length=2400 height=250 ;
 VALVE3D v_beads_in on channel_8 componentSpacing=1000.0 valveRadius=1200 gap=600 width=2400 length=2400 height=250 ;
 VALVE3D v_beads_out on channel_9 componentSpacing=1000.0 valveRadius=1200 gap=600 width=2400 length=2400 height=250 ;
+VALVE3D v_outlet on channel_10 componentSpacing=1000.0 valveRadius=1200 gap=600 width=2400 length=2400 height=250 ;
 VALVE3D v_output on channel_10 componentSpacing=1000.0 valveRadius=1200 gap=600 width=2400 length=2400 height=250 ;
 
 CHANNEL Ctrlchannel_0 from Cport_0 1 to v_lysis_in 1 RoundedChannel=1 channelWidth=600 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 width=600  ;
@@ -73,5 +78,6 @@ CHANNEL Ctrlchannel_6 from Cport_6 1 to v_trap 1 RoundedChannel=1 channelWidth=6
 CHANNEL Ctrlchannel_7 from Cport_7 1 to v_beads_in 1 RoundedChannel=1 channelWidth=600 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 width=600  ;
 CHANNEL Ctrlchannel_8 from Cport_8 1 to v_beads_out 1 RoundedChannel=1 channelWidth=600 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 width=600  ;
 CHANNEL Ctrlchannel_9 from Cport_9 1 to v_output 1 RoundedChannel=1 channelWidth=600 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 width=600  ;
+CHANNEL Ctrlchannel_10 from Cport_10 1 to v_outlet 1 RoundedChannel=1 channelWidth=600 length=1000.0 minChannelLength=1000.0 connectionSpacing=1000 width=600  ;
 
 END LAYER

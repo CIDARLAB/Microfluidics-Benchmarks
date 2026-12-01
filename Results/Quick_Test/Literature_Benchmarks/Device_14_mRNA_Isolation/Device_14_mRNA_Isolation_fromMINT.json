@@ -590,6 +590,34 @@
             "y-span": 2000
         },
         {
+            "name": "Cport_10",
+            "id": "Cport_10",
+            "entity": "PORT",
+            "layers": [
+                "1"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "portRadius": 1000.0,
+                "depth": 1100.0,
+                "position": [
+                    -1,
+                    -1
+                ],
+                "ID": "Cport_10"
+            },
+            "ports": [
+                {
+                    "x": 1000.0,
+                    "y": 1000.0,
+                    "label": "1",
+                    "layer": "CONTROL"
+                }
+            ],
+            "x-span": 2000,
+            "y-span": 2000
+        },
+        {
             "name": "v_lysis_in",
             "id": "v_lysis_in",
             "entity": "VALVE3D",
@@ -982,6 +1010,53 @@
                     -1
                 ],
                 "ID": "v_beads_out"
+            },
+            "ports": [
+                {
+                    "x": 1200.0,
+                    "y": 0.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 2400.0,
+                    "y": 1200.0,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 1200.0,
+                    "y": 2400.0,
+                    "label": "3",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 0.0,
+                    "y": 1200.0,
+                    "label": "4",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 2400,
+            "y-span": 2400
+        },
+        {
+            "name": "v_outlet",
+            "id": "v_outlet",
+            "entity": "VALVE3D",
+            "layers": [
+                "1"
+            ],
+            "params": {
+                "componentSpacing": 1000.0,
+                "valveRadius": 1200,
+                "gap": 600,
+                "depth": 250.0,
+                "position": [
+                    -1,
+                    -1
+                ],
+                "ID": "v_outlet"
             },
             "ports": [
                 {
@@ -2120,6 +2195,59 @@
             "layer": "1",
             "paths": [],
             "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "v_outlet",
+                    "port": "1"
+                }
+            ],
+            "name": "Ctrlchannel_10",
+            "id": "Ctrlchannel_10",
+            "source": {
+                "component": "Cport_10",
+                "port": "1"
+            },
+            "params": {
+                "channelWidth": 600,
+                "minChannelLength": 1000.0,
+                "connectionSpacing": 1000,
+                "width": 600,
+                "crossSection": 1,
+                "length": 1000.0,
+                "start": [
+                    "Point",
+                    -1,
+                    -1
+                ],
+                "end": [
+                    -1,
+                    -1
+                ],
+                "wayPoints": [
+                    [
+                        -1,
+                        -1
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            -1,
+                            -1
+                        ],
+                        [
+                            -1,
+                            -1
+                        ]
+                    ]
+                ],
+                "ID": "Ctrlchannel_10"
+            },
+            "layer": "1",
+            "paths": [],
+            "entity": "CHANNEL"
         }
     ],
     "params": {
@@ -2127,7 +2255,7 @@
         "y-span": 76200,
         "length": 76200,
         "flowPortCount": 8,
-        "controlPortCount": 10
+        "controlPortCount": 11
     },
     "layers": [
         {
@@ -2191,6 +2319,11 @@
         {
             "componentid": "v_beads_out",
             "connectionid": "channel_9",
+            "type": "NORMALLY_OPEN"
+        },
+        {
+            "componentid": "v_outlet",
+            "connectionid": "channel_10",
             "type": "NORMALLY_OPEN"
         },
         {
