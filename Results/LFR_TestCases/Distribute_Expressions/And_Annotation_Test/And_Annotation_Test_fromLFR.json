@@ -153,7 +153,6 @@
                 "valveRadius": 1200,
                 "gap": 600,
                 "depth": 250,
-                "rotation": 0.0,
                 "position": [
                     -1,
                     -1
@@ -229,7 +228,6 @@
                 "valveRadius": 1200,
                 "gap": 600,
                 "depth": 250,
-                "rotation": 0.0,
                 "position": [
                     -1,
                     -1
@@ -305,7 +303,6 @@
                 "valveRadius": 1200,
                 "gap": 600,
                 "depth": 250,
-                "rotation": 0.0,
                 "position": [
                     -1,
                     -1
@@ -346,7 +343,7 @@
         {
             "sinks": [
                 {
-                    "component": "port_2",
+                    "component": "port_4",
                     "port": "1"
                 }
             ],
@@ -399,14 +396,14 @@
         {
             "sinks": [
                 {
-                    "component": "port_2",
+                    "component": "port_4",
                     "port": "1"
                 }
             ],
             "name": "channel_2",
             "id": "channel_2",
             "source": {
-                "component": "port_3",
+                "component": "port_2",
                 "port": "1"
             },
             "params": {
@@ -452,14 +449,14 @@
         {
             "sinks": [
                 {
-                    "component": "port_2",
+                    "component": "port_4",
                     "port": "1"
                 }
             ],
             "name": "channel_3",
             "id": "channel_3",
             "source": {
-                "component": "port_4",
+                "component": "port_3",
                 "port": "1"
             },
             "params": {
@@ -709,19 +706,19 @@
     "valves": [
         {
             "componentid": "valve_0",
-            "connectionid": "channel_2",
+            "connectionid": "channel_1",
             "type": "NORMALLY_OPEN",
             "controlportid": "Cport_0"
         },
         {
             "componentid": "valve_1",
-            "connectionid": "channel_3",
+            "connectionid": "channel_2",
             "type": "NORMALLY_OPEN",
             "controlportid": "Cport_1"
         },
         {
             "componentid": "valve_2",
-            "connectionid": "channel_1",
+            "connectionid": "channel_3",
             "type": "NORMALLY_OPEN",
             "controlportid": "Cport_2"
         }

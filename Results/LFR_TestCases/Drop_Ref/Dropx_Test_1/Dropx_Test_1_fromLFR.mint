@@ -4,9 +4,9 @@ DEVICE Dropx_Test_1
 
 LAYER FLOW 
 
-NOZZLE DROPLET GENERATOR nozzle_droplet_generator_1 componentSpacing=2000.0 orificeSize=200.0 orificeLength=400.0 oilInputWidth=800.0 waterInputWidth=600.0 outputWidth=600.0 outputLength=600.0 rotation=0.0 mirrorByX=0.0 mirrorByY=0.0 depth=250.0 ;
 PORT port_1 componentSpacing=2000.0 portRadius=1000.0 depth=1100.0 ;
 PORT port_2 componentSpacing=2000.0 portRadius=1000.0 depth=1100.0 ;
+NOZZLE DROPLET GENERATOR nozzle_droplet_generator_1 componentSpacing=2000.0 orificeSize=200.0 orificeLength=400.0 oilInputWidth=800.0 waterInputWidth=600.0 outputWidth=600.0 outputLength=600.0 mirrorByX=0.0 mirrorByY=0.0 depth=250.0 ;
 
 
 

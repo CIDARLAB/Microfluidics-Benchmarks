@@ -95,6 +95,13 @@ Generated outputs (MINT, JSON, placed/routed JSON, logs, SVG) produced by Neptun
 - `Results/Quick_Examples/<stem>/`
 - `Results/Quick_Test/<Category>/<Stem>/` (from `run_all_Quick_Test.sh`)
 
+**Unplaced inputs for P&R (`*_fromLFR.json` / `*_fromMINT.json`)** were last regenerated on 2026-12-01 with `run_all_LFR_no_PR.sh` (158/158), `run_all_MINT_no_PR.sh` (265/265) and `run_all_Quick_Examples.sh` (31/31); `Results/Quick_Test/Literature_Benchmarks` matches `run_all_Quick_Test.sh` output byte for byte. LFR compilation is now deterministic (same bytes under any `PYTHONHASHSEED`), so rerunning these scripts on an unchanged source leaves the files untouched. Compared with the previous (2026-10-17) files:
+
+- Many LFR results only renamed ports and channels (`port_N` now follows `finput`/`foutput` declaration order); the netlists are graph-isomorphic. In `Tree_Storage_Bus_Mapping`, `ytree_1` and `ytree_2` swapped names.
+- LFR VALVE3D now carries the rotation inferred from its FLOW channel (`fluigi/valve_geometry.py`), e.g. `rotation=90` in `Logic_04`, `Rotary_16` and `Aj_Rtpcr_8_Primer`.
+- MINT components without an explicit `rotation` no longer get one injected (`LONG CELL TRAP` 270 and `PUMP3D` 90 were dropped).
+- `Device_5_Bacteria_Diagnostics` and `Device_6_Organic_Chemical_Synthesis` under `MINT_TestCases` gained zero-keepout NODEs from their updated sources.
+
 `<Stem>` matches the source filename (`Dx_1`, `Mfd_005_Chip`, …). Inner artifacts (`dx1_fromLFR.json`, …) may still use the original module id until that case is recompiled. Neptune scripts glob `*_fromLFR.json` / `*_fromMINT.json` / `*_PR.json` so both names work.
 
 **Port conventions in sources:** `CIDAR_Lab_Past_Devices/Rotary_16` YTREE leaves use ports 2–17 (trunk 1). `Base/Transposer_Test.mint` VIA control uses port 1. `Mars/Pre_Processor_Dump.mint` MIXER uses ports 1–2.

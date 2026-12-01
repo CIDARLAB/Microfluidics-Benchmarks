@@ -2,101 +2,6 @@
     "name": "Grad_Cells",
     "components": [
         {
-            "name": "square_cell_trap_1",
-            "id": "square_cell_trap_1",
-            "entity": "SQUARE CELL TRAP",
-            "layers": [
-                "0"
-            ],
-            "params": {
-                "componentSpacing": 2000.0,
-                "rotation": 0.0,
-                "channelWidth": 1000.0,
-                "channelLength": 4000.0,
-                "chamberWidth": 2500.0,
-                "chamberLength": 2500.0,
-                "chamberHeight": 250.0,
-                "mirrorByX": 0.0,
-                "mirrorByY": 0.0,
-                "depth": 250.0,
-                "position": [
-                    -1,
-                    -1
-                ],
-                "ID": "square_cell_trap_1"
-            },
-            "ports": [
-                {
-                    "x": 0,
-                    "y": 2000,
-                    "label": "1",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 4000,
-                    "y": 2000,
-                    "label": "2",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 2000,
-                    "y": 0,
-                    "label": "3",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 2000,
-                    "y": 4000,
-                    "label": "4",
-                    "layer": "FLOW"
-                }
-            ],
-            "x-span": 4000,
-            "y-span": 4000
-        },
-        {
-            "name": "mixer_1",
-            "id": "mixer_1",
-            "entity": "MIXER",
-            "layers": [
-                "0"
-            ],
-            "params": {
-                "componentSpacing": 2000.0,
-                "rotation": 0.0,
-                "channelWidth": 600.0,
-                "bendSpacing": 1400.0,
-                "numberOfBends": 1.0,
-                "bendLength": 2000.0,
-                "mirrorByX": 0.0,
-                "mirrorByY": 0.0,
-                "depth": 250.0,
-                "edgeBend1": 300.0,
-                "edgeBend2": 300.0,
-                "position": [
-                    -1,
-                    -1
-                ],
-                "ID": "mixer_1"
-            },
-            "ports": [
-                {
-                    "x": 1600.0,
-                    "y": 300.0,
-                    "label": "1",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 1600.0,
-                    "y": 4300.0,
-                    "label": "2",
-                    "layer": "FLOW"
-                }
-            ],
-            "x-span": 3200,
-            "y-span": 4600
-        },
-        {
             "name": "port_1",
             "id": "port_1",
             "entity": "PORT",
@@ -181,6 +86,58 @@
             "y-span": 2000
         },
         {
+            "name": "square_cell_trap_1",
+            "id": "square_cell_trap_1",
+            "entity": "SQUARE CELL TRAP",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "channelWidth": 1000.0,
+                "channelLength": 4000.0,
+                "chamberWidth": 2500.0,
+                "chamberLength": 2500.0,
+                "chamberHeight": 250.0,
+                "mirrorByX": 0.0,
+                "mirrorByY": 0.0,
+                "depth": 250.0,
+                "position": [
+                    -1,
+                    -1
+                ],
+                "ID": "square_cell_trap_1"
+            },
+            "ports": [
+                {
+                    "x": 0,
+                    "y": 2000,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 4000,
+                    "y": 2000,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 2000,
+                    "y": 0,
+                    "label": "3",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 2000,
+                    "y": 4000,
+                    "label": "4",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 4000,
+            "y-span": 4000
+        },
+        {
             "name": "square_cell_trap_2",
             "id": "square_cell_trap_2",
             "entity": "SQUARE CELL TRAP",
@@ -189,7 +146,6 @@
             ],
             "params": {
                 "componentSpacing": 2000.0,
-                "rotation": 0.0,
                 "channelWidth": 1000.0,
                 "channelLength": 4000.0,
                 "chamberWidth": 2500.0,
@@ -242,7 +198,6 @@
             ],
             "params": {
                 "componentSpacing": 2000.0,
-                "rotation": 0.0,
                 "channelWidth": 1000.0,
                 "channelLength": 4000.0,
                 "chamberWidth": 2500.0,
@@ -295,7 +250,6 @@
             ],
             "params": {
                 "componentSpacing": 2000.0,
-                "rotation": 0.0,
                 "channelWidth": 1000.0,
                 "channelLength": 4000.0,
                 "chamberWidth": 2500.0,
@@ -340,6 +294,47 @@
             "y-span": 4000
         },
         {
+            "name": "mixer_1",
+            "id": "mixer_1",
+            "entity": "MIXER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "channelWidth": 600.0,
+                "bendSpacing": 1400.0,
+                "numberOfBends": 1.0,
+                "bendLength": 2000.0,
+                "mirrorByX": 0.0,
+                "mirrorByY": 0.0,
+                "depth": 250.0,
+                "edgeBend1": 300.0,
+                "edgeBend2": 300.0,
+                "position": [
+                    -1,
+                    -1
+                ],
+                "ID": "mixer_1"
+            },
+            "ports": [
+                {
+                    "x": 1600.0,
+                    "y": 300.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 1600.0,
+                    "y": 4300.0,
+                    "label": "2",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 3200,
+            "y-span": 4600
+        },
+        {
             "name": "mixer_2",
             "id": "mixer_2",
             "entity": "MIXER",
@@ -348,7 +343,6 @@
             ],
             "params": {
                 "componentSpacing": 2000.0,
-                "rotation": 0.0,
                 "channelWidth": 600.0,
                 "bendSpacing": 1400.0,
                 "numberOfBends": 1.0,
@@ -421,7 +415,6 @@
                 "valveRadius": 1200,
                 "gap": 600,
                 "depth": 250,
-                "rotation": 0.0,
                 "position": [
                     -1,
                     -1
@@ -497,7 +490,6 @@
                 "valveRadius": 1200,
                 "gap": 600,
                 "depth": 250,
-                "rotation": 0.0,
                 "position": [
                     -1,
                     -1
@@ -538,15 +530,15 @@
         {
             "sinks": [
                 {
-                    "component": "square_cell_trap_1",
+                    "component": "mixer_1",
                     "port": "1"
                 }
             ],
             "name": "channel_1",
             "id": "channel_1",
             "source": {
-                "component": "mixer_1",
-                "port": "2"
+                "component": "port_1",
+                "port": "1"
             },
             "params": {
                 "crossSection": 1,
@@ -591,15 +583,15 @@
         {
             "sinks": [
                 {
-                    "component": "port_3",
+                    "component": "mixer_2",
                     "port": "1"
                 }
             ],
             "name": "channel_2",
             "id": "channel_2",
             "source": {
-                "component": "square_cell_trap_1",
-                "port": "2"
+                "component": "port_1",
+                "port": "1"
             },
             "params": {
                 "crossSection": 1,
@@ -644,15 +636,15 @@
         {
             "sinks": [
                 {
-                    "component": "square_cell_trap_2",
+                    "component": "mixer_1",
                     "port": "1"
                 }
             ],
             "name": "channel_3",
             "id": "channel_3",
             "source": {
-                "component": "mixer_1",
-                "port": "2"
+                "component": "port_2",
+                "port": "1"
             },
             "params": {
                 "crossSection": 1,
@@ -704,7 +696,7 @@
             "name": "channel_4",
             "id": "channel_4",
             "source": {
-                "component": "square_cell_trap_2",
+                "component": "square_cell_trap_1",
                 "port": "2"
             },
             "params": {
@@ -750,14 +742,14 @@
         {
             "sinks": [
                 {
-                    "component": "square_cell_trap_3",
+                    "component": "port_3",
                     "port": "1"
                 }
             ],
             "name": "channel_5",
             "id": "channel_5",
             "source": {
-                "component": "mixer_1",
+                "component": "square_cell_trap_2",
                 "port": "2"
             },
             "params": {
@@ -856,14 +848,14 @@
         {
             "sinks": [
                 {
-                    "component": "square_cell_trap_4",
+                    "component": "port_3",
                     "port": "1"
                 }
             ],
             "name": "channel_7",
             "id": "channel_7",
             "source": {
-                "component": "mixer_1",
+                "component": "square_cell_trap_4",
                 "port": "2"
             },
             "params": {
@@ -916,7 +908,7 @@
             "name": "channel_8",
             "id": "channel_8",
             "source": {
-                "component": "square_cell_trap_4",
+                "component": "mixer_2",
                 "port": "2"
             },
             "params": {
@@ -962,15 +954,15 @@
         {
             "sinks": [
                 {
-                    "component": "mixer_1",
+                    "component": "square_cell_trap_1",
                     "port": "1"
                 }
             ],
             "name": "channel_9",
             "id": "channel_9",
             "source": {
-                "component": "port_1",
-                "port": "1"
+                "component": "mixer_1",
+                "port": "2"
             },
             "params": {
                 "crossSection": 1,
@@ -1015,15 +1007,15 @@
         {
             "sinks": [
                 {
-                    "component": "mixer_1",
+                    "component": "square_cell_trap_2",
                     "port": "1"
                 }
             ],
             "name": "channel_10",
             "id": "channel_10",
             "source": {
-                "component": "port_2",
-                "port": "1"
+                "component": "mixer_1",
+                "port": "2"
             },
             "params": {
                 "crossSection": 1,
@@ -1068,15 +1060,15 @@
         {
             "sinks": [
                 {
-                    "component": "mixer_2",
+                    "component": "square_cell_trap_3",
                     "port": "1"
                 }
             ],
             "name": "channel_11",
             "id": "channel_11",
             "source": {
-                "component": "port_1",
-                "port": "1"
+                "component": "mixer_1",
+                "port": "2"
             },
             "params": {
                 "crossSection": 1,
@@ -1121,14 +1113,14 @@
         {
             "sinks": [
                 {
-                    "component": "port_3",
+                    "component": "square_cell_trap_4",
                     "port": "1"
                 }
             ],
             "name": "channel_12",
             "id": "channel_12",
             "source": {
-                "component": "mixer_2",
+                "component": "mixer_1",
                 "port": "2"
             },
             "params": {
@@ -1316,13 +1308,13 @@
     "valves": [
         {
             "componentid": "valve_0",
-            "connectionid": "channel_12",
+            "connectionid": "channel_8",
             "type": "NORMALLY_OPEN",
             "controlportid": "Cport_0"
         },
         {
             "componentid": "valve_1",
-            "connectionid": "channel_12",
+            "connectionid": "channel_8",
             "type": "NORMALLY_OPEN",
             "controlportid": "Cport_1"
         }

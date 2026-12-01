@@ -4,9 +4,9 @@ DEVICE Instance_Mapping
 
 LAYER FLOW 
 
-MIXER mixer_1 componentSpacing=2000.0 rotation=0.0 channelWidth=600.0 bendSpacing=1400.0 numberOfBends=1.0 bendLength=2000.0 mirrorByX=0.0 mirrorByY=0.0 depth=250.0 edgeBend1=300.0 edgeBend2=300.0 ;
 PORT port_1 componentSpacing=2000.0 portRadius=1000.0 depth=1100.0 ;
 PORT port_2 componentSpacing=2000.0 portRadius=1000.0 depth=1100.0 ;
+MIXER mixer_1 componentSpacing=2000.0 channelWidth=600.0 bendSpacing=1400.0 numberOfBends=1.0 bendLength=2000.0 mirrorByX=0.0 mirrorByY=0.0 depth=250.0 edgeBend1=300.0 edgeBend2=300.0 ;
 
 
 
