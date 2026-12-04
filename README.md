@@ -53,7 +53,7 @@ MINT design files (`.mint`). **265** cases. Used when the pipeline starts from M
 | `Constraints/` | Layout constraint tests |
 | `Primitive/` | Primitive-level devices (mixer, valve, pump, …) |
 | `COVID/`, `Distribute_Expressions/`, `Distribute_Library/`, `Expressions/` | Same groups as LFR |
-| `Literature_Benchmarks/`, `Mars/`, `Protocols/`, `Technology_Mapping/`, `Transport_Networks/`, `Ghissues/`, `Graph_Coverage/` | Same groups as LFR |
+| `Mars/`, `Protocols/`, `Technology_Mapping/`, `Transport_Networks/`, `Ghissues/`, `Graph_Coverage/` | Same groups as LFR |
 
 ### Quick_Examples/
 
