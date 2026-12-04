@@ -132,11 +132,8 @@ Cryptic stems were given semantic `Xxx_Yyy` names; remaining files were converte
 | LFR | `Graph_Coverage/tree_fanin.lfr` | `Graph_Coverage/Tree_Fanin.lfr` |
 | LFR | `Graph_Coverage/tree_fanout.lfr` | `Graph_Coverage/Tree_Fanout.lfr` |
 | LFR | `Literature_Benchmarks/device1_sc_rna_seq.lfr` | `Literature_Benchmarks/Device_1_Sc_Rna_Seq.lfr` |
-| LFR | `Literature_Benchmarks/device2_artificial_cells.lfr` | `Literature_Benchmarks/Device_2_Artificial_Cells.lfr` |
-| LFR | `Literature_Benchmarks/device4_molecular_diagnostics.lfr` | `Literature_Benchmarks/Device_4_Molecular_Diagnostics.lfr` |
 | LFR | `Literature_Benchmarks/device5_bacteria_diagnostics.lfr` | `Literature_Benchmarks/Device_5_Bacteria_Diagnostics.lfr` |
 | LFR | `Literature_Benchmarks/device6_organic_chemical_synthesis.lfr` | `Literature_Benchmarks/Device_6_Organic_Chemical_Synthesis.lfr` |
-| LFR | `Literature_Benchmarks/device7_enzyme_screening.lfr` | `Literature_Benchmarks/Device_7_Enzyme_Screening.lfr` |
 | LFR | `Mars/antibiotic_resistance.lfr` | `Mars/Antibiotic_Resistance.lfr` |
 | LFR | `Mars/cell_lysis.lfr` | `Mars/Cell_Lysis.lfr` |
 | LFR | `Mars/dna_digest.lfr` | `Mars/Dna_Digest.lfr` |
@@ -362,11 +359,8 @@ Cryptic stems were given semantic `Xxx_Yyy` names; remaining files were converte
 | MINT | `Grid/grid_15.mint` | `Grid/Grid_15.mint` |
 | MINT | `Grid/grid_16.mint` | `Grid/Grid_16.mint` |
 | MINT | `Literature_Benchmarks/device1_sc_rna_seq.mint` | `Literature_Benchmarks/Device_1_Sc_Rna_Seq.mint` |
-| MINT | `Literature_Benchmarks/device2_artificial_cells.mint` | `Literature_Benchmarks/Device_2_Artificial_Cells.mint` |
-| MINT | `Literature_Benchmarks/device4_molecular_diagnostics.mint` | `Literature_Benchmarks/Device_4_Molecular_Diagnostics.mint` |
 | MINT | `Literature_Benchmarks/device5_bacteria_diagnostics.mint` | `Literature_Benchmarks/Device_5_Bacteria_Diagnostics.mint` |
 | MINT | `Literature_Benchmarks/device6_organic_chemical_synthesis.mint` | `Literature_Benchmarks/Device_6_Organic_Chemical_Synthesis.mint` |
-| MINT | `Literature_Benchmarks/device7_enzyme_screening.mint` | `Literature_Benchmarks/Device_7_Enzyme_Screening.mint` |
 | MINT | `Mars/DNA_Digest.mint` | `Mars/Dna_Digest.mint` |
 | MINT | `Mars/antibiotic_resistance.mint` | `Mars/Antibiotic_Resistance.mint` |
 | MINT | `Mars/cell_lysis.mint` | `Mars/Cell_Lysis.mint` |

@@ -69,22 +69,11 @@ PREFIX_TO_FUNCTION: dict[str, tuple[str, ...]] = {
 FILE_TO_FUNCTION: dict[str, tuple[str, ...]] = {
     # Literature exemplars
     "Literature_Benchmarks/Device_1_Sc_Rna_Seq.lfr": ("scRNA-seq",),
-    "Literature_Benchmarks/Device_2_Artificial_Cells.lfr": (
-        "Artificial cells",
-        "Enzyme screening",
-    ),
-    "Literature_Benchmarks/Device_4_Molecular_Diagnostics.lfr": (
-        "Molecular diagnostics",
-    ),
     "Literature_Benchmarks/Device_5_Bacteria_Diagnostics.lfr": (
         "Bacteria diagnostics",
     ),
     "Literature_Benchmarks/Device_6_Organic_Chemical_Synthesis.lfr": (
         "Organic synthesis",
-    ),
-    "Literature_Benchmarks/Device_7_Enzyme_Screening.lfr": (
-        "Enzyme screening",
-        "Artificial cells",
     ),
     # Protocols / Mars
     "Protocols/Directed_Evolution.lfr": ("Directed evolution",),

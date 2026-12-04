@@ -96,11 +96,9 @@ Counts are **assignments**. A whole provenance folder is listed when every file 
 - `LFR_TestCases/Protocols/Cell_Sorting.lfr` (multi-function included)
 - `LFR_TestCases/Mars/Sorting.lfr` (multi-function included)
 
-### 2. Artificial cells (29)
+### 2. Artificial cells (26)
 
 - `LFR_TestCases/Drop_Ref/` (entire folder) (multi-function included)
-- `LFR_TestCases/Literature_Benchmarks/Device_2_Artificial_Cells.lfr` (multi-function included)
-- `LFR_TestCases/Literature_Benchmarks/Device_7_Enzyme_Screening.lfr` (multi-function included)
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Dual_Lane_Droplet.lfr` (multi-function included)
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Microdroplet.lfr` (multi-function included)
 - `Quick_Examples/import_droplet_reaction.lfr` (multi-function included)
@@ -111,10 +109,9 @@ Counts are **assignments**. A whole provenance folder is listed when every file 
 - `LFR_TestCases/Mars/Transformation.lfr`
 - `LFR_TestCases/Mars/Sorting.lfr` (multi-function included)
 
-### 4. Molecular diagnostics (18)
+### 4. Molecular diagnostics (17)
 
 - `LFR_TestCases/COVID/` (entire folder; `Part_1_Rna_Prep.lfr` is multi-function included)
-- `LFR_TestCases/Literature_Benchmarks/Device_4_Molecular_Diagnostics.lfr`
 - `LFR_TestCases/Mars/Pcr.lfr`
 - `LFR_TestCases/Mars/Fluorescence.lfr`
 - `LFR_TestCases/Mars/Ligation.lfr`
@@ -127,7 +124,7 @@ Counts are **assignments**. A whole provenance folder is listed when every file 
 - `LFR_TestCases/Mars/Antibiotic_Resistance.lfr`
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Microalgal_Bioassay.lfr`
 
-### 6. Organic synthesis (25)
+### 6. Organic synthesis (21)
 
 Lee / deMello literature device (not dual-labeled with crystallization):
 
@@ -156,12 +153,10 @@ Tree / gradient plumbing (also class 9):
 - `LFR_TestCases/Technology_Mapping/N_Greater_M_Map.lfr` (multi-function included)
 - `LFR_TestCases/Transport_Networks/One_To_8.lfr` (multi-function included)
 
-### 7. Enzyme screening (30)
+### 7. Enzyme screening (27)
 
-- `LFR_TestCases/Literature_Benchmarks/Device_7_Enzyme_Screening.lfr` (multi-function included)
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Kinetics.lfr`
 - `LFR_TestCases/Drop_Ref/` (entire folder) (multi-function included)
-- `LFR_TestCases/Literature_Benchmarks/Device_2_Artificial_Cells.lfr` (multi-function included)
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Dual_Lane_Droplet.lfr` (multi-function included)
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Microdroplet.lfr` (multi-function included)
 - `Quick_Examples/import_droplet_reaction.lfr` (multi-function included)
@@ -187,7 +182,7 @@ The MEMS extraction chip of Chen et al. (2008) is not present as an LFR file.
 - `LFR_TestCases/Distribute_Library/Hv_Storage_Grid_*.lfr` (multi-function included)
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/MUX_96_Chambers.lfr` (multi-function included)
 
-### 10. Multiplexed addressing (23)
+### 10. Multiplexed addressing (18)
 
 - `LFR_TestCases/Distribute_Library/MUX_*.lfr`
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Inlet_16.lfr`
@@ -235,23 +230,23 @@ Remaining `Quick_Examples/` demos:
 
 ## Summary counts
 
-Unique LFR files: **176**. Assignments: **236**. Multi-function files: **59**.
+Unique LFR files: **180**. Assignments: **237**. Multi-function files: **56**.
 
 | # | Functional class | Assignments | Of which multi-function |
 |---|------------------|------------:|------------------------:|
 | 1 | scRNA-seq | 21 | 15 |
-| 2 | Artificial cells | 29 | 29 |
+| 2 | Artificial cells | 26 | 26 |
 | 3 | Directed evolution | 4 | 2 |
-| 4 | Molecular diagnostics | 18 | 3 |
+| 4 | Molecular diagnostics | 17 | 3 |
 | 5 | Bacteria diagnostics | 3 | 0 |
-| 6 | Organic synthesis | 25 | 12 |
-| 7 | Enzyme screening | 30 | 29 |
+| 6 | Organic synthesis | 21 | 12 |
+| 7 | Enzyme screening | 27 | 26 |
 | 8 | Nucleic acid extraction | 3 | 3 |
 | 9 | Protein crystallization | 25 | 25 |
-| 10 | Multiplexed addressing | 23 | 1 |
+| 10 | Multiplexed addressing | 18 | 1 |
 | 11 | Transposer | 7 | 0 |
-| — | Other | 48 | 0 |
-| | **Assignment total** | **236** | |
-| | **Unique files** | **176** | |
+| — | Other | 65 | 0 |
+| | **Assignment total** | **237** | |
+| | **Unique files** | **180** | |
 
 Original Device 10 (protein–DNA interaction) is not a row: it has no LFR case; class 10 is multiplexed addressing.

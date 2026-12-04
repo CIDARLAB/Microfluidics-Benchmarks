@@ -14,7 +14,7 @@ Neptune batch scripts live in the parent repo (`Neptune_2026/scripts/`). From th
 poetry run ./scripts/run_all_LFR.sh              # every LFR_TestCases/**/*.lfr → *_PR.json
 poetry run ./scripts/run_all_MINT.sh             # every MINT_TestCases/**/*.mint → *_PR.json
 poetry run ./scripts/run_all_Quick_Examples.sh   # top-level Quick_Examples demos only
-poetry run ./scripts/run_all_Quick_Test.sh       # Quick_Test Literature_Benchmarks MINT subset
+poetry run ./scripts/run_all_Quick_Test.sh       # Quick_Test MINT subset (Literature_Benchmarks + Functional_Chips)
 poetry run ./scripts/run_all_LFR_no_PR.sh        # LFR compile only (no TREE-PLACE)
 poetry run ./scripts/run_all_MINT_no_PR.sh       # MINT compile only (no TREE-PLACE)
 poetry run ./scripts/run_all_Quick_Examples_no_PR.sh  # Quick_Examples compile only
@@ -32,7 +32,7 @@ LFR (Liquid Flow Representation) design files (`.lfr`). **157** cases. Each subf
 | `COVID/` | COVID-related protocols (CRISPR, RT-PCR, ELISA, …) |
 | `Distribute_Expressions/`, `Distribute_Library/` | Distribution expressions and reusable mux / grid / transposer library |
 | `Expressions/` | Expression benchmarks |
-| `Literature_Benchmarks/` | Encoded literature devices (scRNA-seq, artificial cells, molecular diagnostics, bacteria diagnostics, organic synthesis, enzyme screening). Numbered functional remap (assays 1–9, structural 10–11, Other): `CategoryMapping.md` |
+| `Literature_Benchmarks/` | Encoded literature devices (scRNA-seq, bacteria diagnostics, organic synthesis). Numbered functional remap (assays 1–9, structural 10–11, Other): `CategoryMapping.md` |
 | `Graph_Coverage/` | Leftover coverage cases (`Tree_Fanin`, `Tree_Fanout`) |
 | `Technology_Mapping/` | Technology-mapping benchmarks |
 | `Mars/` | MARS / iGEM 2017 BostonU devices (PCR, sorting, transformation, …) |
@@ -74,13 +74,13 @@ Small LFR/MINT demos for one-off runs. Neptune `run_all_Quick_Examples.sh` synth
 
 ### Quick_Test/
 
-Focused MINT re-run suite: **`Literature_Benchmarks/`** devices only (Device_2 / 4 / 5 / 6 / 7). Details: `Quick_Test/README.md`. From Neptune root:
+Focused MINT re-run suite: **`Literature_Benchmarks/`** (literature devices 1–3) and **`Functional_Chips/`** (functional chips 1–3, not from literature). Details: `Quick_Test/README.md`. From Neptune root:
 
 ```sh
 poetry run ./scripts/run_all_Quick_Test.sh
 ```
 
-Results: `Results/Quick_Test/Literature_Benchmarks/<Stem>/` (`*_PR.json` only; fluigi polish off). Not part of `run_all_Quick_Examples.sh`.
+Results: `Results/Quick_Test/<Category>/<Stem>/` (`*_PR.json` only; fluigi polish off). Not part of `run_all_Quick_Examples.sh`.
 
 ### MINT_Illegal_Control_Fanin/
 
