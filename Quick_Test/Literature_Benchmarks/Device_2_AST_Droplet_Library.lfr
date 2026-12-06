@@ -1,0 +1,27 @@
+// Derived from Device_2_AST_Droplet_Library.mint (Postek & Garstecki 2022, Scheme 1).
+// Logic: four sample units; in each, the deposited sample is pushed by oil
+// and joined by a carrier-oil stream. The four droplet streams converge and
+// pass one serpentine before leaving for off-chip incubation / detection.
+// (The per-unit sample VIA and the junction nodes are placed in MINT.)
+module Device_2_AST_Droplet_Library(
+    finput push_1, push_2, push_3, push_4,
+    finput oil_1, oil_2, oil_3, oil_4,
+    foutput out
+);
+    flow merged;
+
+    // unit i: pushed sample + carrier oil
+    assign merged = push_1;
+    assign merged = oil_1;
+    assign merged = push_2;
+    assign merged = oil_2;
+    assign merged = push_3;
+    assign merged = oil_3;
+    assign merged = push_4;
+    assign merged = oil_4;
+
+    // converged droplet train -> serpentine -> outlet
+    #MAP "MIXER" "~"
+    #CONSTRAIN "~" numberOfBends = 4
+    assign out = ~merged;
+endmodule

@@ -1,0 +1,20 @@
+// Derived from Device_3_mRNA_Isolation.mint (Hong et al. 2004, Fig. 1a).
+// Logic only: each valved operation of the chip is one distribute path.
+// Junctions J1-J3, the sieve (trap) valve and the 11-valve placement of
+// the paper are fixed in MINT.
+module Device_3_mRNA_Isolation(
+    finput lysis_in, air_in, cells_in, beads_in,
+    foutput mrna_out, lysis_out, cells_out, beads_out,
+    control c_beads, c_cells, c_lyse, c_air, c_elute
+);
+    // 1) load oligo-dT beads against the sieve valve
+    distribute@(c_beads) begin if (c_beads == 1) beads_out <= beads_in; end
+    // 2) load cells
+    distribute@(c_cells) begin if (c_cells == 1) cells_out <= cells_in; end
+    // 3) lysis buffer lyses cells; lysate passes the trapped beads
+    distribute@(c_lyse) begin if (c_lyse == 1) lysis_out <= lysis_in; end
+    // 4) air purge
+    distribute@(c_air) begin if (c_air == 1) lysis_out <= air_in; end
+    // 5) elute purified mRNA to the output
+    distribute@(c_elute) begin if (c_elute == 1) mrna_out <= lysis_in; end
+endmodule

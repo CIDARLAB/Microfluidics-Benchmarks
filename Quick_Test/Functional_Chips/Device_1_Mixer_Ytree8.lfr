@@ -1,0 +1,12 @@
+// Derived from Device_1_Mixer_Ytree8.mint (functional chip).
+// Two inlets mix in one serpentine, then a 1-to-8 Y-tree splits to 8 outlets.
+module Device_1_Mixer_Ytree8(
+    finput in_a, in_b,
+    foutput [0:7] out
+);
+    flow mixed;
+    assign mixed = in_a + in_b;
+
+    #MAP "YTREE" "assign"
+    assign out[0:7] = mixed;
+endmodule

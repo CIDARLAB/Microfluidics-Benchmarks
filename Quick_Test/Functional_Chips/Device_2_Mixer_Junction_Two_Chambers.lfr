@@ -1,0 +1,26 @@
+// Derived from Device_2_Mixer_Junction_Two_Chambers.mint (functional chip).
+// in_a passes a mixer, joins in_b at a junction, and the junction feeds two
+// chambers (DIY black boxes). Chamber 1 has two outlets, chamber 2 one.
+`import "../../Quick_Examples/library/DIYcomponent.lfr"
+
+module Device_2_Mixer_Junction_Two_Chambers(
+    finput in_a, in_b,
+    foutput out_1a, out_1b, out_2
+);
+    flow premixed, junction, ch1_out;
+
+    #MAP "MIXER" "~"
+    assign premixed = ~in_a;
+    assign junction = premixed;
+    assign junction = in_b;
+
+    DIYcomponent #(length=8000, width=6000, depth=250) chamber_1(
+        .up(ch1_out), .right(None), .down(junction), .left(None)
+    );
+    assign out_1a = ch1_out;
+    assign out_1b = ch1_out;
+
+    DIYcomponent #(length=8000, width=6000, depth=250) chamber_2(
+        .up(out_2), .right(None), .down(junction), .left(None)
+    );
+endmodule
