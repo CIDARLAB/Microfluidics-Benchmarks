@@ -1,0 +1,26 @@
+// Cross_DIY_Four_Ports: cross-shaped chip with a DIY component in the centre.
+//
+//                 port_b
+//                   |   (short)
+//   port_a ------- chip ---- port_c
+//        (long)     |   (short)
+//                 port_d
+//
+// port_a feeds the DIY component on its left side (terminal 4); the other
+// three sides go to port_b (up, 1), port_c (right, 2) and port_d (down, 3).
+//
+// Channel length is a layout detail that LFR cannot express: a plain
+// pass-through assign has no construction node to hold #CONSTRAIN "CHANNEL",
+// and TREE-PLACE does not read per-channel length. The long port_a arm is set
+// in Cross_DIY_Four_Ports.mint through port_a's keepout (componentSpacing),
+// which TREE-PLACE uses as the minimum gap to the DIY component.
+`import "../../Quick_Examples/library/DIYcomponent.lfr"
+
+module Cross_DIY_Four_Ports(
+    finput port_a,
+    foutput port_b, port_c, port_d
+);
+    DIYcomponent #(length=8000, width=8000, depth=250) chip(
+        .up(port_b), .right(port_c), .down(port_d), .left(port_a)
+    );
+endmodule

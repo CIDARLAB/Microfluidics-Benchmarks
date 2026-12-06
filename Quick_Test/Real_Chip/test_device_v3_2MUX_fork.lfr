@@ -1,0 +1,40 @@
+// test_device_v3_2MUX_fork (Real_Chip copy) — same body as
+// Quick_Examples/test_device_v3_2MUX_fork.lfr, with one change: the lateral
+// tap off the mid trunk no longer ends in a VIA. It runs out a short way to a
+// point junction, then splits perpendicular into two PORTs (a T).
+//
+//   in[0:3] --MUX (4-to-1)--> mid --MUX (1-to-4)--> out[0:3]
+//                              |
+//                              | (short)
+//                   tap[0] ---split--- tap[1]
+//
+// `split` is a zero-keepout NODE (componentSpacing=0, radius=0), so the three
+// channels meet on one point (see docs/NODE_ZERO_KEEPOUT_PR_NOTE.md).
+//
+// Compile note: pylfr only treats a VIA as a trunk tap that hangs off one MUX
+// (edge_generation._TRUNK_TAP_MINTS). A NODE on `mid` is wired to both MUX
+// trunk ends, so compile_lfr emits an extra `mux_1 1 -> node_1` CHANNEL (a
+// loop with the trunk). test_device_v3_2MUX_fork.mint drops that channel and
+// keeps `mux_2 1 -> node_1`, the same end the original VIA used.
+// Compile keeps the mux_1 1 <-> mux_2 1 trunk (like v2). Port 1 is the
+// single-port side of each MUX. Compile attaches Super_MUX CONTROL pads (do not
+// declare extra control IO here).
+module test_device_v3_2MUX_fork(
+    finput [0:3] in,
+    foutput [0:3] out,
+    foutput [0:1] tap
+);
+    flow mid;
+    #MAP "MUX" "assign"
+    assign mid = in[0:3];
+    #MAP "MUX" "assign"
+    #CONSTRAIN "assign" rotation = 180
+    assign out[0:3] = mid;
+    #MAP "NODE" "storage"
+    #CONSTRAIN "storage" componentSpacing = 0
+    #CONSTRAIN "storage" radius = 0
+    storage split;
+    assign split = mid;
+    assign tap[0] = split;
+    assign tap[1] = split;
+endmodule
