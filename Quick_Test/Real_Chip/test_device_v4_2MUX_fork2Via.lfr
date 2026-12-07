@@ -1,0 +1,31 @@
+// test_device_v4_2MUX_fork2Via — same body as test_device_v3_2MUX_fork.lfr
+// (this folder), with one change: the lateral tap off the mid trunk no longer
+// ends in a single VIA. It is a TapFork: a short stem perpendicular to the
+// trunk, two prongs parallel to the trunk, each turning back outward to its own
+// VIA (same VIA as v3), both on the same side of the trunk.
+//
+//   in[0:3] --MUX (4-to-1)--> mid --MUX (1-to-4)--> out[0:3]
+//                              |
+//                              +-- TapFork (stem → split → 2 prongs → 2 VIAs)
+//
+// TapFork is imported as ONE component (black-box header, see
+// library/TapFork.lfr in this folder). Like the v3 VIA it hangs off one end of
+// the trunk, so TREE-PLACE places it beside the trunk between the two MUXes;
+// fluigi then draws the fork from user_components/TapFork.json (Neptune repo
+// root). Compile keeps the mux_1 1 <-> mux_2 1 trunk (like v2). Port 1 is the
+// single-port side of each MUX. Compile attaches Super_MUX CONTROL pads (do not
+// declare extra control IO here).
+`import "library/TapFork.lfr"
+
+module test_device_v4_2MUX_fork2Via(
+    finput [0:3] in,
+    foutput [0:3] out
+);
+    flow mid;
+    #MAP "MUX" "assign"
+    assign mid = in[0:3];
+    #MAP "MUX" "assign"
+    #CONSTRAIN "assign" rotation = 180
+    assign out[0:3] = mid;
+    TapFork tap(.inlet(mid));
+endmodule

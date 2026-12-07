@@ -1,6 +1,6 @@
 # Quick_Test
 
-Small MINT subset for batch regression via `scripts/run_all_Quick_Test.sh`.
+Small regression set for `scripts/run_all_Quick_Test.sh`: every `*.mint`, plus every `*.lfr` that has no `*.mint` next to it (LFR-only cases). Files under a `library/` folder are import headers, not cases.
 
 ## Current contents
 
@@ -12,11 +12,13 @@ Small MINT subset for batch regression via `scripts/run_all_Quick_Test.sh`.
 - `Real_Chip/` — chips written LFR-first; the `*.mint` next to each starts from the `compile_lfr` output (`*_fromLFR.mint`, renamed), with layout-only edits noted per chip:
   - `Y_Junction_Node_DIY` — `port_a` and `port_b` merge in a Y at a zero-keepout NODE (`componentSpacing=0`, `radius=0`), then run in line through a DIY component (in left / terminal 4, out right / terminal 2) to `port_c`. In the MINT the ports are renumbered `port_1`..`port_3`.
   - `Cross_DIY_Four_Ports` — cross shape with a DIY component in the centre: `port_a` on the left (terminal 4) through a long arm, `port_b` / `port_c` / `port_d` on the up / right / down sides through short arms. The LFR only gives the topology. The long arm is set in the MINT: `port_1` (= `port_a`) has `componentSpacing=6000` against 2000 on the other ports, and TREE-PLACE keeps at least `componentSpacing(port) + componentSpacing(DIY)` between them. `channel_1` also records `length=minChannelLength=6000`, but TREE-PLACE does not read per-channel length.
-  - `test_device_v3_2MUX_fork` — copy of `Quick_Examples/test_device_v3_2MUX_fork` with one change: the tap off the mid trunk no longer ends in a VIA. It runs a short channel from `mux_2` port 1 to a zero-keepout NODE, which splits perpendicular into two PORTs (`port_9`, `port_10`). `compile_lfr` also wires the NODE to `mux_1` port 1, because pylfr only treats a VIA as a one-sided trunk tap; the MINT drops that extra channel.
-- `*.lfr` next to a `*.mint` in `Literature_Benchmarks/` (`Device_2`, `Device_3`) and `Functional_Chips/` (all three) — LFR written back from the MINT to describe the chip's logic function. They compile with `fluigi synthesize`. LFR cannot place individual valves, so the layout details that match the cited paper are controlled in the MINT. The batch script only reads `*.mint`.
+  - `test_device_v1_MUX_4to1`, `test_device_v1_MUX_1to4`, `test_device_v2_2MUX`, `test_device_v3_2MUX_fork` — LFR-only MUX device demos, moved here from `Quick_Examples/` (inputs and results unchanged; results now under `Results/Quick_Test/Real_Chip/<stem>/`). v1 = standalone 4-to-1 / 1-to-4 MUX; v2 = two MUX4 joined at the 1-port trunk; v3 = v2 plus one VIA tap off the mid trunk. The batch runs them with `fluigi synthesize` (variant 0).
+  - `test_device_v4_2MUX_fork2Via` — v3 with one change: the tap off the mid trunk no longer ends in one VIA but in a `TapFork` part (one component, imported with `library/TapFork.lfr` in this folder): a short stem perpendicular to the trunk, two prongs parallel to the trunk, each turning back outward to its own VIA (same VIA as v3, radius 700 µm), both on the same side of the trunk. Like the VIA it hangs off `mux_2` port 1 only, so TREE-PLACE keeps it beside the trunk between the two MUXes. Geometry: Neptune `user_components/TapFork.json`; see Neptune `docs/LIBRARY_TAP_PARTS.md`. The MINT uses `TAPFORK tapfork_1`.
+  - `library/TapFork.lfr` — the TapFork black-box header (not a case).
+- `*.lfr` next to a `*.mint` in `Literature_Benchmarks/` (`Device_2`, `Device_3`) and `Functional_Chips/` (all three) — LFR written back from the MINT to describe the chip's logic function. They compile with `fluigi synthesize`. LFR cannot place individual valves, so the layout details that match the cited paper are controlled in the MINT. The batch runs the `*.mint`, not these `*.lfr`.
 - LFR can emit a junction NODE: `#MAP "NODE" "storage"` on the next `storage` net, with `#CONSTRAIN "storage" componentSpacing = 0` (and `radius = 0`) for a point junction. Every `assign` that drives that net connects to the NODE. See `Real_Chip/Y_Junction_Node_DIY.lfr`.
 
-Outputs land under `Results/Quick_Test/<Category>/<Stem>/` (`*_fromMINT.json`, `*_fromMINT_PR.json`, topology PDF). Fluigi polish is off: only pure TREE-PLACE `*_PR.json` is written. Zero-keepout NODE behavior: Neptune `docs/NODE_ZERO_KEEPOUT_PR_NOTE.md`.
+Outputs land under `Results/Quick_Test/<Category>/<Stem>/` (`*_fromMINT.json`, `*_fromMINT_PR.json`, topology PDF; LFR-only cases write `*_fromLFR.mint`, `*_fromLFR.json`, `*_fromLFR_PR.json`). Fluigi polish is off: only pure TREE-PLACE `*_PR.json` is written. Zero-keepout NODE behavior: Neptune `docs/NODE_ZERO_KEEPOUT_PR_NOTE.md`.
 
 Env for the batch script:
 

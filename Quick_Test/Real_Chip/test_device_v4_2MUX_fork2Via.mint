@@ -1,4 +1,4 @@
-DEVICE test_device_v3_2MUX_fork
+DEVICE test_device_v4_2MUX_fork2Via
 
 LAYER FLOW 
 
@@ -12,9 +12,7 @@ PORT port_5 ;
 PORT port_6 ;
 PORT port_7 ;
 PORT port_8 ;
-PORT port_9 ;
-PORT port_10 ;
-NODE node_1 componentSpacing=0.0 radius=0.0 ;
+TAPFORK tapfork_1 width=5700.0 length=8400.0 componentSpacing=2000.0 ;
 
 CHANNEL channel_1 from port_1 1 to mux_1 2 RoundedChannel=1 length=1000.0 minChannelLength=1000.0  ;
 CHANNEL channel_2 from port_2 1 to mux_1 3 RoundedChannel=1 length=1000.0 minChannelLength=1000.0  ;
@@ -25,9 +23,7 @@ CHANNEL channel_6 from mux_2 2 to port_5 1 RoundedChannel=1 length=1000.0 minCha
 CHANNEL channel_7 from mux_2 3 to port_6 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0  ;
 CHANNEL channel_8 from mux_2 4 to port_7 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0  ;
 CHANNEL channel_9 from mux_2 5 to port_8 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0  ;
-CHANNEL channel_10 from mux_2 1 to node_1 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0  ;
-CHANNEL channel_11 from node_1 1 to port_9 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0  ;
-CHANNEL channel_12 from node_1 1 to port_10 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0  ;
+CHANNEL channel_10 from mux_2 1 to tapfork_1 1 RoundedChannel=1 length=1000.0 minChannelLength=1000.0  ;
 
  
 

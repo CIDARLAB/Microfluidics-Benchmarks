@@ -1,0 +1,26 @@
+// TapFork — a two-prong fork tapped off a trunk, imported as ONE component.
+//
+//   trunk ──┐
+//           │ stem (perpendicular to the trunk)
+//      ┌────●────┐   prongs run parallel to the trunk,
+//      │         │   then turn back outward
+//      ◎ via_a   ◎ via_b   (two VIAs, radius 700 µm)
+//
+// Usage (bind the single input to the trunk net):
+//
+//   (backtick)import "library/TapFork.lfr"   (path relative to the importing .lfr)
+//   TapFork tap(.inlet(mid));
+//
+// This is a black-box header: one finput, one #MAP-ed dead-end storage net.
+// pylfr turns the instance into a single TAPFORK component on the bound net,
+// hanging off one end of a MUX/TREE trunk (like a VIA). Geometry and the two
+// VIAs come from user_components/TapFork.json (Neptune repo root); fluigi
+// reserves a square for it before TREE-PLACE and draws the fork afterwards
+// (fluigi/blackbox_expand.py). Edit the JSON to change stem/prong lengths.
+module TapFork(
+    finput inlet
+);
+    #MAP "TapFork" "storage"
+    storage body;
+    assign body = inlet;
+endmodule
