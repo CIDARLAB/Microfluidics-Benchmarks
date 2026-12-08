@@ -1,0 +1,32 @@
+// YTreeInlet2 — a Y junction whose two inlet holes sit right on the Y leaves,
+// imported as ONE component.
+//
+//   ◎ inlet_a   ◎ inlet_b    (internal PORTs, radius 1000 µm, 8000 µm apart)
+//       \       /
+//        \     /             straight diagonal legs, 4600 µm deep
+//         \   /
+//           ●  split
+//           │  stem (1000 µm)
+//         outlet  (the single external terminal, bound below)
+//
+// Usage (bind the single terminal to the merged-stream net):
+//
+//   (backtick)import "library/YTreeInlet2.lfr"   (path relative to the importing .lfr)
+//   YTreeInlet2 y(.outlet(junction));
+//
+// This is the source form of a black-box header: one foutput fed by one
+// #MAP-ed storage net (TapFork is the sink form, with one finput). pylfr turns
+// the instance into a single YTREEINLET2 component that drives the bound net,
+// so a DIYcomponent side bound to that net reads it as an input.
+// Geometry comes from user_components/YTreeInlet2.json (Neptune repo root).
+// That JSON sets blackBoxTerminal="edge", so fluigi reserves the real
+// 6600 x 10000 µm box with the terminal on its edge before TREE-PLACE (the
+// part sits inside a chain, not on a trunk) and draws the Y and the two holes
+// afterwards (fluigi/blackbox_expand.py).
+module YTreeInlet2(
+    foutput outlet
+);
+    #MAP "YTreeInlet2" "storage"
+    storage body;
+    assign outlet = body;
+endmodule

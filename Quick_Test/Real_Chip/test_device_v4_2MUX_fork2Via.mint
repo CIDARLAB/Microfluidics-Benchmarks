@@ -12,7 +12,7 @@ PORT port_5 ;
 PORT port_6 ;
 PORT port_7 ;
 PORT port_8 ;
-TAPFORK tapfork_1 width=5700.0 length=8400.0 componentSpacing=2000.0 ;
+TAPFORK tapfork_1 width=9100.0 length=16800.0 componentSpacing=1000.0 ;
 
 CHANNEL channel_1 from port_1 1 to mux_1 2 RoundedChannel=1 length=1000.0 minChannelLength=1000.0  ;
 CHANNEL channel_2 from port_2 1 to mux_1 3 RoundedChannel=1 length=1000.0 minChannelLength=1000.0  ;

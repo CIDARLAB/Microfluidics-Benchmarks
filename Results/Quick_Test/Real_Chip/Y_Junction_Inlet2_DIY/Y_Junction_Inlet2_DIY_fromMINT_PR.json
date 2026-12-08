@@ -1,5 +1,5 @@
 {
-    "name": "Y_Junction_Ytree_DIY",
+    "name": "Y_Junction_Inlet2_DIY",
     "IsPlacedAndRouted": true,
     "components": [
         {
@@ -14,117 +14,10 @@
                 "portRadius": 1000.0,
                 "depth": 1100.0,
                 "position": [
-                    6000.0,
-                    6000.0
+                    10000.0,
+                    29500.0
                 ],
                 "ID": "port_1",
-                "rotation": 0,
-                "mirrorByX": 0
-            },
-            "ports": [
-                {
-                    "x": 1000.0,
-                    "y": 1000.0,
-                    "label": "1",
-                    "layer": "FLOW"
-                }
-            ],
-            "x-span": 2000,
-            "y-span": 2000
-        },
-        {
-            "name": "ytree_1",
-            "id": "ytree_1",
-            "entity": "YTREE",
-            "layers": [
-                "0"
-            ],
-            "params": {
-                "in": 2.0,
-                "out": 1.0,
-                "flowChannelWidth": 600.0,
-                "leafSpace": 4000.0,
-                "stageSpace": 4000.0,
-                "depth": 250.0,
-                "componentSpacing": 1000.0,
-                "mirrorByX": 0,
-                "mirrorByY": 0.0,
-                "position": [
-                    10000.0,
-                    12600.0
-                ],
-                "ID": "ytree_1",
-                "rotation": 180
-            },
-            "ports": [
-                {
-                    "x": 4300.0,
-                    "y": 0.0,
-                    "label": "1",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 8300.0,
-                    "y": 4600.0,
-                    "label": "2",
-                    "layer": "FLOW"
-                },
-                {
-                    "x": 300.0,
-                    "y": 4600.0,
-                    "label": "3",
-                    "layer": "FLOW"
-                }
-            ],
-            "x-span": 8600,
-            "y-span": 4600
-        },
-        {
-            "name": "port_2",
-            "id": "port_2",
-            "entity": "PORT",
-            "layers": [
-                "0"
-            ],
-            "params": {
-                "componentSpacing": 2000.0,
-                "portRadius": 1000.0,
-                "depth": 1100.0,
-                "position": [
-                    14000.0,
-                    6000.0
-                ],
-                "ID": "port_2",
-                "rotation": 0,
-                "mirrorByX": 0
-            },
-            "ports": [
-                {
-                    "x": 1000.0,
-                    "y": 1000.0,
-                    "label": "1",
-                    "layer": "FLOW"
-                }
-            ],
-            "x-span": 2000,
-            "y-span": 2000
-        },
-        {
-            "name": "port_3",
-            "id": "port_3",
-            "entity": "PORT",
-            "layers": [
-                "0"
-            ],
-            "params": {
-                "componentSpacing": 2000.0,
-                "portRadius": 1000.0,
-                "depth": 1100.0,
-                "position": [
-                    10000.0,
-                    31800.0
-                ],
-                "ID": "port_3",
                 "rotation": 0,
                 "mirrorByX": 0
             },
@@ -156,7 +49,7 @@
                 "mirrorByY": 0.0,
                 "position": [
                     10000.0,
-                    23500.0
+                    21200.0
                 ],
                 "ID": "diycomponent_1",
                 "rotation": 90
@@ -189,249 +82,109 @@
             ],
             "x-span": 6000,
             "y-span": 8000
+        },
+        {
+            "name": "ytreeinlet2_1__split",
+            "id": "ytreeinlet2_1__split",
+            "entity": "NODE",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "position": [
+                    10000.0,
+                    10600.0
+                ],
+                "componentSpacing": 0.0,
+                "radius": 0.0,
+                "rotation": 0,
+                "ID": "ytreeinlet2_1__split",
+                "blackBoxParent": "ytreeinlet2_1"
+            },
+            "x-span": 0,
+            "y-span": 0,
+            "ports": [
+                {
+                    "label": "1",
+                    "layer": "FLOW",
+                    "x": 0.0,
+                    "y": 0.0
+                }
+            ]
+        },
+        {
+            "name": "ytreeinlet2_1__inlet_a",
+            "id": "ytreeinlet2_1__inlet_a",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "position": [
+                    14000.0,
+                    6000.0
+                ],
+                "portRadius": 1000.0,
+                "radius": 1000.0,
+                "depth": 1100.0,
+                "componentSpacing": 2000.0,
+                "rotation": 0,
+                "ID": "ytreeinlet2_1__inlet_a",
+                "blackBoxParent": "ytreeinlet2_1"
+            },
+            "x-span": 2000,
+            "y-span": 2000,
+            "ports": [
+                {
+                    "label": "1",
+                    "layer": "FLOW",
+                    "x": 1000.0,
+                    "y": 1000.0
+                }
+            ]
+        },
+        {
+            "name": "ytreeinlet2_1__inlet_b",
+            "id": "ytreeinlet2_1__inlet_b",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "position": [
+                    6000.0,
+                    6000.0
+                ],
+                "portRadius": 1000.0,
+                "radius": 1000.0,
+                "depth": 1100.0,
+                "componentSpacing": 2000.0,
+                "rotation": 0,
+                "ID": "ytreeinlet2_1__inlet_b",
+                "blackBoxParent": "ytreeinlet2_1"
+            },
+            "x-span": 2000,
+            "y-span": 2000,
+            "ports": [
+                {
+                    "label": "1",
+                    "layer": "FLOW",
+                    "x": 1000.0,
+                    "y": 1000.0
+                }
+            ]
         }
     ],
     "connections": [
         {
             "sinks": [
                 {
-                    "component": "ytree_1",
-                    "port": "2"
+                    "component": "port_1",
+                    "port": "1"
                 }
             ],
             "name": "channel_1",
             "id": "channel_1",
-            "source": {
-                "component": "port_1",
-                "port": "1"
-            },
-            "params": {
-                "minChannelLength": 1000.0,
-                "connectionSpacing": 1000,
-                "channelWidth": 600,
-                "width": 600,
-                "crossSection": 1,
-                "length": 1000.0,
-                "start": [
-                    6000.0,
-                    6000.0
-                ],
-                "end": [
-                    6000.0,
-                    10300.0
-                ],
-                "wayPoints": [
-                    [
-                        6000.0,
-                        6000.0
-                    ],
-                    [
-                        6000.0,
-                        10300.0
-                    ]
-                ],
-                "segments": [
-                    [
-                        [
-                            6000.0,
-                            6000.0
-                        ],
-                        [
-                            6000.0,
-                            10300.0
-                        ]
-                    ]
-                ],
-                "ID": "channel_1"
-            },
-            "layer": "0",
-            "paths": [
-                {
-                    "source": {
-                        "component": "port_1",
-                        "port": "1"
-                    },
-                    "sink": {
-                        "component": "ytree_1",
-                        "port": "2"
-                    },
-                    "wayPoints": [
-                        [
-                            6000.0,
-                            6000.0
-                        ],
-                        [
-                            6000.0,
-                            10300.0
-                        ]
-                    ]
-                }
-            ],
-            "entity": "CHANNEL"
-        },
-        {
-            "sinks": [
-                {
-                    "component": "ytree_1",
-                    "port": "3"
-                }
-            ],
-            "name": "channel_2",
-            "id": "channel_2",
-            "source": {
-                "component": "port_2",
-                "port": "1"
-            },
-            "params": {
-                "minChannelLength": 1000.0,
-                "connectionSpacing": 1000,
-                "channelWidth": 600,
-                "width": 600,
-                "crossSection": 1,
-                "length": 1000.0,
-                "start": [
-                    14000.0,
-                    6000.0
-                ],
-                "end": [
-                    14000.0,
-                    10300.0
-                ],
-                "wayPoints": [
-                    [
-                        14000.0,
-                        6000.0
-                    ],
-                    [
-                        14000.0,
-                        10300.0
-                    ]
-                ],
-                "segments": [
-                    [
-                        [
-                            14000.0,
-                            6000.0
-                        ],
-                        [
-                            14000.0,
-                            10300.0
-                        ]
-                    ]
-                ],
-                "ID": "channel_2"
-            },
-            "layer": "0",
-            "paths": [
-                {
-                    "source": {
-                        "component": "port_2",
-                        "port": "1"
-                    },
-                    "sink": {
-                        "component": "ytree_1",
-                        "port": "3"
-                    },
-                    "wayPoints": [
-                        [
-                            14000.0,
-                            6000.0
-                        ],
-                        [
-                            14000.0,
-                            10300.0
-                        ]
-                    ]
-                }
-            ],
-            "entity": "CHANNEL"
-        },
-        {
-            "sinks": [
-                {
-                    "component": "diycomponent_1",
-                    "port": "4"
-                }
-            ],
-            "name": "channel_3",
-            "id": "channel_3",
-            "source": {
-                "component": "ytree_1",
-                "port": "1"
-            },
-            "params": {
-                "minChannelLength": 1000.0,
-                "connectionSpacing": 1000,
-                "channelWidth": 600,
-                "width": 600,
-                "crossSection": 1,
-                "length": 1000.0,
-                "start": [
-                    10000.0,
-                    14900.0
-                ],
-                "end": [
-                    10000.0,
-                    20500.0
-                ],
-                "wayPoints": [
-                    [
-                        10000.0,
-                        14900.0
-                    ],
-                    [
-                        10000.0,
-                        20500.0
-                    ]
-                ],
-                "segments": [
-                    [
-                        [
-                            10000.0,
-                            14900.0
-                        ],
-                        [
-                            10000.0,
-                            20500.0
-                        ]
-                    ]
-                ],
-                "ID": "channel_3"
-            },
-            "layer": "0",
-            "paths": [
-                {
-                    "source": {
-                        "component": "ytree_1",
-                        "port": "1"
-                    },
-                    "sink": {
-                        "component": "diycomponent_1",
-                        "port": "4"
-                    },
-                    "wayPoints": [
-                        [
-                            10000.0,
-                            14900.0
-                        ],
-                        [
-                            10000.0,
-                            20500.0
-                        ]
-                    ]
-                }
-            ],
-            "entity": "CHANNEL"
-        },
-        {
-            "sinks": [
-                {
-                    "component": "port_3",
-                    "port": "1"
-                }
-            ],
-            "name": "channel_4",
-            "id": "channel_4",
             "source": {
                 "component": "diycomponent_1",
                 "port": "2"
@@ -445,35 +198,35 @@
                 "length": 1000.0,
                 "start": [
                     10000.0,
-                    26500.0
+                    24200.0
                 ],
                 "end": [
                     10000.0,
-                    31800.0
+                    29500.0
                 ],
                 "wayPoints": [
                     [
                         10000.0,
-                        26500.0
+                        24200.0
                     ],
                     [
                         10000.0,
-                        31800.0
+                        29500.0
                     ]
                 ],
                 "segments": [
                     [
                         [
                             10000.0,
-                            26500.0
+                            24200.0
                         ],
                         [
                             10000.0,
-                            31800.0
+                            29500.0
                         ]
                     ]
                 ],
-                "ID": "channel_4"
+                "ID": "channel_1"
             },
             "layer": "0",
             "paths": [
@@ -483,29 +236,254 @@
                         "port": "2"
                     },
                     "sink": {
-                        "component": "port_3",
+                        "component": "port_1",
                         "port": "1"
                     },
                     "wayPoints": [
                         [
                             10000.0,
-                            26500.0
+                            24200.0
                         ],
                         [
                             10000.0,
-                            31800.0
+                            29500.0
                         ]
                     ]
                 }
             ],
             "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "diycomponent_1",
+                    "port": "4"
+                }
+            ],
+            "name": "channel_2",
+            "id": "channel_2",
+            "source": {
+                "component": "ytreeinlet2_1__split",
+                "port": "1"
+            },
+            "params": {
+                "minChannelLength": 1000.0,
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "crossSection": 1,
+                "length": 1000.0,
+                "start": [
+                    10000.0,
+                    10600.0
+                ],
+                "end": [
+                    10000.0,
+                    18200.0
+                ],
+                "wayPoints": [
+                    [
+                        10000.0,
+                        10600.0
+                    ],
+                    [
+                        10000.0,
+                        18200.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            10000.0,
+                            10600.0
+                        ],
+                        [
+                            10000.0,
+                            18200.0
+                        ]
+                    ]
+                ],
+                "ID": "channel_2"
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "ytreeinlet2_1__split",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "diycomponent_1",
+                        "port": "4"
+                    },
+                    "wayPoints": [
+                        [
+                            10000.0,
+                            10600.0
+                        ],
+                        [
+                            10000.0,
+                            18200.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "id": "ytreeinlet2_1__leg_a",
+            "name": "ytreeinlet2_1__leg_a",
+            "entity": "CHANNEL",
+            "layer": "0",
+            "source": {
+                "component": "ytreeinlet2_1__split",
+                "port": "1"
+            },
+            "sinks": [
+                {
+                    "component": "ytreeinlet2_1__inlet_a",
+                    "port": "1"
+                }
+            ],
+            "params": {
+                "channelWidth": 600,
+                "width": 600,
+                "ID": "ytreeinlet2_1__leg_a",
+                "blackBoxParent": "ytreeinlet2_1",
+                "wayPoints": [
+                    [
+                        10000.0,
+                        10600.0
+                    ],
+                    [
+                        14000.0,
+                        6000.0
+                    ]
+                ],
+                "start": [
+                    10000.0,
+                    10600.0
+                ],
+                "end": [
+                    14000.0,
+                    6000.0
+                ],
+                "segments": [
+                    [
+                        [
+                            10000.0,
+                            10600.0
+                        ],
+                        [
+                            14000.0,
+                            6000.0
+                        ]
+                    ]
+                ]
+            },
+            "paths": [
+                {
+                    "source": {
+                        "component": "ytreeinlet2_1__split",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "ytreeinlet2_1__inlet_a",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            10000.0,
+                            10600.0
+                        ],
+                        [
+                            14000.0,
+                            6000.0
+                        ]
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "ytreeinlet2_1__leg_b",
+            "name": "ytreeinlet2_1__leg_b",
+            "entity": "CHANNEL",
+            "layer": "0",
+            "source": {
+                "component": "ytreeinlet2_1__split",
+                "port": "1"
+            },
+            "sinks": [
+                {
+                    "component": "ytreeinlet2_1__inlet_b",
+                    "port": "1"
+                }
+            ],
+            "params": {
+                "channelWidth": 600,
+                "width": 600,
+                "ID": "ytreeinlet2_1__leg_b",
+                "blackBoxParent": "ytreeinlet2_1",
+                "wayPoints": [
+                    [
+                        10000.0,
+                        10600.0
+                    ],
+                    [
+                        6000.0,
+                        6000.0
+                    ]
+                ],
+                "start": [
+                    10000.0,
+                    10600.0
+                ],
+                "end": [
+                    6000.0,
+                    6000.0
+                ],
+                "segments": [
+                    [
+                        [
+                            10000.0,
+                            10600.0
+                        ],
+                        [
+                            6000.0,
+                            6000.0
+                        ]
+                    ]
+                ]
+            },
+            "paths": [
+                {
+                    "source": {
+                        "component": "ytreeinlet2_1__split",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "ytreeinlet2_1__inlet_b",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            10000.0,
+                            10600.0
+                        ],
+                        [
+                            6000.0,
+                            6000.0
+                        ]
+                    ]
+                }
+            ]
         }
     ],
     "params": {
         "x-span": 20000.0,
-        "y-span": 37800.0,
-        "length": 37800.0,
-        "flowPortCount": 3,
+        "y-span": 35500.0,
+        "length": 35500.0,
+        "flowPortCount": 1,
         "controlPortCount": 0
     },
     "layers": [

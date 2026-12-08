@@ -1,12 +1,13 @@
 // test_device_v4_2MUX_fork2Via — same body as test_device_v3_2MUX_fork.lfr
 // (this folder), with one change: the lateral tap off the mid trunk no longer
 // ends in a single VIA. It is a TapFork: a short stem perpendicular to the
-// trunk, two prongs parallel to the trunk, each turning back outward to its own
-// VIA (same VIA as v3), both on the same side of the trunk.
+// trunk to a split, then two short prongs (as short as the keepouts allow), each ending in
+// its own VIA (same VIA as v3), both on the same side of the trunk. A valve in
+// the middle of each prong picks which VIA gets the flow.
 //
 //   in[0:3] --MUX (4-to-1)--> mid --MUX (1-to-4)--> out[0:3]
 //                              |
-//                              +-- TapFork (stem → split → 2 prongs → 2 VIAs)
+//                              +-- TapFork (stem → split → 2 valved prongs → 2 VIAs)
 //
 // TapFork is imported as ONE component (black-box header, see
 // library/TapFork.lfr in this folder). Like the v3 VIA it hangs off one end of

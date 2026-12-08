@@ -1,0 +1,30 @@
+// Y_Junction_Inlet2_DIY: two inlets merge in a Y feeding a DIY component in
+// line; the two inlet ports sit directly on the Y leaves (no stub channel
+// between port and Y).
+//
+//   ◎ inlet_a \
+//              >-- junction -- chip (DIY) -- port_c
+//   ◎ inlet_b /
+//
+// The Y and its two inlet holes are one library part, YTreeInlet2
+// (library/YTreeInlet2.lfr, geometry in Neptune user_components/YTreeInlet2.json).
+// TREE-PLACE cannot put a PORT on a YTREE terminal (bodies keep componentSpacing
+// apart), so the holes are internal to the part and drawn after PR.
+// The merged flow enters the DIY component on its left side (terminal 4) and
+// leaves on the opposite right side (terminal 2), on to port_c.
+`import "../../Quick_Examples/library/DIYcomponent.lfr"
+`import "library/YTreeInlet2.lfr"
+
+module Y_Junction_Inlet2_DIY(
+    foutput port_c
+);
+    flow junction;
+
+    // Source-form black box: the part drives junction.
+    YTreeInlet2 y(.outlet(junction));
+
+    // Custom component, inlet and outlet on opposite sides (left -> right).
+    DIYcomponent #(length=8000, width=6000, depth=250) chip(
+        .up(None), .right(port_c), .down(None), .left(junction)
+    );
+endmodule
