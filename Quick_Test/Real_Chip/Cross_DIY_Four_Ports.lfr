@@ -1,28 +1,35 @@
-// Cross_DIY_Four_Ports: cross-shaped chip with a DIY component in the centre.
+// Cross_DIY_Four_Ports: cross-shaped chip, a plain junction in the centre and
+// one DIY placeholder on every arm.
 //
-//                 port_b
-//                   |   (1)
-//   port_a ------- chip -------- port_c
-//        (4)        |   (1)       (2)
-//                 port_d
+//                          ◎ (b)
+//                          |
+//                        [DIY] small chamber
+//                          |
+//   ◎ ----[serpentine]-----●------[ filter ]--- ◎ (c)
+//  (a, inlet)              |
+//                        [DIY] small chamber
+//                          |
+//                          ◎ (d)
 //
-// Arm lengths, clockwise from the longest: a : b : c : d = 4 : 1 : 2 : 1.
+// Arm lengths (junction to hole), clockwise from the longest:
+// a : b : c : d = 4 : 1 : 2 : 1 (32000 : 8000 : 16000 : 8000 µm).
 //
-// port_a feeds the DIY component on its left side (terminal 4); the other
-// three sides go to port_b (up, 1), port_c (right, 2) and port_d (down, 3).
-//
-// Channel length is a layout detail that LFR cannot express: a plain
-// pass-through assign has no construction node to hold #CONSTRAIN "CHANNEL",
-// and TREE-PLACE does not read per-channel length. The arm lengths are set
-// in Cross_DIY_Four_Ports.mint through each port's keepout (componentSpacing),
-// which TREE-PLACE uses as the minimum gap to the DIY component.
-`import "../../Quick_Examples/library/DIYcomponent.lfr"
+// Each arm (channel, DIY placeholder, hole) is one component-library part, and
+// the junction is CrossJunction (four sides like DIYcomponent). The arm lengths
+// and the DIY sizes and positions live in the parts' JSON under
+// user_components/ (Neptune repo root), so this LFR and
+// Cross_DIY_Four_Ports.mint give the same layout. The holes are inside the
+// parts, so the module has no ports of its own.
+`import "library/CrossJunction.lfr"
+`import "library/CrossArmSerpentine.lfr"
+`import "library/CrossArmFilter.lfr"
+`import "library/CrossArmChamber.lfr"
 
-module Cross_DIY_Four_Ports(
-    finput port_a,
-    foutput port_b, port_c, port_d
-);
-    DIYcomponent #(length=8000, width=8000, depth=250) chip(
-        .up(port_b), .right(port_c), .down(port_d), .left(port_a)
-    );
+module Cross_DIY_Four_Ports;
+    flow arm_a, arm_b, arm_c, arm_d;
+    CrossArmSerpentine a(.outlet(arm_a));
+    CrossJunction j(.up(arm_b), .right(arm_c), .down(arm_d), .left(arm_a));
+    CrossArmChamber b(.inlet(arm_b));
+    CrossArmFilter c(.inlet(arm_c));
+    CrossArmChamber d(.inlet(arm_d));
 endmodule

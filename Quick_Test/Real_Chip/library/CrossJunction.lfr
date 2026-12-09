@@ -1,0 +1,28 @@
+// CrossJunction — a four-way channel junction, imported as ONE component.
+//
+//                up (1)
+//                  |
+//   left (4) ------●------ right (2)
+//                  |
+//               down (3)
+//
+// Usage (bind every side to a net, None for an unused side):
+//
+//   (backtick)import "library/CrossJunction.lfr"   (path relative to the importing .lfr)
+//   CrossJunction j(.up(b), .right(c), .down(d), .left(a));
+//
+// Same side interface as DIYcomponent: pylfr binds up/right/down/left to
+// terminals 1..4 and reads a side as an input when its net is already driven.
+// The #MAP makes it a CROSSJUNCTION component (user_components/CrossJunction.json,
+// Neptune repo root): TREE-PLACE sees a 4000 x 4000 µm box with a terminal on
+// each side, so the four arms come out as a cross (a plain NODE has one centre
+// terminal and TREE-PLACE stacks its children in the next row). After PR fluigi
+// replaces the box by a NODE and runs the four channels to it
+// (fluigi/blackbox_expand.py).
+module CrossJunction(
+    finput up, right,
+    foutput down, left
+);
+    #MAP "CrossJunction" "~"
+    assign down = ~up;
+endmodule

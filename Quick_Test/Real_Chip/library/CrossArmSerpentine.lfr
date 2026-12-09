@@ -1,0 +1,24 @@
+// CrossArmSerpentine — the inlet arm of Cross_DIY_Four_Ports, imported as ONE
+// component: hole -> DIYCOMPONENT placeholder (the serpentine mixer, drawn in
+// 3DuF) -> channel to the junction.
+//
+//   ◎ hole ------------ [ DIY ] ------------ junction   (DIY halfway along the arm)
+//
+// Usage (bind the single terminal to the junction side net):
+//
+//   (backtick)import "library/CrossArmSerpentine.lfr"   (path relative to the importing .lfr)
+//   CrossArmSerpentine arm(.outlet(net));
+//
+// Black-box header, source form (one foutput driven by one #MAP-ed storage
+// net, like YTreeInlet2): the fluid enters at the arm's own hole, so the arm
+// drives the bound net. Geometry and the arm's keepout come from
+// user_components/CrossArmSerpentine.json (Neptune repo root); that JSON sets
+// blackBoxTerminal="port", so TREE-PLACE places the part like a PORT at its hole
+// and fluigi draws the arm afterwards (fluigi/blackbox_expand.py).
+module CrossArmSerpentine(
+    foutput outlet
+);
+    #MAP "CrossArmSerpentine" "storage"
+    storage body;
+    assign outlet = body;
+endmodule

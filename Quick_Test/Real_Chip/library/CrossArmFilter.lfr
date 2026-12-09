@@ -1,0 +1,22 @@
+// CrossArmFilter — one arm of Cross_DIY_Four_Ports, imported as ONE component:
+// channel -> DIYCOMPONENT placeholder (the filter, drawn in 3DuF) -> hole.
+//
+//   junction ----- [ DIY ] ----- ◎ hole (internal PORT, radius 1000 µm)
+//
+// Usage (bind the single terminal to the junction side net):
+//
+//   (backtick)import "library/CrossArmFilter.lfr"   (path relative to the importing .lfr)
+//   CrossArmFilter arm(.inlet(net));
+//
+// Black-box header, sink form (one finput feeding one #MAP-ed storage net, like
+// TapFork). Geometry and the arm's keepout come from user_components/CrossArmFilter.json
+// (Neptune repo root); that JSON sets blackBoxTerminal="port", so TREE-PLACE
+// places the part like a PORT at its hole and fluigi draws the arm afterwards
+// back along the routed channel (fluigi/blackbox_expand.py).
+module CrossArmFilter(
+    finput inlet
+);
+    #MAP "CrossArmFilter" "storage"
+    storage body;
+    assign body = inlet;
+endmodule
