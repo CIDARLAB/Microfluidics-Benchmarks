@@ -27,10 +27,9 @@ Golden paths are relative to `Microfluidics-Benchmarks/`. All nine devices alrea
 LLM_Assistance_Test/                    (inputs and drafts)
 ├── Briefs/LFR/NN_<device>.txt         paste one file per chat for English→LFR
 ├── Briefs/MINT/NN_<device>.txt        same description, ends with "Write MINT code"
-├── Prompt_Packets/<provider>/<provider>_en2{lfr,mint}.txt   one plain-text instruction file per provider and language
 ├── library/                           black-box LFR headers of the library parts
-├── Scripts/<provider>/LFR/NN_<device>.lfr     LLM drafts, 9 per provider
-├── Scripts/<provider>/MINT/NN_<device>.mint   LLM drafts, 9 per provider
+├── Scripts/<provider>/LFR/NN_<device>.lfr     LLM drafts, 9 per provider (empty placeholders until filled)
+├── Scripts/<provider>/MINT/NN_<device>.mint   LLM drafts, 9 per provider (empty placeholders until filled)
 ├── run_llm_test.sh                    one batch run on Linux (see Scoring)
 └── run_log.csv                        one row per draft
 
@@ -48,9 +47,9 @@ The LFR and MINT briefs carry the same device description; only the library-part
 
 ## Protocol
 
-1. Instructions: `Prompt_Packets/<provider>/<provider>_en2lfr.txt` for LFR, `..._en2mint.txt` for MINT. Each file is the provider's `en2lfr_system.txt` / `en2mint_system.txt` from `Neptune_2026/Prompt/` followed by the matching syntax manual, as one UTF-8 text file (about 21k / 15k characters). The same delivery is used for all five providers: no zip, no custom-instruction field, no project files.
+1. Instructions: the prompts live only in `Neptune_2026/Prompt/` (this case repository holds no prompt files). Use `Neptune_2026/Prompt/<folder>/en2lfr_single_file.txt` for LFR and `en2mint_single_file.txt` for MINT, where `<folder>` is `anthropic` (claude), `openai` (chatgpt), `google_gemini` (gemini), `deepseek` or `alibaba_qwen` (qwen). Each file is that provider's `en2lfr_system.txt` / `en2mint_system.txt` followed by the matching syntax manual, as one UTF-8 text file (about 21k / 15k characters), built by `Prompt/build_single_file.py`. The same delivery is used for all five providers: no zip, no custom-instruction field, no project files.
 2. One new chat per draft (no shared history between devices or languages). The first and only message is the full packet text, a blank line, then the brief file text, unchanged. Thinking or reasoning modes: record whether they were on.
-3. Save the model's code only (strip prose and Markdown fences) to `Scripts/<provider>/<LFR|MINT>/NN_<device>.<lfr|mint>` (same `NN_<device>` stem as the brief). If the reply contains no code, save an empty file and note it.
+3. Paste the model's code only (strip prose and Markdown fences) into the existing placeholder `Scripts/<provider>/<LFR|MINT>/NN_<device>.<lfr|mint>`. If the reply contains no code, save an empty file and note it.
 4. Record one row in `run_log.csv`: provider, model name and version as shown in the interface, date, device, language, file, notes (e.g. reasoning mode, reply had extra text).
 5. Do not edit or retry a draft. One round only.
 
@@ -62,13 +61,13 @@ The LFR and MINT briefs carry the same device description; only the library-part
 | L2 compile | LFR → MINT (`compile_lfr`); MINT → unplaced JSON. No placement and routing. | Neptune on Linux, one batch run |
 | L3 topology | Same component types and typed connections as the golden MINT (geometry ignored) | local |
 
-L2 run (Linux, once, from the Neptune_2026 root):
+L2 run (Linux, once; the script moves to the Neptune_2026 root itself):
 
 ```bash
-bash Microfluidics-Benchmarks/LLM_Assistance_Test/run_llm_test.sh
-# options: LIMIT=600 (seconds per draft), PROVIDERS="claude qwen"
+bash Neptune_2026/Microfluidics-Benchmarks/LLM_Assistance_Test/run_llm_test.sh
+# subsets: PROVIDERS="qwen deepseek"  LANGS=MINT  CASES="01 05"  LIMIT=600
 ```
 
-It runs `fluigi synthesize --pre-load LLM_Assistance_Test` on each LFR draft and `fluigi synthesizeFromMINT` on each MINT draft, and writes into `Results/LLM_Assistance_Test/{LFR,MINT}/<provider>/`. Full synthesis also places and routes, so a draft that compiles but fails in TREE-PLACE is logged as `fail`; check its `.log` to tell compile errors from placement errors.
+Each LFR draft runs through `fluigi synthesize --pre-load LLM_Assistance_Test` and each MINT draft through `fluigi synthesizeFromMINT`. Outputs go to `Results/LLM_Assistance_Test/{LFR,MINT}/<provider>/NN_<device>/`, with the console output in `NN_<device>.log` next to it. `Results/LLM_Assistance_Test/compile_log.csv` has one row per draft with a status: `empty` (placeholder not filled, skipped), `compile_fail` (no `*_fromLFR.json` / `*_fromMINT.json`), `pr_fail` (compiled, no `*_PR.json`), `timeout`, or `ok`. Drafts that still contain Markdown fences are compiled as they are and flagged in the notes column. Re-running a draft replaces its earlier output folder.
 
 Table cells: ✓ compiles and topology matches; ◐ compiles, topology differs; ✗ does not compile.
