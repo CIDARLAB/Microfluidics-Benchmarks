@@ -30,16 +30,15 @@ LLM_Assistance_Test/                    (inputs and drafts)
 ├── library/                           black-box LFR headers of the library parts
 ├── Scripts/<provider>/LFR/NN_<device>.lfr     LLM drafts, 9 per provider (empty placeholders until filled)
 ├── Scripts/<provider>/MINT/NN_<device>.mint   LLM drafts, 9 per provider (empty placeholders until filled)
-├── run_llm_test.sh                    one batch run on Linux (see Scoring)
 └── run_log.csv                        one row per draft
 
-Results/LLM_Assistance_Test/           (Neptune outputs, written by run_llm_test.sh)
+Results/LLM_Assistance_Test/           (Neptune outputs, written by Neptune_2026/sh_scripts/run_llm_test.sh)
 ├── LFR/<provider>/NN_<device>/        fluigi synthesize output (*_PR.json)
 ├── MINT/<provider>/NN_<device>/       fluigi synthesizeFromMINT output (*_PR.json)
 └── compile_log.csv                    provider, language, file, status, seconds
 ```
 
-**What `library/` is for.** Briefs 05, 07, 08 and 09 use library parts (DIYcomponent, TapFork, YTreeInlet2, CrossJunction, CrossArm*). In LFR a draft uses such a part with `` `import "library/<Part>.lfr" `` and an instance line, so the compiler must find that header file. The files here are copies of `Quick_Examples/library/` and `Quick_Test/Real_Chip/library/`: each is only a module header that declares the part's ports (a black box). The part's geometry comes from `user_components/<Part>.json` at the Neptune_2026 root. `run_llm_test.sh` passes this folder to `--pre-load`, so drafts compile in place without copying files. MINT drafts do not use `library/`; they name the entity directly.
+**What `library/` is for.** Briefs 05, 07, 08 and 09 use library parts (DIYcomponent, TapFork, YTreeInlet2, CrossJunction, CrossArm*). In LFR a draft uses such a part with `` `import "library/<Part>.lfr" `` and an instance line, so the compiler must find that header file. The files here are copies of `Quick_Examples/library/` and `Quick_Test/Real_Chip/library/`: each is only a module header that declares the part's ports (a black box). The part's geometry comes from `user_components/<Part>.json` at the Neptune_2026 root. `Neptune_2026/sh_scripts/run_llm_test.sh` passes this folder to `--pre-load`, so drafts compile in place without copying files. MINT drafts do not use `library/`; they name the entity directly.
 
 Providers: `claude`, `deepseek`, `gemini`, `chatgpt`, `qwen`.
 
@@ -64,7 +63,7 @@ The LFR and MINT briefs carry the same device description; only the library-part
 L2 run (Linux, once; the script moves to the Neptune_2026 root itself):
 
 ```bash
-bash Neptune_2026/Microfluidics-Benchmarks/LLM_Assistance_Test/run_llm_test.sh
+bash Neptune_2026/sh_scripts/run_llm_test.sh   # or ./sh_scripts/run_llm_test.sh from the Neptune_2026 root
 # subsets: PROVIDERS="qwen deepseek"  LANGS=MINT  CASES="01 05"  LIMIT=600
 ```
 

@@ -102,5 +102,5 @@ poetry run fluigi compile_lfr \
   --pre-load Microfluidics-Benchmarks/Quick_Examples \
   Microfluidics-Benchmarks/Quick_Examples/import_droplet_reaction.lfr
 # → Output/import_droplet_reaction/ (omit -o)
-./scripts/run_all_Quick_Examples.sh   # every top-level *.lfr / *.mint → Results/.../*_PR.json
+./sh_scripts/run_all_Quick_Examples.sh   # every top-level *.lfr / *.mint → Results/.../*_PR.json
 ```

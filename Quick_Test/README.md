@@ -1,6 +1,6 @@
 # Quick_Test
 
-Small regression set for `scripts/run_all_Quick_Test.sh`: every `*.mint`, plus every `*.lfr` that has no `*.mint` next to it (LFR-only cases). Files under a `library/` folder are import headers, not cases.
+Small regression set for `sh_scripts/run_all_Quick_Test.sh`: every `*.mint`, plus every `*.lfr` that has no `*.mint` next to it (LFR-only cases). Files under a `library/` folder are import headers, not cases.
 
 ## Current contents
 
