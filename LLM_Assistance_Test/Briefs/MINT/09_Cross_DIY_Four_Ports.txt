@@ -1,0 +1,9 @@
+I want a device called "Cross_DIY_Four_Ports": a cross-shaped chip with a four-way junction in the centre and one arm on each of its four sides. The junction is the CrossJunction library part. Each arm is one library part that contains its own channel, a black-box placeholder and a hole: the left arm is a CrossArmSerpentine (the inlet arm, which drives the junction), the top arm and the bottom arm are each a CrossArmChamber, and the right arm is a CrossArmFilter. Name the four junction-side streams arm_a (left), arm_b (top), arm_c (right) and arm_d (bottom). Because the holes are inside the arm parts, the device declares no ports of its own. The device has a flow layer only; there is no control layer.
+
+Library parts available (use each as a single component; do not redefine them or invent their internal structure):
+- CrossJunction (library part, one component). entity CROSSJUNCTION with width=4000, length=4000, componentSpacing=2000; terminals up=1, right=2, down=3, left=4.
+- CrossArmSerpentine (library part). entity CROSSARMSERPENTINE with width=31000, length=5000, componentSpacing=26700; one terminal (1).
+- CrossArmChamber (library part). entity CROSSARMCHAMBER with width=7000, length=2000, componentSpacing=2700; one terminal (1).
+- CrossArmFilter (library part). entity CROSSARMFILTER with width=15000, length=7000, componentSpacing=10700; one terminal (1).
+
+Write MINT code for this device.

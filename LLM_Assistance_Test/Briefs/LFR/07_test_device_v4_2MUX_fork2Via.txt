@@ -1,0 +1,6 @@
+I want a device called "test_device_v4_2MUX_fork2Via" with four fluid inputs named in[0] to in[3] (a bus in[0:3]) and four fluid outputs named out[0] to out[3] (a bus out[0:3]). The four inputs enter a 4-to-1 multiplexer (MUX), whose single output is a middle trunk stream named mid. mid enters a second multiplexer, a 1-to-4 MUX rotated 180 degrees, whose four outputs go to out[0] to out[3]. Each MUX is a valve-addressed multiplexer with its own four control lines and control ports on the control layer. In addition, a TapFork library part is attached to the middle trunk mid as a side tap; the TapFork is one component with a single fluid inlet (its two prongs, valves, vias and control holes are internal to the part).
+
+Library parts available (use each as a single component; do not redefine them or invent their internal structure):
+- TapFork (library part, one component). backtick-import "library/TapFork.lfr"; module TapFork with one fluid input port named inlet.
+
+Write LFR code for this device.

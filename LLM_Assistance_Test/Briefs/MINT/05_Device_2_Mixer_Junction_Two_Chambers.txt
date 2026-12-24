@@ -1,0 +1,6 @@
+I want a device called "Device_2_Mixer_Junction_Two_Chambers" with two fluid inputs named in_a and in_b and three fluid outputs named out_1a, out_1b and out_2. in_a first passes through a serpentine mixer. The mixer output and in_b then meet at a single junction point. The junction feeds two chambers in parallel. Each chamber is a sized black box (DIYcomponent) 8000 um long, 6000 um wide and 250 um deep, and the junction enters each chamber on its bottom (down) side. Chamber 1 leaves from its top (up) side and that stream is split to two outputs, out_1a and out_1b. Chamber 2 leaves from its top (up) side to out_2. The other two sides of each chamber are unused. The device has a flow layer only; there is no control layer.
+
+Library parts available (use each as a single component; do not redefine them or invent their internal structure):
+- DIYcomponent (built-in sized black box). entity DIYCOMPONENT with length, width, depth; terminals up=1, right=2, down=3, left=4.
+
+Write MINT code for this device.

@@ -1,0 +1,9 @@
+I want a device called "Cross_DIY_Four_Ports": a cross-shaped chip with a four-way junction in the centre and one arm on each of its four sides. The junction is the CrossJunction library part. Each arm is one library part that contains its own channel, a black-box placeholder and a hole: the left arm is a CrossArmSerpentine (the inlet arm, which drives the junction), the top arm and the bottom arm are each a CrossArmChamber, and the right arm is a CrossArmFilter. Name the four junction-side streams arm_a (left), arm_b (top), arm_c (right) and arm_d (bottom). Because the holes are inside the arm parts, the device declares no ports of its own. The device has a flow layer only; there is no control layer.
+
+Library parts available (use each as a single component; do not redefine them or invent their internal structure):
+- CrossJunction (library part, one component). backtick-import "library/CrossJunction.lfr"; module CrossJunction with four sides up, right, down, left.
+- CrossArmSerpentine (library part). backtick-import "library/CrossArmSerpentine.lfr"; one fluid output port named outlet.
+- CrossArmChamber (library part). backtick-import "library/CrossArmChamber.lfr"; one fluid input port named inlet.
+- CrossArmFilter (library part). backtick-import "library/CrossArmFilter.lfr"; one fluid input port named inlet.
+
+Write LFR code for this device.

@@ -1,0 +1,7 @@
+I want a device called "Y_Junction_Inlet2_DIY" with one fluid output named port_c. Two inlet streams merge in a Y junction; the Y and its two inlet holes are a single library part, YTreeInlet2, whose only external terminal is the merged stream at the root of the Y (the inlet holes are inside the part, so the device declares no fluid inputs of its own). The merged stream, named junction, enters a sized black box (DIYcomponent) 8000 um long, 6000 um wide and 250 um deep on its left side, and leaves on its right side to port_c. The top and bottom sides of the black box are unused. The device has a flow layer only; there is no control layer.
+
+Library parts available (use each as a single component; do not redefine them or invent their internal structure):
+- DIYcomponent (built-in sized black box). backtick-import "library/DIYcomponent.lfr"; parameters length, width, depth (um); four sides up, right, down, left (None for an unused side).
+- YTreeInlet2 (library part, one component). backtick-import "library/YTreeInlet2.lfr"; module YTreeInlet2 with one fluid output port named outlet.
+
+Write LFR code for this device.
