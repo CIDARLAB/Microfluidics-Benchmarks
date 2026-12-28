@@ -1,0 +1,395 @@
+{
+    "name": "Cross_DIY_Four_Ports",
+    "components": [
+        {
+            "name": "junction_1",
+            "id": "junction_1",
+            "entity": "CROSSJUNCTION",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "width": 4000,
+                "length": 4000.0,
+                "componentSpacing": 2000,
+                "blackBoxJunction": 1.0,
+                "position": [
+                    -1,
+                    -1
+                ],
+                "ID": "junction_1"
+            },
+            "ports": [
+                {
+                    "x": 2000,
+                    "y": 0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 4000,
+                    "y": 2000,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 2000,
+                    "y": 4000,
+                    "label": "3",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 0,
+                    "y": 2000,
+                    "label": "4",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 4000,
+            "y-span": 4000
+        },
+        {
+            "name": "arm_left",
+            "id": "arm_left",
+            "entity": "CROSSARMSERPENTINE",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "width": 31000,
+                "length": 5000.0,
+                "componentSpacing": 26700,
+                "blackBoxTerminal": "port",
+                "position": [
+                    -1,
+                    -1
+                ],
+                "ID": "arm_left"
+            },
+            "ports": [
+                {
+                    "x": 0,
+                    "y": 2500,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 31000,
+            "y-span": 5000
+        },
+        {
+            "name": "arm_top",
+            "id": "arm_top",
+            "entity": "CROSSARMCHAMBER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "width": 7000,
+                "length": 2000.0,
+                "componentSpacing": 2700,
+                "blackBoxTerminal": "port",
+                "position": [
+                    -1,
+                    -1
+                ],
+                "ID": "arm_top"
+            },
+            "ports": [
+                {
+                    "x": 0,
+                    "y": 1000,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 7000,
+            "y-span": 2000
+        },
+        {
+            "name": "arm_right",
+            "id": "arm_right",
+            "entity": "CROSSARMFILTER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "width": 15000,
+                "length": 7000.0,
+                "componentSpacing": 10700,
+                "blackBoxTerminal": "port",
+                "position": [
+                    -1,
+                    -1
+                ],
+                "ID": "arm_right"
+            },
+            "ports": [
+                {
+                    "x": 0,
+                    "y": 3500,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 15000,
+            "y-span": 7000
+        },
+        {
+            "name": "arm_bottom",
+            "id": "arm_bottom",
+            "entity": "CROSSARMCHAMBER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "width": 7000,
+                "length": 2000.0,
+                "componentSpacing": 2700,
+                "blackBoxTerminal": "port",
+                "position": [
+                    -1,
+                    -1
+                ],
+                "ID": "arm_bottom"
+            },
+            "ports": [
+                {
+                    "x": 0,
+                    "y": 1000,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 7000,
+            "y-span": 2000
+        }
+    ],
+    "connections": [
+        {
+            "sinks": [
+                {
+                    "component": "junction_1",
+                    "port": "4"
+                }
+            ],
+            "name": "arm_a",
+            "id": "arm_a",
+            "source": {
+                "component": "arm_left",
+                "port": "1"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    "Point",
+                    -1,
+                    -1
+                ],
+                "end": [
+                    -1,
+                    -1
+                ],
+                "wayPoints": [
+                    [
+                        -1,
+                        -1
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            -1,
+                            -1
+                        ],
+                        [
+                            -1,
+                            -1
+                        ]
+                    ]
+                ],
+                "ID": "arm_a"
+            },
+            "layer": "0",
+            "paths": [],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "arm_top",
+                    "port": "1"
+                }
+            ],
+            "name": "arm_b",
+            "id": "arm_b",
+            "source": {
+                "component": "junction_1",
+                "port": "1"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    "Point",
+                    -1,
+                    -1
+                ],
+                "end": [
+                    -1,
+                    -1
+                ],
+                "wayPoints": [
+                    [
+                        -1,
+                        -1
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            -1,
+                            -1
+                        ],
+                        [
+                            -1,
+                            -1
+                        ]
+                    ]
+                ],
+                "ID": "arm_b"
+            },
+            "layer": "0",
+            "paths": [],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "arm_right",
+                    "port": "1"
+                }
+            ],
+            "name": "arm_c",
+            "id": "arm_c",
+            "source": {
+                "component": "junction_1",
+                "port": "2"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    "Point",
+                    -1,
+                    -1
+                ],
+                "end": [
+                    -1,
+                    -1
+                ],
+                "wayPoints": [
+                    [
+                        -1,
+                        -1
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            -1,
+                            -1
+                        ],
+                        [
+                            -1,
+                            -1
+                        ]
+                    ]
+                ],
+                "ID": "arm_c"
+            },
+            "layer": "0",
+            "paths": [],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "arm_bottom",
+                    "port": "1"
+                }
+            ],
+            "name": "arm_d",
+            "id": "arm_d",
+            "source": {
+                "component": "junction_1",
+                "port": "3"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    "Point",
+                    -1,
+                    -1
+                ],
+                "end": [
+                    -1,
+                    -1
+                ],
+                "wayPoints": [
+                    [
+                        -1,
+                        -1
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            -1,
+                            -1
+                        ],
+                        [
+                            -1,
+                            -1
+                        ]
+                    ]
+                ],
+                "ID": "arm_d"
+            },
+            "layer": "0",
+            "paths": [],
+            "entity": "CHANNEL"
+        }
+    ],
+    "params": {
+        "x-span": 76200,
+        "y-span": 76200,
+        "length": 76200,
+        "flowPortCount": 0,
+        "controlPortCount": 0
+    },
+    "layers": [
+        {
+            "name": "FLOW_0",
+            "id": "0",
+            "type": "FLOW",
+            "params": {},
+            "group": "0"
+        }
+    ],
+    "features": [],
+    "version": "1.2",
+    "valves": [],
+    "isPnR": false,
+    "layoutConstraints": []
+}
