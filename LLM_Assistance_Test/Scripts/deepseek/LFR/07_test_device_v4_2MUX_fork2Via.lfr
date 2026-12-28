@@ -1,0 +1,22 @@
+`import "library/TapFork.lfr"
+
+module test_device_v4_2MUX_fork2Via(
+    finput [0:3] in,
+    control [0:3] sel_in,
+    control [0:3] sel_out,
+    foutput [0:3] out
+);
+flow mid;
+
+// 4-to-1 MUX: four inputs to one middle trunk
+#MAP "MUX" "assign"
+assign mid = in[0:3];
+
+// TapFork attached to the middle trunk as a side tap
+TapFork tap(.inlet(mid));
+
+// 1-to-4 MUX rotated 180 degrees: middle trunk to four outputs
+#MAP "MUX" "assign"
+#CONSTRAIN "assign" rotation = 180
+assign out[0:3] = mid;
+endmodule

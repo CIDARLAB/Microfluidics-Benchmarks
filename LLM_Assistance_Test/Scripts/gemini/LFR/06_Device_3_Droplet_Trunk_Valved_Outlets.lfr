@@ -1,0 +1,68 @@
+module Device_3_Droplet_Trunk_Valved_Outlets(
+    finput sample, oil_l, oil_r,
+    control c1, c2, c3, c4, c5, c6, c7,
+    foutput out_1, out_2, out_3, out_4, out_5, out_6, out_7
+);
+flow mixer_1_out, mixer_2_out, drops, mixer_3_out, trunk;
+
+// First single-stream serpentine mixer stage (4 bends).
+#MAP "MIXER" "~"
+#CONSTRAIN "~" numberOfBends = 4
+assign mixer_1_out = ~sample;
+
+// Second single-stream serpentine mixer stage in series (4 bends).
+#MAP "MIXER" "~"
+#CONSTRAIN "~" numberOfBends = 4
+assign mixer_2_out = ~mixer_1_out;
+
+// Nozzle droplet generator with left/right oil terminals and 90-degree rotation.
+#MAP "NOZZLE DROPLET GENERATOR" "~"
+#TERMINAL "~" oil_left = oil_l AND oil_right = oil_r
+#TERMINAL "~" aqueous = mixer_2_out AND droplets = drops
+#CONSTRAIN "~" rotation = 90
+assign drops = ~mixer_2_out;
+
+// Third serpentine mixer stage on the droplet stream (4 bends).
+#MAP "MIXER" "~"
+#CONSTRAIN "~" numberOfBends = 4
+assign mixer_3_out = ~drops;
+
+// Trunk feeding six side outlets (out_1..out_6) and trunk end (out_7).
+assign trunk = mixer_3_out;
+
+// ASSUMPTION: Each valve opens when ck == 1; closed/unselected states leave out_k undriven in this block.
+distribute@(c1)
+begin
+    if (c1 == 1) out_1 <= trunk;
+end
+
+distribute@(c2)
+begin
+    if (c2 == 1) out_2 <= trunk;
+end
+
+distribute@(c3)
+begin
+    if (c3 == 1) out_3 <= trunk;
+end
+
+distribute@(c4)
+begin
+    if (c4 == 1) out_4 <= trunk;
+end
+
+distribute@(c5)
+begin
+    if (c5 == 1) out_5 <= trunk;
+end
+
+distribute@(c6)
+begin
+    if (c6 == 1) out_6 <= trunk;
+end
+
+distribute@(c7)
+begin
+    if (c7 == 1) out_7 <= trunk;
+end
+endmodule

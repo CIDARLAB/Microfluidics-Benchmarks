@@ -1,0 +1,27 @@
+`import "library/DIYcomponent.lfr"
+
+module Device_2_Mixer_Junction_Two_Chambers(
+    finput in_a, in_b,
+    foutput out_1a, out_1b, out_2
+);
+    flow mixed, junction, chamber1_out;
+
+    // Serpentine mixer acting on in_a alone, before it meets in_b
+    #MAP "MIXER" "~"
+    assign mixed = ~in_a;
+
+    // Single junction point: the streams meet here with no second mixer
+    assign junction = mixed;
+    assign junction = in_b;
+
+    // Two chambers in parallel, both fed from the junction on their down side
+    DIYcomponent #(length=8000, width=6000, depth=250) chamber1(
+        .up(chamber1_out), .right(None), .down(junction), .left(None));
+
+    DIYcomponent #(length=8000, width=6000, depth=250) chamber2(
+        .up(out_2), .right(None), .down(junction), .left(None));
+
+    // ASSUMPTION: "split" means a plain fork (no equal or metered splitter)
+    assign out_1a = chamber1_out;
+    assign out_1b = chamber1_out;
+endmodule

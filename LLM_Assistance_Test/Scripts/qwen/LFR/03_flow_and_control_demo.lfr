@@ -1,0 +1,15 @@
+module flow_and_control_demo(
+finput inlet1, inlet2, inlet3,
+control c,
+foutput outlet
+);
+flow mixed;
+assign mixed = inlet1 + inlet2;
+
+// ASSUMPTION: using a single logical control 'c' in a distribute block to represent the two physical valves, since only one control input 'c' was specified.
+distribute@(c)
+begin
+if (c == 1'b1) outlet <= mixed;
+else outlet <= inlet3;
+end
+endmodule

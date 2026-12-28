@@ -1,0 +1,19 @@
+`import "library/DIYcomponent.lfr"
+`import "library/YTreeInlet2.lfr"
+
+module Y_Junction_Inlet2_DIY(
+    foutput port_c
+);
+    flow junction;
+
+    // The Y junction and both inlet holes are inside this one part, so there are no finput ports.
+    YTreeInlet2 y_inlet(.outlet(junction));
+
+    // Black box sizes are in um. Flow enters on the left and leaves on the right.
+    DIYcomponent #(length=8000, width=6000, depth=250) box1(
+        .up(None),
+        .right(port_c),
+        .down(None),
+        .left(junction)
+    );
+endmodule

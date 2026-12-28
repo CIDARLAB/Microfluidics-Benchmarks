@@ -1,0 +1,15 @@
+module Device_1_Mixer_Ytree8(
+finput in_a, in_b,
+foutput [0:7] out
+);
+
+flow mid;
+
+// Ordinary mix at the inlet of the serpentine mixer
+assign mid = in_a + in_b;
+
+// 1-to-8 Y-tree splitter
+#MAP "YTREE" "assign"
+assign out[0:7] = mid;
+
+endmodule

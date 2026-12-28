@@ -1,0 +1,24 @@
+`import "library/YTreeInlet2.lfr"
+`import "library/DIYcomponent.lfr"
+
+// No fluid inputs are declared because both inlet holes are internal to YTreeInlet2.
+module Y_Junction_Inlet2_DIY(
+    foutput port_c
+);
+flow junction;
+
+YTreeInlet2 u_ytree(
+    .outlet(junction)
+);
+
+DIYcomponent #(
+    length=8000,
+    width=6000,
+    depth=250
+) u_box(
+    .up(None),
+    .right(port_c),
+    .down(None),
+    .left(junction)
+);
+endmodule

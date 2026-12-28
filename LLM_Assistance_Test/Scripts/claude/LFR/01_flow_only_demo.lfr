@@ -1,0 +1,7 @@
+module flow_only_demo(
+    finput inlet_1, inlet_2,
+    foutput outlet_1
+);
+// Flow layer only: no control ports.
+assign outlet_1 = inlet_1 + inlet_2;  // one mixer for the two inlet streams
+endmodule

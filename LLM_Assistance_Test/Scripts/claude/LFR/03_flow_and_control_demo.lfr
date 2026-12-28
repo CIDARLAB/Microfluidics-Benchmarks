@@ -1,0 +1,21 @@
+module flow_and_control_demo(
+    finput inlet1, inlet2, inlet3,
+    foutput outlet,
+    control c
+);
+    flow mixed;
+
+    assign mixed = inlet1 + inlet2; // one mixer for inlet1 and inlet2
+
+    // ASSUMPTION: c is the only logical control, as "one control input named c" requires.
+    // The two gated paths below are meant to become two control-layer valves, each with its own physical port.
+    // Check the compiled design: the two valve ports must be driven in complement (c, NOT c).
+    // For two separately named control inputs, the module interface would need to change.
+    distribute@(c)
+    begin
+        if (c == 1'b1)
+            outlet <= mixed;  // valve on the mixer-to-outlet channel
+        else
+            outlet <= inlet3; // valve on the inlet3-to-outlet channel
+    end
+endmodule

@@ -1,0 +1,9 @@
+`import "library/DIYcomponent.lfr"
+`import "library/YTreeInlet2.lfr"
+module Y_Junction_Inlet2_DIY(
+    foutput port_c
+);
+flow junction;
+YTreeInlet2 y0(.outlet(junction));
+DIYcomponent #(length=8000, width=6000, depth=250) box1(.up(None), .right(port_c), .down(None), .left(junction));
+endmodule

@@ -1,0 +1,21 @@
+`import "library/CrossJunction.lfr"
+`import "library/CrossArmSerpentine.lfr"
+`import "library/CrossArmChamber.lfr"
+`import "library/CrossArmFilter.lfr"
+
+// No port list: all holes are inside the arm parts. Flow layer only.
+module Cross_DIY_Four_Ports;
+
+    flow arm_a, arm_b, arm_c, arm_d;
+
+    // Inlet arm (left) comes first because it drives the junction.
+    CrossArmSerpentine left_arm(.outlet(arm_a));
+
+    // Sides: left = arm_a (in); up = arm_b, right = arm_c, down = arm_d (out).
+    CrossJunction junction(.up(arm_b), .right(arm_c), .down(arm_d), .left(arm_a));
+
+    CrossArmChamber top_arm(.inlet(arm_b));
+    CrossArmFilter right_arm(.inlet(arm_c));
+    CrossArmChamber bottom_arm(.inlet(arm_d));
+
+endmodule

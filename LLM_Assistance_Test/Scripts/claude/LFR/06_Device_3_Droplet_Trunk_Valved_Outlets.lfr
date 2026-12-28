@@ -1,0 +1,58 @@
+module Device_3_Droplet_Trunk_Valved_Outlets(
+    finput sample, oil_l, oil_r,
+    foutput out_1, out_2, out_3, out_4, out_5, out_6, out_7,
+    control c1, c2, c3, c4, c5, c6, c7
+);
+    flow mix_1, mix_2, drops, trunk;
+
+    // Two separate serpentine mixers in series on the sample stream
+    #MAP "MIXER" "~"
+    #CONSTRAIN "~" numberOfBends = 4
+    assign mix_1 = ~sample;
+
+    #MAP "MIXER" "~"
+    #CONSTRAIN "~" numberOfBends = 4
+    assign mix_2 = ~mix_1;
+
+    // Nozzle droplet generator: mix_2 is the aqueous input, rotated 90 degrees
+    #MAP "NOZZLE DROPLET GENERATOR" "~"
+    #TERMINAL "~" oil_left = oil_l AND oil_right = oil_r
+    #TERMINAL "~" aqueous = mix_2 AND droplets = drops
+    #CONSTRAIN "~" rotation = 90
+    assign drops = ~mix_2;
+
+    // Third serpentine mixer, whose output is the trunk channel
+    #MAP "MIXER" "~"
+    #CONSTRAIN "~" numberOfBends = 4
+    assign trunk = ~drops;
+
+    // Side outlets in order along the trunk (out_1 to out_6); out_7 is the trunk end.
+    // One valve per outlet channel: out_k receives the trunk flow when ck == 1.
+    distribute@(c1) begin
+        if (c1 == 1) out_1 <= trunk;
+    end
+
+    distribute@(c2) begin
+        if (c2 == 1) out_2 <= trunk;
+    end
+
+    distribute@(c3) begin
+        if (c3 == 1) out_3 <= trunk;
+    end
+
+    distribute@(c4) begin
+        if (c4 == 1) out_4 <= trunk;
+    end
+
+    distribute@(c5) begin
+        if (c5 == 1) out_5 <= trunk;
+    end
+
+    distribute@(c6) begin
+        if (c6 == 1) out_6 <= trunk;
+    end
+
+    distribute@(c7) begin
+        if (c7 == 1) out_7 <= trunk;
+    end
+endmodule

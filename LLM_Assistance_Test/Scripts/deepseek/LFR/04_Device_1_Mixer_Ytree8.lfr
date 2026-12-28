@@ -1,0 +1,14 @@
+module Device_1_Mixer_Ytree8(
+    finput in_a, in_b,
+    foutput [0:7] out
+);
+flow mixed;
+
+// one serpentine mixer from the binary merge
+#CONSTRAIN "+" numberOfBends = 3
+assign mixed = in_a + in_b;
+
+// single 1-to-8 Y-tree splitter from the mixed stream
+#MAP "YTREE" "assign"
+assign out[0:7] = mixed;
+endmodule

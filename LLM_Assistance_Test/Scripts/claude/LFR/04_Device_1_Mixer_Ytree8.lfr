@@ -1,0 +1,13 @@
+module Device_1_Mixer_Ytree8(
+    finput in_a, in_b,
+    foutput [0:7] out
+);
+    flow mixed;
+
+    // Single serpentine mixer: binary + creates it; no extra ~ stage, and no geometry was specified.
+    assign mixed = in_a + in_b;
+
+    // One 1-to-8 Y-tree: the mixer output is the root, out[0:7] are the eight branch ends.
+    #MAP "YTREE" "assign"
+    assign out[0:7] = mixed;
+endmodule

@@ -1,0 +1,26 @@
+module flow_and_control_demo(
+    finput inlet1, inlet2, inlet3,
+    foutput outlet,
+    control c
+);
+
+flow mixer_out, mixer_to_outlet, inlet3_to_outlet;
+
+// Mix inlet1 and inlet2 in one mixer.
+assign mixer_out = inlet1 + inlet2;
+
+// Separate control layer: c=1 opens the mixer path.
+distribute@(c) begin
+    if (c == 1) mixer_to_outlet <= mixer_out;
+end
+
+// Otherwise, select inlet3.
+distribute@(c) begin
+    if (c != 1) inlet3_to_outlet <= inlet3;
+end
+
+// The two independently valved channels meet at the outlet.
+assign outlet = mixer_to_outlet;
+assign outlet = inlet3_to_outlet;
+
+endmodule

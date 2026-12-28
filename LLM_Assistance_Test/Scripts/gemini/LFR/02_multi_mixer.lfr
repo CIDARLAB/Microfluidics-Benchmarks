@@ -1,0 +1,18 @@
+module multi_mixer(
+    finput in_a, in_b,
+    foutput out_1
+);
+flow mix_1, mix_2, mix_3;
+// First serpentine mixer combines the two inlets with one bend.
+#CONSTRAIN "+" numberOfBends = 1
+assign mix_1 = in_a + in_b;
+// Second serpentine mixer stage in series on the merged stream.
+#MAP "MIXER" "~"
+#CONSTRAIN "~" numberOfBends = 1
+assign mix_2 = ~mix_1;
+// Third serpentine mixer stage in series before the output channel.
+#MAP "MIXER" "~"
+#CONSTRAIN "~" numberOfBends = 1
+assign mix_3 = ~mix_2;
+assign out_1 = mix_3;
+endmodule

@@ -1,0 +1,11 @@
+module Device_1_Mixer_Ytree8(
+    finput in_a, in_b,
+    foutput [0:7] out
+);
+// Serpentine mixer modeled as binary merge (+) without extra unary ~ stage.
+flow mixed;
+assign mixed = in_a + in_b;
+
+#MAP "YTREE" "assign"
+assign out[0:7] = mixed;
+endmodule

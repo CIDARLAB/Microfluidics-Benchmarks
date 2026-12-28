@@ -1,0 +1,22 @@
+module multi_mixer(
+finput in_a, in_b,
+foutput out_1
+);
+
+flow mix1, mix2;
+
+// First mixer: combines the two inputs
+#CONSTRAIN "+" numberOfBends = 1
+assign mix1 = in_a + in_b;
+
+// Second mixer: in series on the already-mixed stream
+#MAP "MIXER" "~"
+#CONSTRAIN "~" numberOfBends = 1
+assign mix2 = ~mix1;
+
+// Third mixer: in series on the twice-mixed stream
+#MAP "MIXER" "~"
+#CONSTRAIN "~" numberOfBends = 1
+assign out_1 = ~mix2;
+
+endmodule

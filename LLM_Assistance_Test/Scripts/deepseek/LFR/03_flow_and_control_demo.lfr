@@ -1,0 +1,26 @@
+module flow_and_control_demo(
+    finput inlet1, inlet2, inlet3,
+    control c,
+    foutput outlet
+);
+flow mixed;
+flow from_mixer;
+flow from_inlet3;
+
+assign mixed = inlet1 + inlet2;
+
+// valve on mixer->outlet channel, gated by c
+distribute@(c)
+begin
+    if (c == 1) from_mixer <= mixed;
+end
+
+// valve on inlet3->outlet channel, gated by !c
+distribute@(c)
+begin
+    if (c == 0) from_inlet3 <= inlet3;
+end
+
+assign outlet = from_mixer;
+assign outlet = from_inlet3;
+endmodule

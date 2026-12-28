@@ -1,0 +1,14 @@
+`import "library/TapFork.lfr"
+module test_device_v4_2MUX_fork2Via(
+finput [0:3] in,
+foutput [0:3] out
+);
+// ASSUMPTION: MUX control pads are added by the compiler; no control ports declared in header.
+flow mid;
+#MAP "MUX" "assign"
+assign mid = in[0:3];
+TapFork tap0(.inlet(mid));
+#MAP "MUX" "assign"
+#CONSTRAIN "assign" rotation = 180
+assign out[0:3] = mid;
+endmodule

@@ -1,0 +1,23 @@
+module multi_mixer(
+    finput in_a, in_b,
+    foutput out_1
+);
+    flow mix_1, mix_2, mix_3;
+
+    // Mixer 1: combines the two inputs ("+" creates this mixer)
+    #CONSTRAIN "+" numberOfBends = 1
+    assign mix_1 = in_a + in_b;
+
+    // Mixer 2: a separate mixer in series on the already-mixed stream
+    #MAP "MIXER" "~"
+    #CONSTRAIN "~" numberOfBends = 1
+    assign mix_2 = ~mix_1;
+
+    // Mixer 3: a separate mixer in series after mixer 2
+    #MAP "MIXER" "~"
+    #CONSTRAIN "~" numberOfBends = 1
+    assign mix_3 = ~mix_2;
+
+    // Flow layer only: no control ports
+    assign out_1 = mix_3;
+endmodule

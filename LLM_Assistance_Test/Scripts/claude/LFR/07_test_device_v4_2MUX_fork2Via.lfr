@@ -1,0 +1,20 @@
+`import "library/TapFork.lfr"
+
+module test_device_v4_2MUX_fork2Via(
+    finput [0:3] in,
+    foutput [0:3] out
+);
+    flow mid;
+
+    // 4-to-1 MUX. Its four control lines and control-layer ports are added by the compiler.
+    #MAP "MUX" "assign"
+    assign mid = in[0:3];
+
+    // Side tap on the trunk: TapFork is a single component on mid, not an extra output.
+    TapFork tap(.inlet(mid));
+
+    // Separate 1-to-4 MUX, rotated 180 degrees, with its own four compiler-added control lines.
+    #MAP "MUX" "assign"
+    #CONSTRAIN "assign" rotation = 180
+    assign out[0:3] = mid;
+endmodule
