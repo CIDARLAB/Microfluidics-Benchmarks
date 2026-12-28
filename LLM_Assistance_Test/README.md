@@ -63,6 +63,8 @@ The prompt was revised after a first pass over the same nine devices, so the res
 | First version | 75 | 74 | 68 | 63 |
 | Final version | 75 | 75 | 75 | 74 |
 
+The Linux batch run placed and routed all 75 final drafts (39 LFR, 36 MINT; `Results/LLM_Assistance_Test/`). In that run three MINT layouts of device 07 (Claude, Gemini, Qwen) had two crossing control lines although the drafts are right; Neptune now rewrites that `NODE` fork before placement (`docs/PR_ALGORITHM_FIXES_2026-12-28.md` in Neptune_2026), and the stored results still show the earlier run.
+
 The one mismatch with the final prompt is Qwen MINT 03: one control port drives both valves. The first-pass drafts are not kept in this repository. The first pass had ChatGPT LFR 01-03, the final set has 03, 05 and 09.
 
 | Tier | ChatGPT device | Why this one |
@@ -78,7 +80,7 @@ The one mismatch with the final prompt is Qwen MINT 03: one control port drives 
 | Level | Question | Where |
 |---|---|---|
 | L1 syntax | Does the LFR / MINT parser accept the file? | local (pylfr / pymint grammar) |
-| L2 compile | LFR → MINT (`compile_lfr`); MINT → unplaced JSON. No placement and routing. | Neptune on Linux, one batch run |
+| L2 compile | LFR → MINT (`compile_lfr`); MINT → unplaced JSON. The batch run also places and routes; `pr_fail` still counts as compiled. | Neptune on Linux, one batch run |
 | L3 topology | Same component types and typed connections as the golden MINT (geometry ignored; `NODE` rule below) | local |
 
 **`NODE` rule (L3).** Channels that meet at a `NODE` and channels that connect directly count as the same topology. A `NODE` is only a meeting point, not a device component. This applies to drafts in both languages and to the golden MINT:

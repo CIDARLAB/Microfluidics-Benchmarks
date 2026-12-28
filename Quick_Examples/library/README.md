@@ -23,9 +23,9 @@ Rules that must be obeyed for imports to resolve:
 
 - **One file, one module, same name.** Every library file defines exactly
   one `module` whose name matches the file stem (`two_in_mixer.lfr` ->
-  `module two_in_mixer`). The preprocessor enforces this convention so the
-  importer can instantiate the module without surprise.
-- **snake_case everywhere.** Filenames and module names both use
+  `module two_in_mixer`). The preprocessor warns if this is
+  broken (an error with `LFR_STRICT_MODULE_NAMES=1`).
+- **snake_case here** (except `DIYcomponent`). Filenames and module names use
   `snake_case` to stay consistent with the rest of the codebase and with
   the LFR compiler's own canonical output form (`NameGenerator` converts
   MINT entity keywords to `lower().replace(" ", "_")` when generating
@@ -33,7 +33,8 @@ Rules that must be obeyed for imports to resolve:
   `nozzle_droplet_generator_N`).
 - **Path resolution.** The spec inside the quotes is resolved (in order)
   against: (1) an absolute path if given, (2) the directory of the importing
-  file, and (3) any directory passed to fluigi via `--pre-load`.
+  file, and (3) any directory passed to fluigi via `--pre-load`. A bare file
+  name without a directory checks the pre-loaded files first.
 - **Transitive imports.** If a library file itself imports another library
   file, the preprocessor pulls in the second one automatically.
 
@@ -58,7 +59,7 @@ from composition demos; edit the canonical copy under `library/` first.
 
 - `test_DIY_fork.lfr` / `test_DIY_crossing.lfr` / `diy_with_mixer_demo.lfr`
   — `DIYcomponent` black box. Instance parameters (µm): `length`, `width`,
-  `height`, and `componentSpacing` (keepout halo, **default 1000**). Override
+  `height`, and `componentSpacing` (keepout halo, **default 2000**). Override
   with e.g. `#(length=10000, width=8000, height=2000, componentSpacing=3000)`.
   See `library/DIYcomponent.lfr`.
 
@@ -83,7 +84,7 @@ One-shot LFR → placed `*_fromLFR_PR.json` (open this in 3DuF):
 poetry run fluigi synthesize \
   --pre-load Microfluidics-Benchmarks/Quick_Examples \
   Microfluidics-Benchmarks/Quick_Examples/import_droplet_reaction.lfr
-# → Results/Quick_Examples/import_droplet_reaction/import_droplet_reaction_fromLFR_PR.json
+# → Output/import_droplet_reaction/import_droplet_reaction_fromLFR_PR.json
 ```
 
 Compile only (unplaced JSON, no P&R):
@@ -91,7 +92,7 @@ Compile only (unplaced JSON, no P&R):
 ```sh
 poetry run fluigi compile_lfr \
   --pre-load Microfluidics-Benchmarks/Quick_Examples \
-  -o Microfluidics-Benchmarks/Results/Quick_Examples/import_droplet_reaction \
+  -o Microfluidics-Benchmarks/Results/Quick_Examples \
   Microfluidics-Benchmarks/Quick_Examples/import_droplet_reaction.lfr
 ```
 
