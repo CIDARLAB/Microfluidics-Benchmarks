@@ -188,7 +188,7 @@ def plot_counts(
     ax.legend(
         frameon=False,
         fontsize=11,
-        loc="upper right",
+        loc="upper center",
         title=f"Unique LFR = {n_files}",
         title_fontsize=11,
     )

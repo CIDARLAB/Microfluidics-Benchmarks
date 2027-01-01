@@ -91,10 +91,6 @@ FILE_TO_FUNCTION: dict[str, tuple[str, ...]] = {
         "Nucleic acid extraction",
     ),
     # CIDAR application devices
-    "CIDAR_Lab_Past_Devices/Hasty_Cell_Traps.lfr": ("scRNA-seq",),
-    "CIDAR_Lab_Past_Devices/Grad_Cells.lfr": ("scRNA-seq",),
-    "CIDAR_Lab_Past_Devices/Rotary_Cells.lfr": ("scRNA-seq",),
-    "CIDAR_Lab_Past_Devices/Seeding.lfr": ("scRNA-seq",),
     "CIDAR_Lab_Past_Devices/MUX_96_Chambers.lfr": (
         MUX,
         "scRNA-seq",
@@ -103,7 +99,6 @@ FILE_TO_FUNCTION: dict[str, tuple[str, ...]] = {
     "CIDAR_Lab_Past_Devices/Inlet_16.lfr": (MUX,),
     "CIDAR_Lab_Past_Devices/Nine_To_One_MUX.lfr": (MUX,),
     "CIDAR_Lab_Past_Devices/Net_MUX.lfr": (MUX,),
-    "CIDAR_Lab_Past_Devices/Multi_Input.lfr": (MUX,),
     "CIDAR_Lab_Past_Devices/Hmlp_Dual_Bank.lfr": (MUX,),
     "CIDAR_Lab_Past_Devices/Dual_Lane_Droplet.lfr": (
         "Artificial cells",
@@ -113,10 +108,7 @@ FILE_TO_FUNCTION: dict[str, tuple[str, ...]] = {
         "Artificial cells",
         "Enzyme screening",
     ),
-    "CIDAR_Lab_Past_Devices/Microalgal_Bioassay.lfr": ("Bacteria diagnostics",),
-    "CIDAR_Lab_Past_Devices/Microreactor.lfr": ("Organic synthesis",),
     "CIDAR_Lab_Past_Devices/Mix_Incubate_Express.lfr": ("Organic synthesis",),
-    "CIDAR_Lab_Past_Devices/Three_Reagent_Mix.lfr": ("Organic synthesis",),
     "CIDAR_Lab_Past_Devices/Dna_Synthesizer.lfr": ("Organic synthesis",),
     "CIDAR_Lab_Past_Devices/Gradient.lfr": (
         "Organic synthesis",
@@ -141,11 +133,16 @@ FILE_TO_FUNCTION: dict[str, tuple[str, ...]] = {
         "Artificial cells",
         "Enzyme screening",
     ),
-    "Quick_Examples/mixer_3to1.lfr": ("Organic synthesis",),
+    "Quick_Examples/droplet_generator.lfr": (
+        "Artificial cells",
+        "Enzyme screening",
+    ),
+    "Quick_Examples/two_in_mixer.lfr": ("Organic synthesis",),
+    "Quick_Examples/three_in_mixer.lfr": ("Organic synthesis",),
+    "Quick_Examples/incubator.lfr": ("Organic synthesis",),
     "Quick_Examples/import_mixer_and_incubator.lfr": ("Organic synthesis",),
     "Quick_Examples/import_parallel_premix.lfr": ("Organic synthesis",),
     "Quick_Examples/diy_with_mixer_demo.lfr": ("Organic synthesis",),
-    "Quick_Examples/test_device.lfr": (MUX,),
     "Quick_Examples/flow_only_demo.lfr": ("Other",),
     "Quick_Examples/flow_and_control_demo.lfr": ("Other",),
     "Quick_Examples/test_DIY_crossing.lfr": ("Other",),

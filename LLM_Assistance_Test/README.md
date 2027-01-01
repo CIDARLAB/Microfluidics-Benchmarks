@@ -63,7 +63,7 @@ The prompt was revised after a first pass over the same nine devices, so the res
 | First version | 75 | 74 | 68 | 63 |
 | Final version | 75 | 75 | 75 | 74 |
 
-The Linux batch run placed and routed all 75 final drafts (39 LFR, 36 MINT; `Results/LLM_Assistance_Test/`). The stored results are from the final run (2026-12-29): 74 of 75 layouts match the golden topology, and none has crossing control lines. In an earlier run three MINT layouts of device 07 (Claude, Gemini, Qwen) had two crossing control lines although the drafts are right; Neptune now rewrites that `NODE` fork before placement (`docs/PR_ALGORITHM_FIXES_2026-12-28.md` in Neptune_2026).
+The Linux batch run placed and routed all 75 final drafts (39 LFR, 36 MINT; `Results/LLM_Assistance_Test/`). The stored results are from the rerun of 2026-12-31 with `TREE_PLACE_REFINE=1` (Neptune_2026 `f2387ba`): 74 of 75 layouts match the golden topology, and none has crossing control lines. Refinement changed 48 of the 75 layouts (devices 07 and 09 are unchanged); it kept every netlist and added no audit finding or channel contact compared with the 2026-12-29 run without refinement. In an earlier run three MINT layouts of device 07 (Claude, Gemini, Qwen) had two crossing control lines although the drafts are right; Neptune now rewrites that `NODE` fork before placement (`docs/PR_ALGORITHM_FIXES_2026-12-28.md` in Neptune_2026).
 
 The one mismatch with the final prompt is Qwen MINT 03: one control port drives both valves. The first-pass drafts are not kept in this repository. The first pass had ChatGPT LFR 01-03, the final set has 03, 05 and 09.
 

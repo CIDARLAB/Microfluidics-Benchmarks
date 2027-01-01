@@ -2,7 +2,7 @@
 
 Formal 2026-12-20 MILP run used for the paper (Section 2.4, Table 1, ED 5).
 
-Copied from `Neptune_2026/outputs/fair_20261220_99130ba_cpu1/ilp_run` at Neptune_2026 `f2387ba`. The original run covered 454 inputs. 51 inputs whose test case was later removed from `LFR_TestCases` / `MINT_TestCases` were dropped (listed under `filtered_from.removed_cases` in `detailed_report.json`). Every remaining row maps to one compiled input under `Results/<suite>/`; its `input_sha256` matches that file after converting line endings to CRLF, as in the run.
+Copied from `Neptune_2026/outputs/fair_20261220_99130ba_cpu1/ilp_run` at Neptune_2026 `f2387ba`. One row per place-and-route input of the benchmark (403: 136 LFR, 226 MINT, 27 Quick_Examples, 14 Quick_Test). Every row maps to one compiled input under `Results/<suite>/`; its `input_sha256` matches that file after converting line endings to CRLF, as in the run.
 
 | Suite | Inputs | Success | Fail | Timeout |
 |---|---:|---:|---:|---:|

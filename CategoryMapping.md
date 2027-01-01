@@ -6,15 +6,15 @@ A second grouping is **by application function**, numbered sequentially:
 
 - **Classes 1–9** — literature-motivated assays (Devices 1–9). Original Device 10 (protein–DNA interaction / Columba) has **no encoded LFR** and is omitted, not drawn as an empty bin.
 - **Classes 10–11** — structural functions promoted from the former Other bin, filling that slot: multiplexed addressing and transposer. Tree networks and storage grids are **not** separate bins: they are already fully covered by classes 1, 6, and 9, so adding them would not change Other.
-- **Other** — remaining compiler, expression, and issue-regression cases that match none of 1–11.
+- **Other** — remaining compiler, expression, and demo cases that match none of 1–11.
 
-Every current LFR case — `LFR_TestCases/**/*.lfr` plus top-level `Quick_Examples/*.lfr` (**176** unique files) — is assigned to one or more of these classes. MINT files are not remapped here; they follow the same provenance folders as LFR.
+Every current LFR case — `LFR_TestCases/**/*.lfr` plus top-level `Quick_Examples/*.lfr` (**158** unique files: 136 in `LFR_TestCases/` and 22 in `Quick_Examples/`) — is assigned to one or more of these classes. MINT files are not remapped here; they follow the same provenance folders as LFR.
 
 Plot: `stat_plot/benchmark_counts_by_function.png` (machine-readable map: `stat_plot/functional_mapping.py`). Provenance census: `stat_plot/benchmark_counts_by_category.png`.
 
 ## Multi-label policy
 
-One LFR file may implement plumbing that several assays share. Mapping is **multi-label**: a file is listed under every matching class. Paths that belong to more than one class are marked **`(multi-function included)`**. Bar heights in the functional plot are assignment counts and **need not sum to 167** (snapshot: **226** assignments from **167** unique files; **58** files are multi-function).
+One LFR file may implement plumbing that several assays share. Mapping is **multi-label**: a file is listed under every matching class. Paths that belong to more than one class are marked **`(multi-function included)`**. Bar heights in the functional plot are assignment counts and **need not sum to 158** (snapshot: **216** assignments from **158** unique files; **57** files are multi-function).
 
 **Other** is exclusive: a file that matches any of classes 1–11 is removed from Other.
 
@@ -70,7 +70,7 @@ N-lane permutation / crossbar elements that route any inlet to any outlet. Class
 
 ### Other
 
-Compiler, language, and leftover CAD cases that match none of classes 1–11: LFR expression tests, issue regressions (`Ghissues/`), leftover technology-mapping toys, transport-network stubs, generic FLOW/CONTROL and DIY demos, and historical CIDAR chips whose function is culture hardware or language coverage rather than multiplexed addressing or transposer routing.
+Compiler, language, and leftover CAD cases that match none of classes 1–11: LFR expression tests, leftover technology-mapping toys, transport-network stubs, generic FLOW/CONTROL and DIY demos, and historical CIDAR chips whose function is culture hardware or language coverage rather than multiplexed addressing or transposer routing.
 
 ### Not plotted: protein–DNA interaction (original Device 10)
 
@@ -82,13 +82,9 @@ Tseng et al., Columba 2.0, *IEEE TCAD* **37**, 1588–1601 (2018). **No LFR case
 
 Counts are **assignments**. A whole provenance folder is listed when every file in it shares the same label set for that class.
 
-### 1. scRNA-seq (21)
+### 1. scRNA-seq (17)
 
 - `LFR_TestCases/Literature_Benchmarks/Device_1_Sc_Rna_Seq.lfr`
-- `LFR_TestCases/CIDAR_Lab_Past_Devices/Hasty_Cell_Traps.lfr`
-- `LFR_TestCases/CIDAR_Lab_Past_Devices/Grad_Cells.lfr`
-- `LFR_TestCases/CIDAR_Lab_Past_Devices/Rotary_Cells.lfr`
-- `LFR_TestCases/CIDAR_Lab_Past_Devices/Seeding.lfr`
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/MUX_96_Chambers.lfr` (multi-function included)
 - `LFR_TestCases/Distribute_Library/Cell_Traps_4.lfr`
 - `LFR_TestCases/Distribute_Library/Single_Storage_Grid_*.lfr` (multi-function included)
@@ -96,13 +92,15 @@ Counts are **assignments**. A whole provenance folder is listed when every file 
 - `LFR_TestCases/Protocols/Cell_Sorting.lfr` (multi-function included)
 - `LFR_TestCases/Mars/Sorting.lfr` (multi-function included)
 
-### 2. Artificial cells (26)
+### 2. Artificial cells (27)
 
 - `LFR_TestCases/Drop_Ref/` (entire folder) (multi-function included)
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Dual_Lane_Droplet.lfr` (multi-function included)
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Microdroplet.lfr` (multi-function included)
 - `Quick_Examples/import_droplet_reaction.lfr` (multi-function included)
 - `Quick_Examples/droplet_generator.lfr` (multi-function included)
+
+### 3. Directed evolution (4)
 
 - `LFR_TestCases/Protocols/Directed_Evolution.lfr`
 - `LFR_TestCases/Protocols/Cell_Sorting.lfr` (multi-function included)
@@ -118,13 +116,12 @@ Counts are **assignments**. A whole provenance folder is listed when every file 
 - `LFR_TestCases/Mars/Cell_Lysis.lfr` (multi-function included)
 - `LFR_TestCases/Mars/Dna_Digest.lfr` (multi-function included)
 
-### 5. Bacteria diagnostics (3)
+### 5. Bacteria diagnostics (2)
 
 - `LFR_TestCases/Literature_Benchmarks/Device_5_Bacteria_Diagnostics.lfr`
 - `LFR_TestCases/Mars/Antibiotic_Resistance.lfr`
-- `LFR_TestCases/CIDAR_Lab_Past_Devices/Microalgal_Bioassay.lfr`
 
-### 6. Organic synthesis (21)
+### 6. Organic synthesis (22)
 
 Lee / deMello literature device (not dual-labeled with crystallization):
 
@@ -132,9 +129,7 @@ Lee / deMello literature device (not dual-labeled with crystallization):
 
 Mix / incubate / synthesizer demos:
 
-- `LFR_TestCases/CIDAR_Lab_Past_Devices/Microreactor.lfr`
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Mix_Incubate_Express.lfr`
-- `LFR_TestCases/CIDAR_Lab_Past_Devices/Three_Reagent_Mix.lfr`
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Dna_Synthesizer.lfr`
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Incubator.lfr`
 - `Quick_Examples/two_in_mixer.lfr`
@@ -153,7 +148,7 @@ Tree / gradient plumbing (also class 9):
 - `LFR_TestCases/Technology_Mapping/N_Greater_M_Map.lfr` (multi-function included)
 - `LFR_TestCases/Transport_Networks/One_To_8.lfr` (multi-function included)
 
-### 7. Enzyme screening (27)
+### 7. Enzyme screening (28)
 
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Kinetics.lfr`
 - `LFR_TestCases/Drop_Ref/` (entire folder) (multi-function included)
@@ -182,22 +177,16 @@ The MEMS extraction chip of Chen et al. (2008) is not present as an LFR file.
 - `LFR_TestCases/Distribute_Library/Hv_Storage_Grid_*.lfr` (multi-function included)
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/MUX_96_Chambers.lfr` (multi-function included)
 
-### 10. Multiplexed addressing (18)
+### 10. Multiplexed addressing (17)
 
 - `LFR_TestCases/Distribute_Library/MUX_*.lfr`
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Inlet_16.lfr`
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Nine_To_One_MUX.lfr`
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Net_MUX.lfr`
-- `LFR_TestCases/CIDAR_Lab_Past_Devices/Multi_Input.lfr`
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/Hmlp_Dual_Bank.lfr`
 - `LFR_TestCases/CIDAR_Lab_Past_Devices/MUX_96_Chambers.lfr` (multi-function included)
-- `Quick_Examples/test_device_MUX_4to1.lfr` (file since removed; still in the count)
-- `Quick_Test/Real_Chip/test_device_v1_MUX_4to1.lfr`
-- `Quick_Test/Real_Chip/test_device_v1_MUX_1to4.lfr`
-- `Quick_Test/Real_Chip/test_device_v2_2MUX.lfr`
-- `Quick_Test/Real_Chip/test_device_v3_2MUX_fork.lfr`
-- `Quick_Test/Real_Chip/test_device_v4_2MUX_fork2Via.lfr`
-- `Quick_Examples/test_device.lfr` (file since removed; still in the count)
+
+The MUX test devices in `Quick_Test/Real_Chip/` belong to this class but are outside the census, which covers `LFR_TestCases/` and top-level `Quick_Examples/` only.
 
 ### 11. Transposer (7)
 
@@ -209,7 +198,6 @@ Whole provenance folders:
 
 - `LFR_TestCases/Distribute_Expressions/`
 - `LFR_TestCases/Expressions/`
-- `LFR_TestCases/Ghissues/`
 
 Remaining `Technology_Mapping/` (non-tree):
 
@@ -221,33 +209,34 @@ Remaining `Transport_Networks/`:
 
 Remaining `CIDAR_Lab_Past_Devices/`:
 
-- `Chemostat_Chip.lfr`, `Genetic_Clock_Testing_Tool.lfr`, `Glycoform.lfr`, `Logic_04.lfr`, `Mfd_005_Chip.lfr`, `Number_Declarations.lfr`, `Olfactory.lfr`, `Pump_Passthrough.lfr`, `Ring.lfr`, `Root_Chip.lfr`, `Rotary_16.lfr`
+- `Chemostat_Chip.lfr`, `Glycoform.lfr`, `Logic_04.lfr`, `Mfd_005_Chip.lfr`, `Number_Declarations.lfr`, `Pump_Passthrough.lfr`, `Ring.lfr`, `Root_Chip.lfr`, `Rotary_16.lfr`
 
 Remaining `Quick_Examples/` demos:
 
 - `flow_only_demo.lfr`, `flow_and_control_demo.lfr`, `test_DIY_crossing.lfr`, `test_DIY_fork.lfr`, `DIYcomponent.lfr`
+- `long_mixer.lfr`, `multi_mixer.lfr`, `map_mixer.lfr`, `map_ytree.lfr`, `map_mux.lfr`, `map_via.lfr`, `map_droplet.lfr`, `constrain_mixer.lfr`, `constrain_pump.lfr`
 
 ---
 
 ## Summary counts
 
-Unique LFR files: **180**. Assignments: **237**. Multi-function files: **56**.
+Unique LFR files: **158**. Assignments: **216**. Multi-function files: **57**.
 
 | # | Functional class | Assignments | Of which multi-function |
 |---|------------------|------------:|------------------------:|
-| 1 | scRNA-seq | 21 | 15 |
-| 2 | Artificial cells | 26 | 26 |
+| 1 | scRNA-seq | 17 | 15 |
+| 2 | Artificial cells | 27 | 27 |
 | 3 | Directed evolution | 4 | 2 |
 | 4 | Molecular diagnostics | 17 | 3 |
-| 5 | Bacteria diagnostics | 3 | 0 |
-| 6 | Organic synthesis | 21 | 12 |
-| 7 | Enzyme screening | 27 | 26 |
+| 5 | Bacteria diagnostics | 2 | 0 |
+| 6 | Organic synthesis | 22 | 12 |
+| 7 | Enzyme screening | 28 | 27 |
 | 8 | Nucleic acid extraction | 3 | 3 |
 | 9 | Protein crystallization | 25 | 25 |
-| 10 | Multiplexed addressing | 18 | 1 |
+| 10 | Multiplexed addressing | 17 | 1 |
 | 11 | Transposer | 7 | 0 |
-| — | Other | 65 | 0 |
-| | **Assignment total** | **237** | |
-| | **Unique files** | **180** | |
+| — | Other | 47 | 0 |
+| | **Assignment total** | **216** | |
+| | **Unique files** | **158** | |
 
 Original Device 10 (protein–DNA interaction) is not a row: it has no LFR case; class 10 is multiplexed addressing.

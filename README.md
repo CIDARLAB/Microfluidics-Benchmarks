@@ -6,7 +6,7 @@ This repository includes microfluidic test cases and benchmarks in different cat
 
 Each **category folder is flat**: one `Xxx_Yyy.lfr` / `Xxx_Yyy.mint` per case (no nested `Protocols/MARS/` trees). Former folders `Chthesis`, `Test`, `Hmlp`, `Parser_Test`, `Ryuichi's_Designs`, and `New_Grid` were merged into `CIDAR_Lab_Past_Devices/`. File-level rename map: `stat_plot/rename_map.md`.
 
-**Two groupings.** Folders below are **provenance** (source suite). Application function is a **multi-label** numbered map in [`CategoryMapping.md`](CategoryMapping.md): classes 1–9 literature assays, 10–11 structural (multiplexed addressing, transposer), then Other. Paths in more than one class are marked `(multi-function included)`. Plots: `stat_plot/benchmark_counts_by_category.png` (provenance) and `stat_plot/benchmark_counts_by_function.png` (function; bar heights are assignments and need not sum to 176). Original Device 10 (protein–DNA) is omitted; class 10 is multiplexed addressing. Contributions of additional devices and labels are welcome.
+**Two groupings.** Folders below are **provenance** (source suite). Application function is a **multi-label** numbered map in [`CategoryMapping.md`](CategoryMapping.md): classes 1–9 literature assays, 10–11 structural (multiplexed addressing, transposer), then Other. Paths in more than one class are marked `(multi-function included)`. Plots: `stat_plot/benchmark_counts_by_category.png` (provenance) and `stat_plot/benchmark_counts_by_function.png` (function; bar heights are assignments and need not sum to the 158 unique LFR files). Original Device 10 (protein–DNA) is omitted; class 10 is multiplexed addressing. Contributions of additional devices and labels are welcome.
 
 Neptune batch scripts live in the parent repo (`Neptune_2026/sh_scripts/`). From that repo root:
 
@@ -23,7 +23,7 @@ ONLY_SUBFOLDER=Drop_Ref poetry run ./sh_scripts/run_all_LFR.sh
 
 ### LFR_TestCases/
 
-LFR (Liquid Flow Representation) design files (`.lfr`). **154** cases. Each subfolder is a benchmark group:
+LFR (Liquid Flow Representation) design files (`.lfr`). **136** cases. Each subfolder is a benchmark group:
 
 | Folder | Description |
 |--------|-------------|
@@ -38,22 +38,20 @@ LFR (Liquid Flow Representation) design files (`.lfr`). **154** cases. Each subf
 | `Mars/` | MARS / iGEM 2017 BostonU devices (PCR, sorting, transformation, …) |
 | `Protocols/` | Remaining protocol cases (`Cell_Sorting`, `Directed_Evolution`) |
 | `Transport_Networks/` | Transport-network examples |
-| `Ghissues/` | Issue regression tests |
 
 ### MINT_TestCases/
 
-MINT design files (`.mint`). **259** cases. Used when the pipeline starts from MINT instead of LFR. Shared category names match LFR_TestCases; extra MINT-only groups:
+MINT design files (`.mint`). **226** cases. Used when the pipeline starts from MINT instead of LFR. Shared category names match LFR_TestCases; extra MINT-only groups:
 
 | Folder | Description |
 |--------|-------------|
 | `CIDAR_Lab_Past_Devices/` | CIDAR historical devices (including former New_Grid leftovers) |
 | `Drop_Ref/` | DropX, DropX reference (`Dx_*_Ref`), and droplet-generator MINT |
 | `Base/` | Base components and small nets (mux, transposer, tree tests, …) |
-| `Grid/` | Grid-based designs |
 | `Constraints/` | Layout constraint tests |
 | `Primitive/` | Primitive-level devices (mixer, valve, pump, …) |
 | `COVID/`, `Distribute_Expressions/`, `Distribute_Library/`, `Expressions/` | Same groups as LFR |
-| `Mars/`, `Protocols/`, `Technology_Mapping/`, `Transport_Networks/`, `Ghissues/`, `Graph_Coverage/` | Same groups as LFR |
+| `Mars/`, `Protocols/`, `Technology_Mapping/`, `Transport_Networks/`, `Graph_Coverage/` | Same groups as LFR |
 
 ### Quick_Examples/
 
@@ -90,7 +88,54 @@ Generated outputs (MINT, JSON, placed/routed JSON, logs, SVG) produced by Neptun
 - `Results/Quick_Examples/<stem>/`
 - `Results/Quick_Test/<Category>/<Stem>/` (from `run_all_Quick_Test.sh`)
 
-**Unplaced inputs for P&R (`*_fromLFR.json` / `*_fromMINT.json`)** were last regenerated on 2026-12-15 with `run_all_LFR_no_PR.sh` (154 cases), `run_all_MINT_no_PR.sh` (259) and `run_all_Quick_Examples.sh` (27); `Results/Quick_Test/Literature_Benchmarks` matches `run_all_Quick_Test.sh` output byte for byte. LFR compilation is now deterministic (same bytes under any `PYTHONHASHSEED`), so rerunning these scripts on an unchanged source leaves the files untouched. Compared with the previous (2026-10-17) files:
+Every `.lfr` / `.mint` case has exactly one result folder, and no result folder lacks a case.
+
+**Place-and-route benchmark runs.** The benchmark has 403 place-and-route inputs: every compiled case above (136 LFR, 226 MINT, 27 Quick_Examples, 14 Quick_Test). Each run folder has one report row per input, a layout in `artifacts/<case>/` for every success, and `scores.csv`; see each folder's `README.md`.
+
+| Folder | Method | LFR | MINT | Quick_Examples | Quick_Test | All |
+|---|---|---:|---:|---:|---:|---:|
+| `Results/tree_full_20261229/` | TREE-PLACE, `TREE_PLACE_REFINE=1` | 105/136 | 183/226 | 27/27 | 14/14 | 329/403 |
+| `Results/ilp_full_20261220/` | Staged MILP (standard / best-verified) | 106/136 | 174/226 | 27/27 | 14/14 | 321/403 |
+
+Counts are successes over inputs, with a limit of 1,800 s per input. The 74 TREE-PLACE failures are flow graphs that are not forests, which TREE-PLACE reports as unsupported. The MILP failures are 39 solver failures and 43 timeouts. By category:
+
+| Suite | Category | Inputs | TREE-PLACE | MILP |
+|---|---|---:|---:|---:|
+| `LFR_TestCases` | `CIDAR_Lab_Past_Devices/` | 21 | 8 | 8 |
+| `LFR_TestCases` | `COVID/` | 12 | 8 | 10 |
+| `LFR_TestCases` | `Distribute_Expressions/` | 4 | 4 | 4 |
+| `LFR_TestCases` | `Distribute_Library/` | 32 | 29 | 24 |
+| `LFR_TestCases` | `Drop_Ref/` | 23 | 18 | 22 |
+| `LFR_TestCases` | `Expressions/` | 15 | 13 | 14 |
+| `LFR_TestCases` | `Graph_Coverage/` | 2 | 2 | 2 |
+| `LFR_TestCases` | `Literature_Benchmarks/` | 3 | 2 | 2 |
+| `LFR_TestCases` | `Mars/` | 8 | 8 | 7 |
+| `LFR_TestCases` | `Protocols/` | 2 | 1 | 1 |
+| `LFR_TestCases` | `Technology_Mapping/` | 11 | 9 | 9 |
+| `LFR_TestCases` | `Transport_Networks/` | 3 | 3 | 3 |
+| `MINT_TestCases` | `Base/` | 41 | 35 | 29 |
+| `MINT_TestCases` | `CIDAR_Lab_Past_Devices/` | 25 | 12 | 13 |
+| `MINT_TestCases` | `Constraints/` | 6 | 6 | 5 |
+| `MINT_TestCases` | `COVID/` | 12 | 8 | 10 |
+| `MINT_TestCases` | `Distribute_Expressions/` | 4 | 4 | 4 |
+| `MINT_TestCases` | `Distribute_Library/` | 32 | 29 | 22 |
+| `MINT_TestCases` | `Drop_Ref/` | 38 | 32 | 36 |
+| `MINT_TestCases` | `Expressions/` | 15 | 11 | 12 |
+| `MINT_TestCases` | `Graph_Coverage/` | 2 | 2 | 2 |
+| `MINT_TestCases` | `Mars/` | 9 | 9 | 7 |
+| `MINT_TestCases` | `Primitive/` | 26 | 25 | 26 |
+| `MINT_TestCases` | `Protocols/` | 2 | 1 | 1 |
+| `MINT_TestCases` | `Technology_Mapping/` | 11 | 6 | 6 |
+| `MINT_TestCases` | `Transport_Networks/` | 3 | 3 | 1 |
+| `Quick_Examples` | top-level demos (22 LFR, 5 MINT) | 27 | 27 | 27 |
+| `Quick_Test` | `Functional_Chips/` | 4 | 4 | 4 |
+| `Quick_Test` | `Literature_Benchmarks/` | 3 | 3 | 3 |
+| `Quick_Test` | `Real_Chip/` | 7 | 7 | 7 |
+| **All** | | **403** | **329** | **321** |
+
+**Case tables.** `BenchmarkLFRInfo.csv` and `BenchmarkMINTInfo.csv` list every case with its folder, input lines (non-blank, non-comment) and, where TREE-PLACE produced a layout in `tree_full_20261229`, its component counts and layout-quality scores.
+
+**Unplaced inputs for P&R (`*_fromLFR.json` / `*_fromMINT.json`)** were last regenerated on 2026-12-15 with `run_all_LFR_no_PR.sh` (136 cases), `run_all_MINT_no_PR.sh` (226) and `run_all_Quick_Examples.sh` (27); `Results/Quick_Test/Literature_Benchmarks` matches `run_all_Quick_Test.sh` output byte for byte. LFR compilation is now deterministic (same bytes under any `PYTHONHASHSEED`), so rerunning these scripts on an unchanged source leaves the files untouched. Compared with the previous (2026-10-17) files:
 
 - Many LFR results only renamed ports and channels (`port_N` now follows `finput`/`foutput` declaration order); the netlists are graph-isomorphic. In `Tree_Storage_Bus_Mapping`, `ytree_1` and `ytree_2` swapped names.
 - LFR VALVE3D now carries the rotation inferred from its FLOW channel (`fluigi/valve_geometry.py`), e.g. `rotation=90` in `Logic_04`, `Rotary_16` and `Aj_Rtpcr_8_Primer`.
