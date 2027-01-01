@@ -186,7 +186,7 @@ DISTRIBUTE-AND CANDIDATES:
 DISTRIBUTE-OR CANDIDATES
 []
 Found new NOT-DISTRIBUTE Candidate : trunk -> out_1
-Adding DIST-AND annotation 'DIST_NOT_18d5ce60-82cd-429e-9937-b3feada25a73' for fig nodes:
+Adding DIST-AND annotation 'DIST_NOT_fc1ad9cc-5ba4-47c5-b9e3-b9209220719b' for fig nodes:
 FLOW - trunk->IO - Name: out_1, Type : IOType.FLOW_OUTPUT
 Control mapping: 1 edge(s) -> valve/control_port (1:1)
   trunk -> out_1  :  valve_0  <-  ctrl_0
@@ -238,7 +238,7 @@ DISTRIBUTE-AND CANDIDATES:
 DISTRIBUTE-OR CANDIDATES
 []
 Found new NOT-DISTRIBUTE Candidate : trunk -> out_2
-Adding DIST-AND annotation 'DIST_NOT_be1a9cdf-45cf-450d-a459-f46375cefa3b' for fig nodes:
+Adding DIST-AND annotation 'DIST_NOT_b0362612-7598-46e8-955b-9c2a9427a205' for fig nodes:
 FLOW - trunk->IO - Name: out_2, Type : IOType.FLOW_OUTPUT
 Control mapping: 1 edge(s) -> valve/control_port (1:1)
   trunk -> out_2  :  valve_0  <-  ctrl_0
@@ -290,7 +290,7 @@ DISTRIBUTE-AND CANDIDATES:
 DISTRIBUTE-OR CANDIDATES
 []
 Found new NOT-DISTRIBUTE Candidate : trunk -> out_3
-Adding DIST-AND annotation 'DIST_NOT_1b33ae41-37e7-44d2-90e0-c1218aa243db' for fig nodes:
+Adding DIST-AND annotation 'DIST_NOT_fd61c6e4-1207-4f7d-8e55-d6e8dcd9303e' for fig nodes:
 FLOW - trunk->IO - Name: out_3, Type : IOType.FLOW_OUTPUT
 Control mapping: 1 edge(s) -> valve/control_port (1:1)
   trunk -> out_3  :  valve_0  <-  ctrl_0
@@ -342,7 +342,7 @@ DISTRIBUTE-AND CANDIDATES:
 DISTRIBUTE-OR CANDIDATES
 []
 Found new NOT-DISTRIBUTE Candidate : trunk -> out_4
-Adding DIST-AND annotation 'DIST_NOT_964395cb-ccb1-4cb9-80e1-1f165ea3b27e' for fig nodes:
+Adding DIST-AND annotation 'DIST_NOT_3267c50b-0fd9-4a50-b333-9b3609b4ddfc' for fig nodes:
 FLOW - trunk->IO - Name: out_4, Type : IOType.FLOW_OUTPUT
 Control mapping: 1 edge(s) -> valve/control_port (1:1)
   trunk -> out_4  :  valve_0  <-  ctrl_0
@@ -394,7 +394,7 @@ DISTRIBUTE-AND CANDIDATES:
 DISTRIBUTE-OR CANDIDATES
 []
 Found new NOT-DISTRIBUTE Candidate : trunk -> out_5
-Adding DIST-AND annotation 'DIST_NOT_9e0a59b7-cfd7-4414-926c-a4503050aad8' for fig nodes:
+Adding DIST-AND annotation 'DIST_NOT_6dbf2909-5dd8-488a-ac4e-302468e71b79' for fig nodes:
 FLOW - trunk->IO - Name: out_5, Type : IOType.FLOW_OUTPUT
 Control mapping: 1 edge(s) -> valve/control_port (1:1)
   trunk -> out_5  :  valve_0  <-  ctrl_0
@@ -447,7 +447,7 @@ DISTRIBUTE-AND CANDIDATES:
 DISTRIBUTE-OR CANDIDATES
 []
 Found new NOT-DISTRIBUTE Candidate : trunk -> out_6
-Adding DIST-AND annotation 'DIST_NOT_754c13a0-5f55-44cc-8e0b-e0fc56306b3e' for fig nodes:
+Adding DIST-AND annotation 'DIST_NOT_170a1613-47ce-4e38-955a-12915f515862' for fig nodes:
 FLOW - trunk->IO - Name: out_6, Type : IOType.FLOW_OUTPUT
 Control mapping: 1 edge(s) -> valve/control_port (1:1)
   trunk -> out_6  :  valve_0  <-  ctrl_0
@@ -499,7 +499,7 @@ DISTRIBUTE-AND CANDIDATES:
 DISTRIBUTE-OR CANDIDATES
 []
 Found new NOT-DISTRIBUTE Candidate : trunk -> out_7
-Adding DIST-AND annotation 'DIST_NOT_84b61dac-813d-4965-a426-3f3b8f098783' for fig nodes:
+Adding DIST-AND annotation 'DIST_NOT_c04f7f4d-9ffd-411a-82fc-00bfd61075b1' for fig nodes:
 FLOW - trunk->IO - Name: out_7, Type : IOType.FLOW_OUTPUT
 Control mapping: 1 edge(s) -> valve/control_port (1:1)
   trunk -> out_7  :  valve_0  <-  ctrl_0
@@ -534,8 +534,8 @@ Since its a single flow node, we are skipping the component: {'mixer_2_out'}
 Flow candidate: {'drops'}
 Passthrough found: {'drops'}
 Since its a single flow node, we are skipping the component: {'drops'}
-Flow candidate: {'mixer_3_out', 'trunk'}
-Passthrough found: {'mixer_3_out', 'trunk'}
+Flow candidate: {'trunk', 'mixer_3_out'}
+Passthrough found: {'trunk', 'mixer_3_out'}
 Replacing the component with: FLOW - FLOW_component_replacement_0
 []
 ('53c781a4bb83e5eef48bdb2303774f17', 'BLACK BOX', '{\n            v1: BLACK BOX\n        }')
@@ -573,7 +573,7 @@ Replacing the component with: FLOW - FLOW_component_replacement_0
 ('b6ec07a4a12b3167260d3fc19b128c24', 'YTREEINLET2', '{\n            v1: YTREEINLET2\n        }')
 []
 53c781a4bb83e5eef48bdb2303774f17
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef7643d0>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x7989352900a0>
 line 2:25 extraneous input 'CHAMBER' expecting {',', '}'}
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
@@ -584,7 +584,7 @@ Node v1 has the following constraints:
 Templates End
 []
 c10d266fa911a88b1d6c2023b2990c4a
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef5903d0>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x7989352904c0>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -594,7 +594,7 @@ Node v1 has the following constraints:
 Templates End
 []
 6fc35c7c22084cae72e62a0163574d8c
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef590520>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935290550>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -604,7 +604,7 @@ Node v1 has the following constraints:
 Templates End
 []
 aff2625bc96e55b608a3c0f57ac223d9
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef5907c0>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x7989352908b0>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -614,7 +614,7 @@ Node v1 has the following constraints:
 Templates End
 []
 293f8a728c99ee1857bf7fb0bbb7cf0b
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef590d60>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935290e50>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -624,7 +624,7 @@ Node v1 has the following constraints:
 Templates End
 []
 5b0789de1846a32aa239997c6b11eba8
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef591240>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935291330>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -632,43 +632,43 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-Found Match: 5b0789de1846a32aa239997c6b11eba8
-{'c1': 'v1'}
-Found Match: 5b0789de1846a32aa239997c6b11eba8
-{'c7': 'v1'}
 Found Match: 5b0789de1846a32aa239997c6b11eba8
 {'out_4': 'v1'}
 Found Match: 5b0789de1846a32aa239997c6b11eba8
-{'out_2': 'v1'}
-Found Match: 5b0789de1846a32aa239997c6b11eba8
 {'out_5': 'v1'}
 Found Match: 5b0789de1846a32aa239997c6b11eba8
-{'out_3': 'v1'}
-Found Match: 5b0789de1846a32aa239997c6b11eba8
-{'out_6': 'v1'}
-Found Match: 5b0789de1846a32aa239997c6b11eba8
-{'sample': 'v1'}
-Found Match: 5b0789de1846a32aa239997c6b11eba8
-{'out_7': 'v1'}
-Found Match: 5b0789de1846a32aa239997c6b11eba8
-{'c2': 'v1'}
-Found Match: 5b0789de1846a32aa239997c6b11eba8
-{'out_1': 'v1'}
+{'c1': 'v1'}
 Found Match: 5b0789de1846a32aa239997c6b11eba8
 {'c3': 'v1'}
 Found Match: 5b0789de1846a32aa239997c6b11eba8
-{'c5': 'v1'}
+{'sample': 'v1'}
 Found Match: 5b0789de1846a32aa239997c6b11eba8
 {'oil_l': 'v1'}
 Found Match: 5b0789de1846a32aa239997c6b11eba8
-{'c6': 'v1'}
+{'c4': 'v1'}
+Found Match: 5b0789de1846a32aa239997c6b11eba8
+{'c7': 'v1'}
+Found Match: 5b0789de1846a32aa239997c6b11eba8
+{'c5': 'v1'}
+Found Match: 5b0789de1846a32aa239997c6b11eba8
+{'out_1': 'v1'}
+Found Match: 5b0789de1846a32aa239997c6b11eba8
+{'out_3': 'v1'}
+Found Match: 5b0789de1846a32aa239997c6b11eba8
+{'c2': 'v1'}
 Found Match: 5b0789de1846a32aa239997c6b11eba8
 {'oil_r': 'v1'}
 Found Match: 5b0789de1846a32aa239997c6b11eba8
-{'c4': 'v1'}
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'})]
+{'out_7': 'v1'}
+Found Match: 5b0789de1846a32aa239997c6b11eba8
+{'c6': 'v1'}
+Found Match: 5b0789de1846a32aa239997c6b11eba8
+{'out_2': 'v1'}
+Found Match: 5b0789de1846a32aa239997c6b11eba8
+{'out_6': 'v1'}
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'})]
 3888a3a085a0b78f43d9ad9257fb94cd
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef5905b0>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935292080>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -676,9 +676,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'})]
 d1781b16b1ea9b97644d83f5671ba40d
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef5921d0>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935291f30>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -686,9 +686,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'})]
 d6fb8e84c82516578994ca10d986a92b
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef592b00>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x7989352931c0>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -696,9 +696,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'})]
 8330be665ac09c4b528fb673eaf54323
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef591450>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935291540>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -706,9 +706,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'})]
 588c06b63717d489f484abec4d043630
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef593550>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x7989352936d0>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -716,9 +716,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'})]
 5cd84e8394bf8d6c20a6333d70b59771
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef590940>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x7989352911b0>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -726,9 +726,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'})]
 9722844e53ed3f50c3e82c3f8015876f
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef590ca0>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935292860>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -736,9 +736,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'})]
 914238687115aa147b97e8d5533e886c
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef591780>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935291870>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -746,9 +746,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'})]
 d886b57db1ce64cdc693b482957a8fe2
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef592800>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x7989352924d0>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -756,9 +756,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'})]
 d949473e8c28c7624371eb1477dc026b
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef590d00>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935290280>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -766,9 +766,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'})]
 cdea77c5343e10aa9ebcb993ab494b7b
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef592dd0>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935292ec0>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -779,14 +779,14 @@ Templates End
 Found Match: cdea77c5343e10aa9ebcb993ab494b7b
 {'mixer_1_out_PROCESS_(~)_1': 'v1'}
 Found Match: cdea77c5343e10aa9ebcb993ab494b7b
+{'sample_PROCESS_(~)_0': 'v1'}
+Found Match: cdea77c5343e10aa9ebcb993ab494b7b
 {'mixer_2_out_PROCESS_(~)_2': 'v1'}
 Found Match: cdea77c5343e10aa9ebcb993ab494b7b
 {'drops_PROCESS_(~)_3': 'v1'}
-Found Match: cdea77c5343e10aa9ebcb993ab494b7b
-{'sample_PROCESS_(~)_0': 'v1'}
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 ddafeac84b5c1d4256c02be0327aad6b
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef5909d0>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935291480>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -794,9 +794,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 cd9f240e7e4fed74b91aa6e3b94eec01
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef590f70>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935291060>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -804,9 +804,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 26f0a16b9d1878f24029199874cd778b
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef5911e0>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x7989352912d0>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -814,9 +814,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 c9770124d971f8583173f0dd28b4017b
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef5914e0>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935292200>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -824,9 +824,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 09781c385e672251742ca6cc07e56759
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef5905b0>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935292080>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -834,9 +834,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 1159f8c0f6837f1916dd1b43d142fa9d
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef591240>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935291330>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -844,21 +844,21 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 feb0fbd9a78edd7b903246b2de78427e
 Warning ! - Missing match string for mint- feb0fbd9a78edd7b903246b2de78427e
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 07397b3a83839b04e1809bf2d49055ee
 Warning ! - Missing match string for mint- 07397b3a83839b04e1809bf2d49055ee
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 22973a5c93f265b9aad83006fa89d2aa
 Warning ! - Missing match string for mint- 22973a5c93f265b9aad83006fa89d2aa
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 f52e9c50a060add65a035429b2a22229
 Warning ! - Missing match string for mint- f52e9c50a060add65a035429b2a22229
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 f2d9ccc9ef6813b5d57d0ea5ef915f87
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef5901f0>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935292f80>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -866,9 +866,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 1e640337ac02dff67b5df7d654875d3c
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef593b50>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935290c10>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -876,9 +876,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 f67b91b3cd68e0f884c4eaa973dc3f92
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef5921d0>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935292fe0>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -886,9 +886,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 0174ac45d26defd5dd85607b58f062ee
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef591210>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935291120>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -896,9 +896,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 aa371bec0080064900330b6ff349edaa
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef5938b0>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935293970>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -906,9 +906,9 @@ Structural Template Edges: []
 Node v1 has the following constraints:
 []
 Templates End
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 b6ec07a4a12b3167260d3fc19b128c24
-<lfr.graphmatch.matchpattern.MatchPattern object at 0x7778ef592110>
+<lfr.graphmatch.matchpattern.MatchPattern object at 0x798935291ab0>
 [('sample', 'sample_PROCESS_(~)_0'), ('oil_l', 'mixer_2_out_PROCESS_(~)_2'), ('oil_r', 'mixer_2_out_PROCESS_(~)_2'), ('mixer_1_out', 'mixer_1_out_PROCESS_(~)_1'), ('mixer_2_out', 'mixer_2_out_PROCESS_(~)_2'), ('drops', 'drops_PROCESS_(~)_3'), ('sample_PROCESS_(~)_0', 'mixer_1_out'), ('mixer_1_out_PROCESS_(~)_1', 'mixer_2_out'), ('mixer_2_out_PROCESS_(~)_2', 'drops'), ('drops_PROCESS_(~)_3', 'FLOW_component_replacement_0'), ('FLOW_component_replacement_0', 'out_1'), ('FLOW_component_replacement_0', 'out_2'), ('FLOW_component_replacement_0', 'out_3'), ('FLOW_component_replacement_0', 'out_4'), ('FLOW_component_replacement_0', 'out_5'), ('FLOW_component_replacement_0', 'out_6'), ('FLOW_component_replacement_0', 'out_7')]
 Templates Here
 Structural Template Nodes: [('v1', {})]
@@ -917,30 +917,30 @@ Node v1 has the following constraints:
 []
 Templates End
 Ret here
-[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
+[('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'}), ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'}), ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 Total Matches against library : 21
 Start of Matches
-('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'})
-('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'})
 ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_4': 'v1'})
-('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'})
 ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'})
-('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'})
-('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'})
-('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'})
-('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'})
-('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'})
-('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'})
+('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'})
 ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'})
-('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'})
+('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'})
 ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'})
-('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'})
-('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'})
 ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'})
+('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'})
+('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'})
+('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'})
+('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'})
+('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'})
+('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'})
+('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'})
+('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'})
+('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'})
+('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'})
 ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_1_out_PROCESS_(~)_1': 'v1'})
+('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})
 ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'mixer_2_out_PROCESS_(~)_2': 'v1'})
 ('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})
-('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})
 End of matches
 Eliminating match: [('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'sample_PROCESS_(~)_0': 'v1'})]
 Eliminating match: []
@@ -951,49 +951,49 @@ Eliminating match: []
 Eliminating match: [('cdea77c5343e10aa9ebcb993ab494b7b', 'DROPLET CAPACITANCE SENSOR', {'drops_PROCESS_(~)_3': 'v1'})]
 Eliminating match: []
 Total matches against library after explicit mapping eliminations: 21
-{'c1'}
-{'c7'}
 {'out_4'}
-{'out_2'}
 {'out_5'}
-{'out_3'}
-{'out_6'}
-{'sample'}
-{'out_7'}
-{'c2'}
-{'out_1'}
+{'c1'}
 {'c3'}
-{'c5'}
+{'sample'}
 {'oil_l'}
-{'c6'}
-{'oil_r'}
 {'c4'}
+{'c7'}
+{'c5'}
+{'out_1'}
+{'out_3'}
+{'c2'}
+{'oil_r'}
+{'out_7'}
+{'c6'}
+{'out_2'}
+{'out_6'}
 {'sample_PROCESS_(~)_0'}
 {'mixer_1_out_PROCESS_(~)_1'}
 {'drops_PROCESS_(~)_3'}
 {'mixer_2_out_PROCESS_(~)_2'}
-Moving Max Set Cover to the front: [{'c1'}, {'c7'}, {'out_4'}, {'out_2'}, {'out_5'}, {'out_3'}, {'out_6'}, {'sample'}, {'out_7'}, {'c2'}, {'out_1'}, {'c3'}, {'c5'}, {'oil_l'}, {'c6'}, {'oil_r'}, {'c4'}, {'sample_PROCESS_(~)_0'}, {'mixer_1_out_PROCESS_(~)_1'}, {'drops_PROCESS_(~)_3'}, {'mixer_2_out_PROCESS_(~)_2'}]
-sample
-c7
-c1
-out_7
-mixer_1_out_PROCESS_(~)_1
+Moving Max Set Cover to the front: [{'out_4'}, {'out_5'}, {'c1'}, {'c3'}, {'sample'}, {'oil_l'}, {'c4'}, {'c7'}, {'c5'}, {'out_1'}, {'out_3'}, {'c2'}, {'oil_r'}, {'out_7'}, {'c6'}, {'out_2'}, {'out_6'}, {'sample_PROCESS_(~)_0'}, {'mixer_1_out_PROCESS_(~)_1'}, {'drops_PROCESS_(~)_3'}, {'mixer_2_out_PROCESS_(~)_2'}]
 out_4
-out_2
-c2
-out_1
-c3
-mixer_2_out_PROCESS_(~)_2
-c5
-oil_l
 out_5
-drops_PROCESS_(~)_3
+c1
 out_3
-c6
-oil_r
-sample_PROCESS_(~)_0
+c3
+c2
+sample
+oil_l
+mixer_1_out_PROCESS_(~)_1
 c4
+c7
+oil_r
+out_7
+c5
+c6
+out_2
+out_1
 out_6
+sample_PROCESS_(~)_0
+mixer_2_out_PROCESS_(~)_2
+drops_PROCESS_(~)_3
 Moving Explicit Matches to the front: [{'sample_PROCESS_(~)_0'}, {'mixer_1_out_PROCESS_(~)_1'}, {'mixer_2_out_PROCESS_(~)_2'}, {'drops_PROCESS_(~)_3'}]
 Checking Match: ('3888a3a085a0b78f43d9ad9257fb94cd', 'MIXER', {'drops_PROCESS_(~)_3': 'v1'})
 Warning: Implment how the connecting option is mapped to match string node
@@ -1019,60 +1019,62 @@ Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
 Adding node cn_mixer_3 to variant variant_0
-Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'})
-Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'})
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Adding node cn_port_1 to variant variant_0
-Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'})
-Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'})
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Adding node cn_port_2 to variant variant_0
-Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'})
-Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'})
-Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'})
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Adding node cn_port_3 to variant variant_0
-Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'})
-Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'})
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Adding node cn_port_4 to variant variant_0
-Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'})
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Warning: Implment how the connecting option is mapped to match string node
-Adding node cn_port_5 to variant variant_0
 Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_6': 'v1'})
 Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
-Adding node cn_port_6 to variant variant_0
+Adding node cn_port_1 to variant variant_0
+Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'})
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
+Adding node cn_port_2 to variant variant_0
+Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c6': 'v1'})
+Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_7': 'v1'})
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
+Adding node cn_port_3 to variant variant_0
+Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_r': 'v1'})
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
+Adding node cn_port_4 to variant variant_0
+Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c2': 'v1'})
 Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_3': 'v1'})
 Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
+Adding node cn_port_5 to variant variant_0
+Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_1': 'v1'})
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
+Adding node cn_port_6 to variant variant_0
+Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c5': 'v1'})
+Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'})
+Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c4': 'v1'})
+Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'oil_l': 'v1'})
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
+Warning: Implment how the connecting option is mapped to match string node
 Adding node cn_port_7 to variant variant_0
-Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'})
+Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'sample': 'v1'})
 Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
 Adding node cn_port_8 to variant variant_0
-Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_2': 'v1'})
+Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c3': 'v1'})
+Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'})
+Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'out_5': 'v1'})
 Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
@@ -1084,8 +1086,6 @@ Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
 Warning: Implment how the connecting option is mapped to match string node
 Adding node cn_port_10 to variant variant_0
-Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c7': 'v1'})
-Checking Match: ('5b0789de1846a32aa239997c6b11eba8', 'PORT', {'c1': 'v1'})
 Variant variant_0:
 cn_mixer_1
 cn_nozzle_droplet_generator_1
@@ -1106,19 +1106,19 @@ cn_mixer_1
 cn_nozzle_droplet_generator_1
 Connected Nodes
 cn_mixer_1
+cn_port_1
+Connected Nodes
+cn_mixer_1
+cn_port_2
+Connected Nodes
+cn_mixer_1
 cn_port_3
 Connected Nodes
 cn_mixer_1
-cn_port_4
+cn_port_5
 Connected Nodes
 cn_mixer_1
 cn_port_6
-Connected Nodes
-cn_mixer_1
-cn_port_7
-Connected Nodes
-cn_mixer_1
-cn_port_8
 Connected Nodes
 cn_mixer_1
 cn_port_9
@@ -1131,10 +1131,10 @@ cn_nozzle_droplet_generator_1
 cn_mixer_2
 Connected Nodes
 cn_nozzle_droplet_generator_1
-cn_port_1
+cn_port_4
 Connected Nodes
 cn_nozzle_droplet_generator_1
-cn_port_2
+cn_port_7
 Nodes cn_mixer_2, cn_nozzle_droplet_generator_1 has edge, skipping adding edge
 Connected Nodes
 cn_mixer_2
@@ -1142,18 +1142,18 @@ cn_mixer_3
 Nodes cn_mixer_3, cn_mixer_2 has edge, skipping adding edge
 Connected Nodes
 cn_mixer_3
-cn_port_5
-Nodes cn_port_1, cn_nozzle_droplet_generator_1 has edge, skipping adding edge
-Nodes cn_port_2, cn_nozzle_droplet_generator_1 has edge, skipping adding edge
+cn_port_8
+Nodes cn_port_1, cn_mixer_1 has edge, skipping adding edge
+Nodes cn_port_2, cn_mixer_1 has edge, skipping adding edge
 Nodes cn_port_3, cn_mixer_1 has edge, skipping adding edge
-Nodes cn_port_4, cn_mixer_1 has edge, skipping adding edge
-Nodes cn_port_5, cn_mixer_3 has edge, skipping adding edge
+Nodes cn_port_4, cn_nozzle_droplet_generator_1 has edge, skipping adding edge
+Nodes cn_port_5, cn_mixer_1 has edge, skipping adding edge
 Nodes cn_port_6, cn_mixer_1 has edge, skipping adding edge
-Nodes cn_port_7, cn_mixer_1 has edge, skipping adding edge
-Nodes cn_port_8, cn_mixer_1 has edge, skipping adding edge
+Nodes cn_port_7, cn_nozzle_droplet_generator_1 has edge, skipping adding edge
+Nodes cn_port_8, cn_mixer_3 has edge, skipping adding edge
 Nodes cn_port_9, cn_mixer_1 has edge, skipping adding edge
 Nodes cn_port_10, cn_mixer_1 has edge, skipping adding edge
-Nodes to Traverse: ['cn_port_5', 'cn_port_2', 'cn_port_1', 'cn_port_3', 'cn_port_9', 'cn_port_7', 'cn_port_10', 'cn_port_8', 'cn_port_6', 'cn_port_4', 'cn_mixer_3', 'cn_mixer_2', 'cn_nozzle_droplet_generator_1', 'cn_mixer_1']
+Nodes to Traverse: ['cn_port_8', 'cn_port_7', 'cn_port_4', 'cn_port_6', 'cn_port_2', 'cn_port_5', 'cn_port_10', 'cn_port_9', 'cn_port_1', 'cn_port_3', 'cn_mixer_3', 'cn_mixer_2', 'cn_nozzle_droplet_generator_1', 'cn_mixer_1']
 Pulling Default Values of Components
 Deleted unsupported param "position" from component port_1 : PORT
 Deleted unsupported param "position" from component port_2 : PORT
@@ -1200,8 +1200,8 @@ output: /home/cidar-ron/Downloads/Neptune_2026/Microfluidics-Benchmarks/Results/
 output dir: /home/cidar-ron/Downloads/Neptune_2026/Microfluidics-Benchmarks/Results/LLM_Assistance_Test/LFR/gemini/06_Device_3_Droplet_Trunk_Valved_Outlets
 Running File: /home/cidar-ron/Downloads/Neptune_2026/Microfluidics-Benchmarks/Results/LLM_Assistance_Test/LFR/gemini/06_Device_3_Droplet_Trunk_Valved_Outlets/06_Device_3_Droplet_Trunk_Valved_Outlets_fromLFR.json
 Reversed 2 connection(s) with opposite-port direction conflicts: channel_12, channel_13.
-Finish loading test case: 06_Device_3_Droplet_Trunk_Valved_Outlets_fromLFR_3827741_ab38f1fc
-1/9, Finish initial placement, time spent: 0.00010895729064941406 s
+Finish loading test case: 06_Device_3_Droplet_Trunk_Valved_Outlets_fromLFR_243222_5d024aa8
+1/9, Finish initial placement, time spent: 0.00010991096496582031 s
 [0, 2000, 2000, 'port_1', 0] [[1000.0, 1000.0]]
 [1, 2000, 2000, 'port_2', 0] [[1000.0, 1000.0]]
 [2, 2000, 2000, 'port_3', 0] [[1000.0, 1000.0]]
@@ -1216,25 +1216,25 @@ Finish loading test case: 06_Device_3_Droplet_Trunk_Valved_Outlets_fromLFR_38277
 [11, 3200, 16600, 'mixer_2', 0] [[1600.0, 300.0], [1600.0, 16300.0]]
 [12, 1800, 600, 'nozzle_droplet_generator_1', 0] [[400, 0], [1800, 300], [400, 600], [0, 300]]
 [13, 3200, 16600, 'mixer_3', 0] [[1600.0, 300.0], [1600.0, 16300.0]]
-2/9, Finish initial placement with rotation, time spent: 0.00018215179443359375 s
-3/9, Finish symmetricalization, time spent: 1.1682510375976562e-05 s
-4/9, Finish routing, time spent: 0.0002560615539550781 s
+2/9, Finish initial placement with rotation, time spent: 0.0001900196075439453 s
+3/9, Finish symmetricalization, time spent: 1.1205673217773438e-05 s
+4/9, Finish routing, time spent: 0.0002675056457519531 s
 ****************************************************
 New valid order that can lead to planar graph found:
 [[0], [0], [0], [1, 0, 2], [0], [0, 1, 2, 3, 4, 5, 6]]
 ****************************************************
 --Finish applying new order
 --Finish mirroring related components
-5/9, Finish initialization of new orders, time spent: 0.0015234947204589844 s
-6/9, Finish shortening wirelength, time spent: 6.341934204101562e-05 s
+5/9, Finish initialization of new orders, time spent: 0.0015530586242675781 s
+6/9, Finish shortening wirelength, time spent: 7.200241088867188e-05 s
 Skip stage7 LP according to user's need
-8/9, Finish routing, time spent: 0.0003046989440917969 s
-9/9, Finish compaction and connecting ports, time spent: 5.602836608886719e-05 s
+8/9, Finish routing, time spent: 0.0003235340118408203 s
+9/9, Finish compaction and connecting ports, time spent: 5.364418029785156e-05 s
 <<<<<<<<<<<<<<<<<<<<<<<<<<<<<< All P&R Done >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-Total Timeusage: 0.0025064945220947266 s
-Reordering Timeusage: 0.0015234947204589844 s
+Total Timeusage: 0.002580881118774414 s
+Reordering Timeusage: 0.0015530586242675781 s
 LP-based Optimization Timeusage: 0 s
-P&R for the new orders: 0.001947641372680664 s
+P&R for the new orders: 0.002002239227294922 s
 WARNING [FLOW_PIN_SPACING] nozzle_droplet_generator_1 pins 3 and 1 (opposite, channel_2, channel_3) edge gap 600 um, required 1000 um.
 WARNING [FLOW_PIN_SPACING] nozzle_droplet_generator_1 pins 3 and 4 (adjacent, channel_2, channel_12) edge gap 100 um, required 1000 um.
 WARNING [FLOW_PIN_SPACING] nozzle_droplet_generator_1 pins 4 and 1 (adjacent, channel_12, channel_3) edge gap 100 um, required 1000 um.
