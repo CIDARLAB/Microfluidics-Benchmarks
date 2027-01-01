@@ -1,0 +1,280 @@
+{
+    "name": "Filter",
+    "components": [
+        {
+            "name": "p1",
+            "id": "p1",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "portRadius": 1000.0,
+                "depth": 1100.0,
+                "position": [
+                    6000.0,
+                    9500.0
+                ],
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 1000.0,
+                    "y": 1000.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 2000,
+            "y-span": 2000
+        },
+        {
+            "name": "p2",
+            "id": "p2",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "portRadius": 1000.0,
+                "depth": 1100.0,
+                "position": [
+                    39800.0,
+                    9500.0
+                ],
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 1000.0,
+                    "y": 1000.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 2000,
+            "y-span": 2000
+        },
+        {
+            "name": "m1",
+            "id": "m1",
+            "entity": "FILTER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "pillarDiameter": 2000.0,
+                "filterWidth": 1000.0,
+                "barrierWidth": 1000.0,
+                "filterLength": 3000.0,
+                "filterNumber": 5.0,
+                "levelNumber": 2.0,
+                "inletWidth": 1000.0,
+                "inletLength": 3000.0,
+                "outletWidth": 1000.0,
+                "outletLength": 3000.0,
+                "mirrorByX": false,
+                "mirrorByY": false,
+                "position": [
+                    22900.0,
+                    9500.0
+                ],
+                "rotation": 0
+            },
+            "ports": [
+                {
+                    "x": 0,
+                    "y": 4500,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 23800,
+                    "y": 4500,
+                    "label": "2",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 23800,
+            "y-span": 9000
+        }
+    ],
+    "connections": [
+        {
+            "sinks": [
+                {
+                    "component": "m1",
+                    "port": "1"
+                }
+            ],
+            "name": "c1",
+            "id": "c1",
+            "source": {
+                "component": "p1",
+                "port": "1"
+            },
+            "params": {
+                "channelWidth": 400,
+                "connectionSpacing": 1000,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    6000.0,
+                    9500.0
+                ],
+                "end": [
+                    11000.0,
+                    9500.0
+                ],
+                "wayPoints": [
+                    [
+                        6000.0,
+                        9500.0
+                    ],
+                    [
+                        11000.0,
+                        9500.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            6000.0,
+                            9500.0
+                        ],
+                        [
+                            11000.0,
+                            9500.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "p1",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "m1",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            6000.0,
+                            9500.0
+                        ],
+                        [
+                            11000.0,
+                            9500.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "p2",
+                    "port": "1"
+                }
+            ],
+            "name": "c2",
+            "id": "c2",
+            "source": {
+                "component": "m1",
+                "port": "2"
+            },
+            "params": {
+                "channelWidth": 400,
+                "connectionSpacing": 1000,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    34800.0,
+                    9500.0
+                ],
+                "end": [
+                    39800.0,
+                    9500.0
+                ],
+                "wayPoints": [
+                    [
+                        34800.0,
+                        9500.0
+                    ],
+                    [
+                        39800.0,
+                        9500.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            34800.0,
+                            9500.0
+                        ],
+                        [
+                            39800.0,
+                            9500.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "m1",
+                        "port": "2"
+                    },
+                    "sink": {
+                        "component": "p2",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            34800.0,
+                            9500.0
+                        ],
+                        [
+                            39800.0,
+                            9500.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        }
+    ],
+    "params": {
+        "x-span": 45800.0,
+        "y-span": 19000.0,
+        "length": 45800.0
+    },
+    "layers": [
+        {
+            "name": "FLOW_0",
+            "id": "0",
+            "type": "FLOW",
+            "params": {},
+            "group": "0"
+        }
+    ],
+    "features": [],
+    "version": "1.2",
+    "valves": [],
+    "isPnR": true,
+    "layoutConstraints": [],
+    "position_reference": "center",
+    "IsPlacedAndRouted": true
+}

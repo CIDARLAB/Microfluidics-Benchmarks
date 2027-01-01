@@ -1,0 +1,1287 @@
+{
+    "name": "Droplet_Merger_Simple",
+    "components": [
+        {
+            "name": "oil_a1",
+            "id": "oil_a1",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "portRadius": 1000,
+                "depth": 1100.0,
+                "componentSpacing": 2000.0,
+                "position": [
+                    10910.0,
+                    6000.0
+                ],
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 1000.0,
+                    "y": 1000.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 2000,
+            "y-span": 2000
+        },
+        {
+            "name": "oil_a2",
+            "id": "oil_a2",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "portRadius": 1000,
+                "depth": 1100.0,
+                "componentSpacing": 2000.0,
+                "position": [
+                    10910.0,
+                    18060.0
+                ],
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 1000.0,
+                    "y": 1000.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 2000,
+            "y-span": 2000
+        },
+        {
+            "name": "oil_b1",
+            "id": "oil_b1",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "portRadius": 1000,
+                "depth": 1100.0,
+                "componentSpacing": 2000.0,
+                "position": [
+                    24430.0,
+                    6000.0
+                ],
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 1000.0,
+                    "y": 1000.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 2000,
+            "y-span": 2000
+        },
+        {
+            "name": "oil_b2",
+            "id": "oil_b2",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "portRadius": 1000,
+                "depth": 1100.0,
+                "componentSpacing": 2000.0,
+                "position": [
+                    24430.0,
+                    18060.0
+                ],
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 1000.0,
+                    "y": 1000.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 2000,
+            "y-span": 2000
+        },
+        {
+            "name": "aqueous",
+            "id": "aqueous",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "portRadius": 1000,
+                "depth": 1100.0,
+                "componentSpacing": 2000.0,
+                "position": [
+                    17670.0,
+                    6000.0
+                ],
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 1000.0,
+                    "y": 1000.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 2000,
+            "y-span": 2000
+        },
+        {
+            "name": "droplets",
+            "id": "droplets",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "portRadius": 1000,
+                "depth": 1100.0,
+                "componentSpacing": 2000.0,
+                "position": [
+                    17670.0,
+                    19030.0
+                ],
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 1000.0,
+                    "y": 1000.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 2000,
+            "y-span": 2000
+        },
+        {
+            "name": "join_a",
+            "id": "join_a",
+            "entity": "NODE",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "radius": 10.0,
+                "depth": 100.0,
+                "position": [
+                    5300.0,
+                    12030.0
+                ],
+                "rotation": 180,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 10.0,
+                    "y": 10.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 20,
+            "y-span": 20
+        },
+        {
+            "name": "join_b",
+            "id": "join_b",
+            "entity": "NODE",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "radius": 10.0,
+                "depth": 100.0,
+                "position": [
+                    30040.0,
+                    12030.0
+                ],
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 10.0,
+                    "y": 10.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 20,
+            "y-span": 20
+        },
+        {
+            "name": "mixer_a",
+            "id": "mixer_a",
+            "entity": "MIXER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 1000,
+                "channelWidth": 800,
+                "bendSpacing": 1230,
+                "numberOfBends": 1,
+                "bendLength": 2460,
+                "depth": 250.0,
+                "mirrorByX": false,
+                "mirrorByY": false,
+                "edgeBend1": 300.0,
+                "edgeBend2": 300.0,
+                "position": [
+                    11340.0,
+                    12030.0
+                ],
+                "rotation": 270
+            },
+            "ports": [
+                {
+                    "x": 2030.0,
+                    "y": 400.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 2030.0,
+                    "y": 4460.0,
+                    "label": "2",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 4060,
+            "y-span": 4860
+        },
+        {
+            "name": "mixer_b",
+            "id": "mixer_b",
+            "entity": "MIXER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 1000,
+                "channelWidth": 800,
+                "bendSpacing": 1230,
+                "numberOfBends": 1,
+                "bendLength": 2460,
+                "depth": 250.0,
+                "mirrorByX": false,
+                "mirrorByY": false,
+                "edgeBend1": 300.0,
+                "edgeBend2": 300.0,
+                "position": [
+                    24000.0,
+                    12030.0
+                ],
+                "rotation": 90
+            },
+            "ports": [
+                {
+                    "x": 2030.0,
+                    "y": 400.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 2030.0,
+                    "y": 4460.0,
+                    "label": "2",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 4060,
+            "y-span": 4860
+        },
+        {
+            "name": "dg",
+            "id": "dg",
+            "entity": "NOZZLE DROPLET GENERATOR",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "rotation": 90,
+                "orificeSize": 200.0,
+                "orificeLength": 400.0,
+                "oilInputWidth": 800.0,
+                "waterInputWidth": 600.0,
+                "outputWidth": 600.0,
+                "outputLength": 600.0,
+                "depth": 250.0,
+                "componentSpacing": 2000.0,
+                "mirrorByX": false,
+                "mirrorByY": false,
+                "position": [
+                    17670.0,
+                    12530.0
+                ]
+            },
+            "ports": [
+                {
+                    "x": 400,
+                    "y": 0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 1800,
+                    "y": 300,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 400,
+                    "y": 600,
+                    "label": "3",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 0,
+                    "y": 300,
+                    "label": "4",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 1800,
+            "y-span": 600
+        }
+    ],
+    "connections": [
+        {
+            "sinks": [
+                {
+                    "component": "join_a",
+                    "port": "1"
+                }
+            ],
+            "name": "ca1",
+            "id": "ca1",
+            "source": {
+                "component": "oil_a1",
+                "port": "1"
+            },
+            "params": {
+                "channelWidth": 600,
+                "connectionSpacing": 1000,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    10910.0,
+                    6000.0
+                ],
+                "end": [
+                    5300.0,
+                    12030.0
+                ],
+                "wayPoints": [
+                    [
+                        10910.0,
+                        6000.0
+                    ],
+                    [
+                        7610.0,
+                        6000.0
+                    ],
+                    [
+                        7610.0,
+                        12030.0
+                    ],
+                    [
+                        5300.0,
+                        12030.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            10910.0,
+                            6000.0
+                        ],
+                        [
+                            7610.0,
+                            6000.0
+                        ]
+                    ],
+                    [
+                        [
+                            7610.0,
+                            6000.0
+                        ],
+                        [
+                            7610.0,
+                            12030.0
+                        ]
+                    ],
+                    [
+                        [
+                            7610.0,
+                            12030.0
+                        ],
+                        [
+                            5300.0,
+                            12030.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "oil_a1",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "join_a",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            10910.0,
+                            6000.0
+                        ],
+                        [
+                            7610.0,
+                            6000.0
+                        ],
+                        [
+                            7610.0,
+                            12030.0
+                        ],
+                        [
+                            5300.0,
+                            12030.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "join_a",
+                    "port": "1"
+                }
+            ],
+            "name": "ca2",
+            "id": "ca2",
+            "source": {
+                "component": "oil_a2",
+                "port": "1"
+            },
+            "params": {
+                "channelWidth": 600,
+                "connectionSpacing": 1000,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    10910.0,
+                    18060.0
+                ],
+                "end": [
+                    5300.0,
+                    12030.0
+                ],
+                "wayPoints": [
+                    [
+                        10910.0,
+                        18060.0
+                    ],
+                    [
+                        7610.0,
+                        18060.0
+                    ],
+                    [
+                        7610.0,
+                        12030.0
+                    ],
+                    [
+                        5300.0,
+                        12030.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            10910.0,
+                            18060.0
+                        ],
+                        [
+                            7610.0,
+                            18060.0
+                        ]
+                    ],
+                    [
+                        [
+                            7610.0,
+                            18060.0
+                        ],
+                        [
+                            7610.0,
+                            12030.0
+                        ]
+                    ],
+                    [
+                        [
+                            7610.0,
+                            12030.0
+                        ],
+                        [
+                            5300.0,
+                            12030.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "oil_a2",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "join_a",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            10910.0,
+                            18060.0
+                        ],
+                        [
+                            7610.0,
+                            18060.0
+                        ],
+                        [
+                            7610.0,
+                            12030.0
+                        ],
+                        [
+                            5300.0,
+                            12030.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "mixer_a",
+                    "port": "1"
+                }
+            ],
+            "name": "ca3",
+            "id": "ca3",
+            "source": {
+                "component": "join_a",
+                "port": "1"
+            },
+            "params": {
+                "channelWidth": 600,
+                "connectionSpacing": 1000,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    5300.0,
+                    12030.0
+                ],
+                "end": [
+                    9310.0,
+                    12030.0
+                ],
+                "wayPoints": [
+                    [
+                        5300.0,
+                        12030.0
+                    ],
+                    [
+                        9310.0,
+                        12030.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            5300.0,
+                            12030.0
+                        ],
+                        [
+                            9310.0,
+                            12030.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "join_a",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "mixer_a",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            5300.0,
+                            12030.0
+                        ],
+                        [
+                            9310.0,
+                            12030.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "dg",
+                    "port": "3"
+                }
+            ],
+            "name": "ca4",
+            "id": "ca4",
+            "source": {
+                "component": "mixer_a",
+                "port": "2"
+            },
+            "params": {
+                "channelWidth": 600,
+                "connectionSpacing": 1000,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    13370.0,
+                    12030.0
+                ],
+                "end": [
+                    17370.0,
+                    12030.0
+                ],
+                "wayPoints": [
+                    [
+                        13370.0,
+                        12030.0
+                    ],
+                    [
+                        17370.0,
+                        12030.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            13370.0,
+                            12030.0
+                        ],
+                        [
+                            17370.0,
+                            12030.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "mixer_a",
+                        "port": "2"
+                    },
+                    "sink": {
+                        "component": "dg",
+                        "port": "3"
+                    },
+                    "wayPoints": [
+                        [
+                            13370.0,
+                            12030.0
+                        ],
+                        [
+                            17370.0,
+                            12030.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "join_b",
+                    "port": "1"
+                }
+            ],
+            "name": "cb1",
+            "id": "cb1",
+            "source": {
+                "component": "oil_b1",
+                "port": "1"
+            },
+            "params": {
+                "channelWidth": 600,
+                "connectionSpacing": 1000,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    24430.0,
+                    6000.0
+                ],
+                "end": [
+                    30040.0,
+                    12030.0
+                ],
+                "wayPoints": [
+                    [
+                        24430.0,
+                        6000.0
+                    ],
+                    [
+                        27730.0,
+                        6000.0
+                    ],
+                    [
+                        27730.0,
+                        12030.0
+                    ],
+                    [
+                        30040.0,
+                        12030.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            24430.0,
+                            6000.0
+                        ],
+                        [
+                            27730.0,
+                            6000.0
+                        ]
+                    ],
+                    [
+                        [
+                            27730.0,
+                            6000.0
+                        ],
+                        [
+                            27730.0,
+                            12030.0
+                        ]
+                    ],
+                    [
+                        [
+                            27730.0,
+                            12030.0
+                        ],
+                        [
+                            30040.0,
+                            12030.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "oil_b1",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "join_b",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            24430.0,
+                            6000.0
+                        ],
+                        [
+                            27730.0,
+                            6000.0
+                        ],
+                        [
+                            27730.0,
+                            12030.0
+                        ],
+                        [
+                            30040.0,
+                            12030.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "join_b",
+                    "port": "1"
+                }
+            ],
+            "name": "cb2",
+            "id": "cb2",
+            "source": {
+                "component": "oil_b2",
+                "port": "1"
+            },
+            "params": {
+                "channelWidth": 600,
+                "connectionSpacing": 1000,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    24430.0,
+                    18060.0
+                ],
+                "end": [
+                    30040.0,
+                    12030.0
+                ],
+                "wayPoints": [
+                    [
+                        24430.0,
+                        18060.0
+                    ],
+                    [
+                        27730.0,
+                        18060.0
+                    ],
+                    [
+                        27730.0,
+                        12030.0
+                    ],
+                    [
+                        30040.0,
+                        12030.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            24430.0,
+                            18060.0
+                        ],
+                        [
+                            27730.0,
+                            18060.0
+                        ]
+                    ],
+                    [
+                        [
+                            27730.0,
+                            18060.0
+                        ],
+                        [
+                            27730.0,
+                            12030.0
+                        ]
+                    ],
+                    [
+                        [
+                            27730.0,
+                            12030.0
+                        ],
+                        [
+                            30040.0,
+                            12030.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "oil_b2",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "join_b",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            24430.0,
+                            18060.0
+                        ],
+                        [
+                            27730.0,
+                            18060.0
+                        ],
+                        [
+                            27730.0,
+                            12030.0
+                        ],
+                        [
+                            30040.0,
+                            12030.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "mixer_b",
+                    "port": "1"
+                }
+            ],
+            "name": "cb3",
+            "id": "cb3",
+            "source": {
+                "component": "join_b",
+                "port": "1"
+            },
+            "params": {
+                "channelWidth": 600,
+                "connectionSpacing": 1000,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    30040.0,
+                    12030.0
+                ],
+                "end": [
+                    26030.0,
+                    12030.0
+                ],
+                "wayPoints": [
+                    [
+                        30040.0,
+                        12030.0
+                    ],
+                    [
+                        26030.0,
+                        12030.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            30040.0,
+                            12030.0
+                        ],
+                        [
+                            26030.0,
+                            12030.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "join_b",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "mixer_b",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            30040.0,
+                            12030.0
+                        ],
+                        [
+                            26030.0,
+                            12030.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "dg",
+                    "port": "1"
+                }
+            ],
+            "name": "cb4",
+            "id": "cb4",
+            "source": {
+                "component": "mixer_b",
+                "port": "2"
+            },
+            "params": {
+                "channelWidth": 600,
+                "connectionSpacing": 1000,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    21970.0,
+                    12030.0
+                ],
+                "end": [
+                    17970.0,
+                    12030.0
+                ],
+                "wayPoints": [
+                    [
+                        21970.0,
+                        12030.0
+                    ],
+                    [
+                        17970.0,
+                        12030.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            21970.0,
+                            12030.0
+                        ],
+                        [
+                            17970.0,
+                            12030.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "mixer_b",
+                        "port": "2"
+                    },
+                    "sink": {
+                        "component": "dg",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            21970.0,
+                            12030.0
+                        ],
+                        [
+                            17970.0,
+                            12030.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "dg",
+                    "port": "4"
+                }
+            ],
+            "name": "cw",
+            "id": "cw",
+            "source": {
+                "component": "aqueous",
+                "port": "1"
+            },
+            "params": {
+                "channelWidth": 600,
+                "connectionSpacing": 1000,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    17670.0,
+                    6000.0
+                ],
+                "end": [
+                    17670.0,
+                    11630.0
+                ],
+                "wayPoints": [
+                    [
+                        17670.0,
+                        6000.0
+                    ],
+                    [
+                        17670.0,
+                        11630.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            17670.0,
+                            6000.0
+                        ],
+                        [
+                            17670.0,
+                            11630.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "aqueous",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "dg",
+                        "port": "4"
+                    },
+                    "wayPoints": [
+                        [
+                            17670.0,
+                            6000.0
+                        ],
+                        [
+                            17670.0,
+                            11630.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "droplets",
+                    "port": "1"
+                }
+            ],
+            "name": "cout",
+            "id": "cout",
+            "source": {
+                "component": "dg",
+                "port": "2"
+            },
+            "params": {
+                "channelWidth": 600,
+                "connectionSpacing": 1000,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    17670.0,
+                    13430.0
+                ],
+                "end": [
+                    17670.0,
+                    19030.0
+                ],
+                "wayPoints": [
+                    [
+                        17670.0,
+                        13430.0
+                    ],
+                    [
+                        17670.0,
+                        19030.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            17670.0,
+                            13430.0
+                        ],
+                        [
+                            17670.0,
+                            19030.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "dg",
+                        "port": "2"
+                    },
+                    "sink": {
+                        "component": "droplets",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            17670.0,
+                            13430.0
+                        ],
+                        [
+                            17670.0,
+                            19030.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        }
+    ],
+    "params": {
+        "x-span": 35340.0,
+        "y-span": 25030.0,
+        "length": 35340.0
+    },
+    "layers": [
+        {
+            "name": "FLOW_0",
+            "id": "0",
+            "type": "FLOW",
+            "params": {},
+            "group": "0"
+        }
+    ],
+    "features": [],
+    "version": "1.2",
+    "valves": [],
+    "isPnR": true,
+    "layoutConstraints": [],
+    "position_reference": "center",
+    "IsPlacedAndRouted": true
+}

@@ -1,0 +1,508 @@
+{
+    "name": "Cross_DIY_Four_Ports",
+    "components": [
+        {
+            "name": "crossjunction_1",
+            "id": "crossjunction_1",
+            "entity": "CROSSJUNCTION",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "width": 4000.0,
+                "length": 4000.0,
+                "componentSpacing": 2000.0,
+                "blackBoxJunction": 1.0,
+                "position": [
+                    66700.0,
+                    19300.0
+                ],
+                "ID": "crossjunction_1",
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 2000,
+                    "y": 0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 4000,
+                    "y": 2000,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 2000,
+                    "y": 4000,
+                    "label": "3",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 0,
+                    "y": 2000,
+                    "label": "4",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 4000,
+            "y-span": 4000
+        },
+        {
+            "name": "crossarmserpentine_1",
+            "id": "crossarmserpentine_1",
+            "entity": "CROSSARMSERPENTINE",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "width": 31000.0,
+                "length": 5000.0,
+                "componentSpacing": 26700.0,
+                "blackBoxTerminal": "port",
+                "position": [
+                    20500.0,
+                    19300.0
+                ],
+                "ID": "crossarmserpentine_1",
+                "rotation": 180,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 0,
+                    "y": 2500,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 31000,
+            "y-span": 5000
+        },
+        {
+            "name": "crossarmchamber_1",
+            "id": "crossarmchamber_1",
+            "entity": "CROSSARMCHAMBER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "width": 7000.0,
+                "length": 2000.0,
+                "componentSpacing": 2700.0,
+                "blackBoxTerminal": "port",
+                "position": [
+                    66700.0,
+                    8500.0
+                ],
+                "ID": "crossarmchamber_1",
+                "rotation": 270,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 0,
+                    "y": 1000,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 7000,
+            "y-span": 2000
+        },
+        {
+            "name": "crossarmfilter_1",
+            "id": "crossarmfilter_1",
+            "entity": "CROSSARMFILTER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "width": 15000.0,
+                "length": 7000.0,
+                "componentSpacing": 10700.0,
+                "blackBoxTerminal": "port",
+                "position": [
+                    88900.0,
+                    19300.0
+                ],
+                "ID": "crossarmfilter_1",
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 0,
+                    "y": 3500,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 15000,
+            "y-span": 7000
+        },
+        {
+            "name": "crossarmchamber_2",
+            "id": "crossarmchamber_2",
+            "entity": "CROSSARMCHAMBER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "width": 7000.0,
+                "length": 2000.0,
+                "componentSpacing": 2700.0,
+                "blackBoxTerminal": "port",
+                "position": [
+                    66700.0,
+                    30100.0
+                ],
+                "ID": "crossarmchamber_2",
+                "rotation": 90,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 0,
+                    "y": 1000,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 7000,
+            "y-span": 2000
+        }
+    ],
+    "connections": [
+        {
+            "sinks": [
+                {
+                    "component": "crossjunction_1",
+                    "port": "4"
+                }
+            ],
+            "name": "channel_1",
+            "id": "channel_1",
+            "source": {
+                "component": "crossarmserpentine_1",
+                "port": "1"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    36000.0,
+                    19300.0
+                ],
+                "end": [
+                    64700.0,
+                    19300.0
+                ],
+                "wayPoints": [
+                    [
+                        36000.0,
+                        19300.0
+                    ],
+                    [
+                        64700.0,
+                        19300.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            36000.0,
+                            19300.0
+                        ],
+                        [
+                            64700.0,
+                            19300.0
+                        ]
+                    ]
+                ],
+                "ID": "channel_1"
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "crossarmserpentine_1",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "crossjunction_1",
+                        "port": "4"
+                    },
+                    "wayPoints": [
+                        [
+                            36000.0,
+                            19300.0
+                        ],
+                        [
+                            64700.0,
+                            19300.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "crossarmchamber_1",
+                    "port": "1"
+                }
+            ],
+            "name": "channel_2",
+            "id": "channel_2",
+            "source": {
+                "component": "crossjunction_1",
+                "port": "1"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    66700.0,
+                    17300.0
+                ],
+                "end": [
+                    66700.0,
+                    12000.0
+                ],
+                "wayPoints": [
+                    [
+                        66700.0,
+                        17300.0
+                    ],
+                    [
+                        66700.0,
+                        12000.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            66700.0,
+                            17300.0
+                        ],
+                        [
+                            66700.0,
+                            12000.0
+                        ]
+                    ]
+                ],
+                "ID": "channel_2"
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "crossjunction_1",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "crossarmchamber_1",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            66700.0,
+                            17300.0
+                        ],
+                        [
+                            66700.0,
+                            12000.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "crossarmfilter_1",
+                    "port": "1"
+                }
+            ],
+            "name": "channel_3",
+            "id": "channel_3",
+            "source": {
+                "component": "crossjunction_1",
+                "port": "2"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    68700.0,
+                    19300.0
+                ],
+                "end": [
+                    81400.0,
+                    19300.0
+                ],
+                "wayPoints": [
+                    [
+                        68700.0,
+                        19300.0
+                    ],
+                    [
+                        81400.0,
+                        19300.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            68700.0,
+                            19300.0
+                        ],
+                        [
+                            81400.0,
+                            19300.0
+                        ]
+                    ]
+                ],
+                "ID": "channel_3"
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "crossjunction_1",
+                        "port": "2"
+                    },
+                    "sink": {
+                        "component": "crossarmfilter_1",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            68700.0,
+                            19300.0
+                        ],
+                        [
+                            81400.0,
+                            19300.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "crossarmchamber_2",
+                    "port": "1"
+                }
+            ],
+            "name": "channel_4",
+            "id": "channel_4",
+            "source": {
+                "component": "crossjunction_1",
+                "port": "3"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 600,
+                "width": 600,
+                "crossSection": 1,
+                "start": [
+                    66700.0,
+                    21300.0
+                ],
+                "end": [
+                    66700.0,
+                    26600.0
+                ],
+                "wayPoints": [
+                    [
+                        66700.0,
+                        21300.0
+                    ],
+                    [
+                        66700.0,
+                        26600.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            66700.0,
+                            21300.0
+                        ],
+                        [
+                            66700.0,
+                            26600.0
+                        ]
+                    ]
+                ],
+                "ID": "channel_4"
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "crossjunction_1",
+                        "port": "3"
+                    },
+                    "sink": {
+                        "component": "crossarmchamber_2",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            66700.0,
+                            21300.0
+                        ],
+                        [
+                            66700.0,
+                            26600.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        }
+    ],
+    "params": {
+        "x-span": 101400.0,
+        "y-span": 38600.0,
+        "length": 101400.0,
+        "flowPortCount": 0,
+        "controlPortCount": 0
+    },
+    "layers": [
+        {
+            "name": "FLOW_0",
+            "id": "0",
+            "type": "FLOW",
+            "params": {},
+            "group": "0"
+        }
+    ],
+    "features": [],
+    "version": "1.2",
+    "valves": [],
+    "isPnR": true,
+    "layoutConstraints": [],
+    "position_reference": "center",
+    "IsPlacedAndRouted": true
+}

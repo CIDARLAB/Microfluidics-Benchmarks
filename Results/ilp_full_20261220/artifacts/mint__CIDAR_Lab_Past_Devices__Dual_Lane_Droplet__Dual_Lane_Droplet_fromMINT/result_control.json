@@ -1,0 +1,3134 @@
+{
+    "name": "Dual_Lane_Droplet",
+    "components": [
+        {
+            "name": "reaction_chamber_1",
+            "id": "reaction_chamber_1",
+            "entity": "REACTION CHAMBER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "width": 5000.0,
+                "length": 5000.0,
+                "cornerRadius": 200.0,
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false,
+                "depth": 250.0,
+                "position": [
+                    22209.230769,
+                    7500.0
+                ]
+            },
+            "ports": [
+                {
+                    "x": 2500,
+                    "y": 0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 5000,
+                    "y": 2500,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 2500,
+                    "y": 5000,
+                    "label": "3",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 0,
+                    "y": 2500,
+                    "label": "4",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 5000,
+            "y-span": 5000
+        },
+        {
+            "name": "port_1",
+            "id": "port_1",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "portRadius": 700.0,
+                "depth": 1100.0,
+                "position": [
+                    8100.0,
+                    10748.0
+                ],
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 700.0,
+                    "y": 700.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 1400,
+            "y-span": 1400
+        },
+        {
+            "name": "mixer_1",
+            "id": "mixer_1",
+            "entity": "MIXER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 1000.0,
+                "channelWidth": 800.0,
+                "bendSpacing": 1230.0,
+                "numberOfBends": 1.0,
+                "rotation": 0,
+                "bendLength": 2460.0,
+                "mirrorByX": false,
+                "mirrorByY": false,
+                "depth": 250.0,
+                "edgeBend1": 200.0,
+                "edgeBend2": 200.0,
+                "position": [
+                    25256.153846,
+                    20422.0
+                ]
+            },
+            "ports": [
+                {
+                    "x": 2030.0,
+                    "y": 400.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 2030.0,
+                    "y": 4460.0,
+                    "label": "2",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 4060,
+            "y-span": 4860
+        },
+        {
+            "name": "mixer_2",
+            "id": "mixer_2",
+            "entity": "MIXER",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 1000.0,
+                "channelWidth": 800.0,
+                "bendSpacing": 1230.0,
+                "numberOfBends": 1.0,
+                "rotation": 0,
+                "bendLength": 2460.0,
+                "mirrorByX": false,
+                "mirrorByY": false,
+                "depth": 250.0,
+                "edgeBend1": 200.0,
+                "edgeBend2": 200.0,
+                "position": [
+                    37216.153846,
+                    23678.0
+                ]
+            },
+            "ports": [
+                {
+                    "x": 2030.0,
+                    "y": 400.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 2030.0,
+                    "y": 4460.0,
+                    "label": "2",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 4060,
+            "y-span": 4860
+        },
+        {
+            "name": "port_2",
+            "id": "port_2",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "portRadius": 2000,
+                "componentSpacing": 2000.0,
+                "depth": 1100.0,
+                "position": [
+                    9400.0,
+                    22440.0
+                ],
+                "rotation": 180,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 2000.0,
+                    "y": 2000.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 4000,
+            "y-span": 4000
+        },
+        {
+            "name": "port_3",
+            "id": "port_3",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "portRadius": 2000,
+                "componentSpacing": 2000.0,
+                "depth": 1100.0,
+                "position": [
+                    9400.0,
+                    35440.0
+                ],
+                "rotation": 180,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 2000.0,
+                    "y": 2000.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 4000,
+            "y-span": 4000
+        },
+        {
+            "name": "nozzle_droplet_generator_1",
+            "id": "nozzle_droplet_generator_1",
+            "entity": "NOZZLE DROPLET GENERATOR",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 1000.0,
+                "orificeSize": 200.0,
+                "orificeLength": 400.0,
+                "oilInputWidth": 800.0,
+                "waterInputWidth": 600.0,
+                "outputWidth": 600.0,
+                "outputLength": 600.0,
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false,
+                "depth": 250.0,
+                "position": [
+                    20300.0,
+                    30152.0
+                ]
+            },
+            "ports": [
+                {
+                    "x": 400,
+                    "y": 0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 1800,
+                    "y": 300,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 400,
+                    "y": 600,
+                    "label": "3",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 0,
+                    "y": 300,
+                    "label": "4",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 1800,
+            "y-span": 600
+        },
+        {
+            "name": "port_4",
+            "id": "port_4",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "portRadius": 2000,
+                "componentSpacing": 2000.0,
+                "depth": 1100.0,
+                "position": [
+                    43815.384615999996,
+                    56640.0
+                ],
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 2000.0,
+                    "y": 2000.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 4000,
+            "y-span": 4000
+        },
+        {
+            "name": "port_5",
+            "id": "port_5",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "portRadius": 2000,
+                "componentSpacing": 2000.0,
+                "depth": 1100.0,
+                "position": [
+                    63915.384615999996,
+                    43568.0
+                ],
+                "rotation": 180,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 2000.0,
+                    "y": 2000.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 4000,
+            "y-span": 4000
+        },
+        {
+            "name": "nozzle_droplet_generator_2",
+            "id": "nozzle_droplet_generator_2",
+            "entity": "NOZZLE DROPLET GENERATOR",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 1000.0,
+                "orificeSize": 200.0,
+                "orificeLength": 400.0,
+                "oilInputWidth": 800.0,
+                "waterInputWidth": 600.0,
+                "outputWidth": 600.0,
+                "outputLength": 600.0,
+                "rotation": 0,
+                "mirrorByX": false,
+                "mirrorByY": false,
+                "depth": 250.0,
+                "position": [
+                    53815.384615999996,
+                    38140.0
+                ]
+            },
+            "ports": [
+                {
+                    "x": 400,
+                    "y": 0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 1800,
+                    "y": 300,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 400,
+                    "y": 600,
+                    "label": "3",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 0,
+                    "y": 300,
+                    "label": "4",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 1800,
+            "y-span": 600
+        },
+        {
+            "name": "port_6",
+            "id": "port_6",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "portRadius": 700.0,
+                "depth": 1100.0,
+                "position": [
+                    8100.0,
+                    47140.0
+                ],
+                "rotation": 180,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 700.0,
+                    "y": 700.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 1400,
+            "y-span": 1400
+        },
+        {
+            "name": "port_7",
+            "id": "port_7",
+            "entity": "PORT",
+            "layers": [
+                "0"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "portRadius": 700.0,
+                "depth": 1100.0,
+                "position": [
+                    53315.384615999996,
+                    57940.0
+                ],
+                "rotation": 270,
+                "mirrorByX": false,
+                "mirrorByY": false
+            },
+            "ports": [
+                {
+                    "x": 700.0,
+                    "y": 700.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 1400,
+            "y-span": 1400
+        },
+        {
+            "name": "Cport_0",
+            "id": "Cport_0",
+            "entity": "PORT",
+            "layers": [
+                "1"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "portRadius": 700.0,
+                "depth": 1100.0,
+                "position": [
+                    32386.153846,
+                    17548.0
+                ]
+            },
+            "ports": [
+                {
+                    "x": 700.0,
+                    "y": 700.0,
+                    "label": "1",
+                    "layer": "CONTROL"
+                }
+            ],
+            "x-span": 1400,
+            "y-span": 1400
+        },
+        {
+            "name": "Cport_1",
+            "id": "Cport_1",
+            "entity": "PORT",
+            "layers": [
+                "1"
+            ],
+            "params": {
+                "componentSpacing": 2000.0,
+                "portRadius": 700.0,
+                "depth": 1100.0,
+                "position": [
+                    26856.153846,
+                    34140.0
+                ]
+            },
+            "ports": [
+                {
+                    "x": 700.0,
+                    "y": 700.0,
+                    "label": "1",
+                    "layer": "CONTROL"
+                }
+            ],
+            "x-span": 1400,
+            "y-span": 1400
+        },
+        {
+            "name": "valve_0",
+            "id": "valve_0",
+            "entity": "VALVE3D",
+            "layers": [
+                "1"
+            ],
+            "params": {
+                "componentSpacing": 1000,
+                "valveRadius": 400,
+                "rotation": 90,
+                "gap": 600.0,
+                "depth": 250.0,
+                "position": [
+                    32386.153846,
+                    24508.0
+                ]
+            },
+            "ports": [
+                {
+                    "x": 400.0,
+                    "y": 0.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 800.0,
+                    "y": 400.0,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 400.0,
+                    "y": 800.0,
+                    "label": "3",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 0.0,
+                    "y": 400.0,
+                    "label": "4",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 800,
+            "y-span": 800
+        },
+        {
+            "name": "valve_1",
+            "id": "valve_1",
+            "entity": "VALVE3D",
+            "layers": [
+                "1"
+            ],
+            "params": {
+                "componentSpacing": 1000,
+                "valveRadius": 400,
+                "rotation": 0,
+                "gap": 600.0,
+                "depth": 250.0,
+                "position": [
+                    25256.153846,
+                    25670.31670765292
+                ]
+            },
+            "ports": [
+                {
+                    "x": 400.0,
+                    "y": 0.0,
+                    "label": "1",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 800.0,
+                    "y": 400.0,
+                    "label": "2",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 400.0,
+                    "y": 800.0,
+                    "label": "3",
+                    "layer": "FLOW"
+                },
+                {
+                    "x": 0.0,
+                    "y": 400.0,
+                    "label": "4",
+                    "layer": "FLOW"
+                }
+            ],
+            "x-span": 800,
+            "y-span": 800
+        }
+    ],
+    "connections": [
+        {
+            "sinks": [
+                {
+                    "component": "nozzle_droplet_generator_1",
+                    "port": "2"
+                }
+            ],
+            "name": "channel_1",
+            "id": "channel_1",
+            "source": {
+                "component": "port_2",
+                "port": "1"
+            },
+            "params": {
+                "channelWidth": 400,
+                "connectionSpacing": 1000,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    9400.0,
+                    22440.0
+                ],
+                "end": [
+                    21200.0,
+                    30152.0
+                ],
+                "wayPoints": [
+                    [
+                        9400.0,
+                        22440.0
+                    ],
+                    [
+                        13600.0,
+                        22440.0
+                    ],
+                    [
+                        13600.0,
+                        24052.0
+                    ],
+                    [
+                        15000.0,
+                        24052.0
+                    ],
+                    [
+                        15000.0,
+                        26640.0
+                    ],
+                    [
+                        17509.230769,
+                        26640.0
+                    ],
+                    [
+                        17509.230769,
+                        27252.0
+                    ],
+                    [
+                        21200.0,
+                        27252.0
+                    ],
+                    [
+                        21200.0,
+                        27308.0
+                    ],
+                    [
+                        22026.153846,
+                        27308.0
+                    ],
+                    [
+                        22026.153846,
+                        28652.0
+                    ],
+                    [
+                        22400.0,
+                        28652.0
+                    ],
+                    [
+                        22400.0,
+                        30152.0
+                    ],
+                    [
+                        21200.0,
+                        30152.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            9400.0,
+                            22440.0
+                        ],
+                        [
+                            13600.0,
+                            22440.0
+                        ]
+                    ],
+                    [
+                        [
+                            13600.0,
+                            22440.0
+                        ],
+                        [
+                            13600.0,
+                            24052.0
+                        ]
+                    ],
+                    [
+                        [
+                            13600.0,
+                            24052.0
+                        ],
+                        [
+                            15000.0,
+                            24052.0
+                        ]
+                    ],
+                    [
+                        [
+                            15000.0,
+                            24052.0
+                        ],
+                        [
+                            15000.0,
+                            26640.0
+                        ]
+                    ],
+                    [
+                        [
+                            15000.0,
+                            26640.0
+                        ],
+                        [
+                            17509.230769,
+                            26640.0
+                        ]
+                    ],
+                    [
+                        [
+                            17509.230769,
+                            26640.0
+                        ],
+                        [
+                            17509.230769,
+                            27252.0
+                        ]
+                    ],
+                    [
+                        [
+                            17509.230769,
+                            27252.0
+                        ],
+                        [
+                            21200.0,
+                            27252.0
+                        ]
+                    ],
+                    [
+                        [
+                            21200.0,
+                            27252.0
+                        ],
+                        [
+                            21200.0,
+                            27308.0
+                        ]
+                    ],
+                    [
+                        [
+                            21200.0,
+                            27308.0
+                        ],
+                        [
+                            22026.153846,
+                            27308.0
+                        ]
+                    ],
+                    [
+                        [
+                            22026.153846,
+                            27308.0
+                        ],
+                        [
+                            22026.153846,
+                            28652.0
+                        ]
+                    ],
+                    [
+                        [
+                            22026.153846,
+                            28652.0
+                        ],
+                        [
+                            22400.0,
+                            28652.0
+                        ]
+                    ],
+                    [
+                        [
+                            22400.0,
+                            28652.0
+                        ],
+                        [
+                            22400.0,
+                            30152.0
+                        ]
+                    ],
+                    [
+                        [
+                            22400.0,
+                            30152.0
+                        ],
+                        [
+                            21200.0,
+                            30152.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "port_2",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "nozzle_droplet_generator_1",
+                        "port": "2"
+                    },
+                    "wayPoints": [
+                        [
+                            9400.0,
+                            22440.0
+                        ],
+                        [
+                            13600.0,
+                            22440.0
+                        ],
+                        [
+                            13600.0,
+                            24052.0
+                        ],
+                        [
+                            15000.0,
+                            24052.0
+                        ],
+                        [
+                            15000.0,
+                            26640.0
+                        ],
+                        [
+                            17509.230769,
+                            26640.0
+                        ],
+                        [
+                            17509.230769,
+                            27252.0
+                        ],
+                        [
+                            21200.0,
+                            27252.0
+                        ],
+                        [
+                            21200.0,
+                            27308.0
+                        ],
+                        [
+                            22026.153846,
+                            27308.0
+                        ],
+                        [
+                            22026.153846,
+                            28652.0
+                        ],
+                        [
+                            22400.0,
+                            28652.0
+                        ],
+                        [
+                            22400.0,
+                            30152.0
+                        ],
+                        [
+                            21200.0,
+                            30152.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "nozzle_droplet_generator_1",
+                    "port": "4"
+                }
+            ],
+            "name": "channel_2",
+            "id": "channel_2",
+            "source": {
+                "component": "port_3",
+                "port": "1"
+            },
+            "params": {
+                "channelWidth": 400,
+                "connectionSpacing": 1000,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    9400.0,
+                    35440.0
+                ],
+                "end": [
+                    19400.0,
+                    30152.0
+                ],
+                "wayPoints": [
+                    [
+                        9400.0,
+                        35440.0
+                    ],
+                    [
+                        13600.0,
+                        35440.0
+                    ],
+                    [
+                        13600.0,
+                        31652.0
+                    ],
+                    [
+                        17509.230769,
+                        31652.0
+                    ],
+                    [
+                        17509.230769,
+                        31240.0
+                    ],
+                    [
+                        18200.0,
+                        31240.0
+                    ],
+                    [
+                        18200.0,
+                        30152.0
+                    ],
+                    [
+                        19400.0,
+                        30152.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            9400.0,
+                            35440.0
+                        ],
+                        [
+                            13600.0,
+                            35440.0
+                        ]
+                    ],
+                    [
+                        [
+                            13600.0,
+                            35440.0
+                        ],
+                        [
+                            13600.0,
+                            31652.0
+                        ]
+                    ],
+                    [
+                        [
+                            13600.0,
+                            31652.0
+                        ],
+                        [
+                            17509.230769,
+                            31652.0
+                        ]
+                    ],
+                    [
+                        [
+                            17509.230769,
+                            31652.0
+                        ],
+                        [
+                            17509.230769,
+                            31240.0
+                        ]
+                    ],
+                    [
+                        [
+                            17509.230769,
+                            31240.0
+                        ],
+                        [
+                            18200.0,
+                            31240.0
+                        ]
+                    ],
+                    [
+                        [
+                            18200.0,
+                            31240.0
+                        ],
+                        [
+                            18200.0,
+                            30152.0
+                        ]
+                    ],
+                    [
+                        [
+                            18200.0,
+                            30152.0
+                        ],
+                        [
+                            19400.0,
+                            30152.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "port_3",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "nozzle_droplet_generator_1",
+                        "port": "4"
+                    },
+                    "wayPoints": [
+                        [
+                            9400.0,
+                            35440.0
+                        ],
+                        [
+                            13600.0,
+                            35440.0
+                        ],
+                        [
+                            13600.0,
+                            31652.0
+                        ],
+                        [
+                            17509.230769,
+                            31652.0
+                        ],
+                        [
+                            17509.230769,
+                            31240.0
+                        ],
+                        [
+                            18200.0,
+                            31240.0
+                        ],
+                        [
+                            18200.0,
+                            30152.0
+                        ],
+                        [
+                            19400.0,
+                            30152.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "nozzle_droplet_generator_2",
+                    "port": "2"
+                }
+            ],
+            "name": "channel_3",
+            "id": "channel_3",
+            "source": {
+                "component": "port_4",
+                "port": "1"
+            },
+            "params": {
+                "channelWidth": 400,
+                "connectionSpacing": 1000,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    43815.384615999996,
+                    56640.0
+                ],
+                "end": [
+                    54715.384615999996,
+                    38140.0
+                ],
+                "wayPoints": [
+                    [
+                        43815.384615999996,
+                        56640.0
+                    ],
+                    [
+                        48015.384615999996,
+                        56640.0
+                    ],
+                    [
+                        48015.384615999996,
+                        52440.0
+                    ],
+                    [
+                        50415.384615999996,
+                        52440.0
+                    ],
+                    [
+                        50415.384615999996,
+                        44240.0
+                    ],
+                    [
+                        55915.384615999996,
+                        44240.0
+                    ],
+                    [
+                        55915.384615999996,
+                        38140.0
+                    ],
+                    [
+                        54715.384615999996,
+                        38140.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            43815.384615999996,
+                            56640.0
+                        ],
+                        [
+                            48015.384615999996,
+                            56640.0
+                        ]
+                    ],
+                    [
+                        [
+                            48015.384615999996,
+                            56640.0
+                        ],
+                        [
+                            48015.384615999996,
+                            52440.0
+                        ]
+                    ],
+                    [
+                        [
+                            48015.384615999996,
+                            52440.0
+                        ],
+                        [
+                            50415.384615999996,
+                            52440.0
+                        ]
+                    ],
+                    [
+                        [
+                            50415.384615999996,
+                            52440.0
+                        ],
+                        [
+                            50415.384615999996,
+                            44240.0
+                        ]
+                    ],
+                    [
+                        [
+                            50415.384615999996,
+                            44240.0
+                        ],
+                        [
+                            55915.384615999996,
+                            44240.0
+                        ]
+                    ],
+                    [
+                        [
+                            55915.384615999996,
+                            44240.0
+                        ],
+                        [
+                            55915.384615999996,
+                            38140.0
+                        ]
+                    ],
+                    [
+                        [
+                            55915.384615999996,
+                            38140.0
+                        ],
+                        [
+                            54715.384615999996,
+                            38140.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "port_4",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "nozzle_droplet_generator_2",
+                        "port": "2"
+                    },
+                    "wayPoints": [
+                        [
+                            43815.384615999996,
+                            56640.0
+                        ],
+                        [
+                            48015.384615999996,
+                            56640.0
+                        ],
+                        [
+                            48015.384615999996,
+                            52440.0
+                        ],
+                        [
+                            50415.384615999996,
+                            52440.0
+                        ],
+                        [
+                            50415.384615999996,
+                            44240.0
+                        ],
+                        [
+                            55915.384615999996,
+                            44240.0
+                        ],
+                        [
+                            55915.384615999996,
+                            38140.0
+                        ],
+                        [
+                            54715.384615999996,
+                            38140.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "nozzle_droplet_generator_2",
+                    "port": "4"
+                }
+            ],
+            "name": "channel_4",
+            "id": "channel_4",
+            "source": {
+                "component": "port_5",
+                "port": "1"
+            },
+            "params": {
+                "channelWidth": 400,
+                "connectionSpacing": 1000,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    63915.384615999996,
+                    43568.0
+                ],
+                "end": [
+                    52915.384615999996,
+                    38140.0
+                ],
+                "wayPoints": [
+                    [
+                        63915.384615999996,
+                        43568.0
+                    ],
+                    [
+                        58715.384615999996,
+                        43568.0
+                    ],
+                    [
+                        58715.384615999996,
+                        35240.0
+                    ],
+                    [
+                        51715.384615999996,
+                        35240.0
+                    ],
+                    [
+                        51715.384615999996,
+                        38140.0
+                    ],
+                    [
+                        52915.384615999996,
+                        38140.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            63915.384615999996,
+                            43568.0
+                        ],
+                        [
+                            58715.384615999996,
+                            43568.0
+                        ]
+                    ],
+                    [
+                        [
+                            58715.384615999996,
+                            43568.0
+                        ],
+                        [
+                            58715.384615999996,
+                            35240.0
+                        ]
+                    ],
+                    [
+                        [
+                            58715.384615999996,
+                            35240.0
+                        ],
+                        [
+                            51715.384615999996,
+                            35240.0
+                        ]
+                    ],
+                    [
+                        [
+                            51715.384615999996,
+                            35240.0
+                        ],
+                        [
+                            51715.384615999996,
+                            38140.0
+                        ]
+                    ],
+                    [
+                        [
+                            51715.384615999996,
+                            38140.0
+                        ],
+                        [
+                            52915.384615999996,
+                            38140.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "port_5",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "nozzle_droplet_generator_2",
+                        "port": "4"
+                    },
+                    "wayPoints": [
+                        [
+                            63915.384615999996,
+                            43568.0
+                        ],
+                        [
+                            58715.384615999996,
+                            43568.0
+                        ],
+                        [
+                            58715.384615999996,
+                            35240.0
+                        ],
+                        [
+                            51715.384615999996,
+                            35240.0
+                        ],
+                        [
+                            51715.384615999996,
+                            38140.0
+                        ],
+                        [
+                            52915.384615999996,
+                            38140.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "port_1",
+                    "port": "1"
+                }
+            ],
+            "name": "channel_5",
+            "id": "channel_5",
+            "source": {
+                "component": "reaction_chamber_1",
+                "port": "4"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 400,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    19709.230769,
+                    7500.0
+                ],
+                "end": [
+                    8100.0,
+                    10748.0
+                ],
+                "wayPoints": [
+                    [
+                        19709.230769,
+                        7500.0
+                    ],
+                    [
+                        13600.0,
+                        7500.0
+                    ],
+                    [
+                        13600.0,
+                        7848.0
+                    ],
+                    [
+                        8100.0,
+                        7848.0
+                    ],
+                    [
+                        8100.0,
+                        10748.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            19709.230769,
+                            7500.0
+                        ],
+                        [
+                            13600.0,
+                            7500.0
+                        ]
+                    ],
+                    [
+                        [
+                            13600.0,
+                            7500.0
+                        ],
+                        [
+                            13600.0,
+                            7848.0
+                        ]
+                    ],
+                    [
+                        [
+                            13600.0,
+                            7848.0
+                        ],
+                        [
+                            8100.0,
+                            7848.0
+                        ]
+                    ],
+                    [
+                        [
+                            8100.0,
+                            7848.0
+                        ],
+                        [
+                            8100.0,
+                            10748.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "reaction_chamber_1",
+                        "port": "4"
+                    },
+                    "sink": {
+                        "component": "port_1",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            19709.230769,
+                            7500.0
+                        ],
+                        [
+                            13600.0,
+                            7500.0
+                        ],
+                        [
+                            13600.0,
+                            7848.0
+                        ],
+                        [
+                            8100.0,
+                            7848.0
+                        ],
+                        [
+                            8100.0,
+                            10748.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "reaction_chamber_1",
+                    "port": "2"
+                }
+            ],
+            "name": "channel_6",
+            "id": "channel_6",
+            "source": {
+                "component": "mixer_1",
+                "port": "2"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 400,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    25256.153846,
+                    22452.0
+                ],
+                "end": [
+                    24709.230769,
+                    7500.0
+                ],
+                "wayPoints": [
+                    [
+                        25256.153846,
+                        22452.0
+                    ],
+                    [
+                        25256.153846,
+                        31240.0
+                    ],
+                    [
+                        26656.153846,
+                        31240.0
+                    ],
+                    [
+                        26656.153846,
+                        27252.0
+                    ],
+                    [
+                        28486.153846,
+                        27252.0
+                    ],
+                    [
+                        28486.153846,
+                        13648.0
+                    ],
+                    [
+                        26909.230769,
+                        13648.0
+                    ],
+                    [
+                        26909.230769,
+                        7500.0
+                    ],
+                    [
+                        24709.230769,
+                        7500.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            25256.153846,
+                            22452.0
+                        ],
+                        [
+                            25256.153846,
+                            31240.0
+                        ]
+                    ],
+                    [
+                        [
+                            25256.153846,
+                            31240.0
+                        ],
+                        [
+                            26656.153846,
+                            31240.0
+                        ]
+                    ],
+                    [
+                        [
+                            26656.153846,
+                            31240.0
+                        ],
+                        [
+                            26656.153846,
+                            27252.0
+                        ]
+                    ],
+                    [
+                        [
+                            26656.153846,
+                            27252.0
+                        ],
+                        [
+                            28486.153846,
+                            27252.0
+                        ]
+                    ],
+                    [
+                        [
+                            28486.153846,
+                            27252.0
+                        ],
+                        [
+                            28486.153846,
+                            13648.0
+                        ]
+                    ],
+                    [
+                        [
+                            28486.153846,
+                            13648.0
+                        ],
+                        [
+                            26909.230769,
+                            13648.0
+                        ]
+                    ],
+                    [
+                        [
+                            26909.230769,
+                            13648.0
+                        ],
+                        [
+                            26909.230769,
+                            7500.0
+                        ]
+                    ],
+                    [
+                        [
+                            26909.230769,
+                            7500.0
+                        ],
+                        [
+                            24709.230769,
+                            7500.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "mixer_1",
+                        "port": "2"
+                    },
+                    "sink": {
+                        "component": "reaction_chamber_1",
+                        "port": "2"
+                    },
+                    "wayPoints": [
+                        [
+                            25256.153846,
+                            22452.0
+                        ],
+                        [
+                            25256.153846,
+                            31240.0
+                        ],
+                        [
+                            26656.153846,
+                            31240.0
+                        ],
+                        [
+                            26656.153846,
+                            27252.0
+                        ],
+                        [
+                            28486.153846,
+                            27252.0
+                        ],
+                        [
+                            28486.153846,
+                            13648.0
+                        ],
+                        [
+                            26909.230769,
+                            13648.0
+                        ],
+                        [
+                            26909.230769,
+                            7500.0
+                        ],
+                        [
+                            24709.230769,
+                            7500.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "reaction_chamber_1",
+                    "port": "2"
+                }
+            ],
+            "name": "channel_7",
+            "id": "channel_7",
+            "source": {
+                "component": "mixer_2",
+                "port": "2"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 400,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    37216.153846,
+                    25708.0
+                ],
+                "end": [
+                    24709.230769,
+                    7500.0
+                ],
+                "wayPoints": [
+                    [
+                        37216.153846,
+                        25708.0
+                    ],
+                    [
+                        37216.153846,
+                        33840.0
+                    ],
+                    [
+                        35816.153846,
+                        33840.0
+                    ],
+                    [
+                        35816.153846,
+                        31252.0
+                    ],
+                    [
+                        33986.153846,
+                        31252.0
+                    ],
+                    [
+                        33986.153846,
+                        24508.0
+                    ],
+                    [
+                        28486.153846,
+                        24508.0
+                    ],
+                    [
+                        28486.153846,
+                        13648.0
+                    ],
+                    [
+                        26909.230769,
+                        13648.0
+                    ],
+                    [
+                        26909.230769,
+                        7500.0
+                    ],
+                    [
+                        24709.230769,
+                        7500.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            37216.153846,
+                            25708.0
+                        ],
+                        [
+                            37216.153846,
+                            33840.0
+                        ]
+                    ],
+                    [
+                        [
+                            37216.153846,
+                            33840.0
+                        ],
+                        [
+                            35816.153846,
+                            33840.0
+                        ]
+                    ],
+                    [
+                        [
+                            35816.153846,
+                            33840.0
+                        ],
+                        [
+                            35816.153846,
+                            31252.0
+                        ]
+                    ],
+                    [
+                        [
+                            35816.153846,
+                            31252.0
+                        ],
+                        [
+                            33986.153846,
+                            31252.0
+                        ]
+                    ],
+                    [
+                        [
+                            33986.153846,
+                            31252.0
+                        ],
+                        [
+                            33986.153846,
+                            24508.0
+                        ]
+                    ],
+                    [
+                        [
+                            33986.153846,
+                            24508.0
+                        ],
+                        [
+                            28486.153846,
+                            24508.0
+                        ]
+                    ],
+                    [
+                        [
+                            28486.153846,
+                            24508.0
+                        ],
+                        [
+                            28486.153846,
+                            13648.0
+                        ]
+                    ],
+                    [
+                        [
+                            28486.153846,
+                            13648.0
+                        ],
+                        [
+                            26909.230769,
+                            13648.0
+                        ]
+                    ],
+                    [
+                        [
+                            26909.230769,
+                            13648.0
+                        ],
+                        [
+                            26909.230769,
+                            7500.0
+                        ]
+                    ],
+                    [
+                        [
+                            26909.230769,
+                            7500.0
+                        ],
+                        [
+                            24709.230769,
+                            7500.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "mixer_2",
+                        "port": "2"
+                    },
+                    "sink": {
+                        "component": "reaction_chamber_1",
+                        "port": "2"
+                    },
+                    "wayPoints": [
+                        [
+                            37216.153846,
+                            25708.0
+                        ],
+                        [
+                            37216.153846,
+                            33840.0
+                        ],
+                        [
+                            35816.153846,
+                            33840.0
+                        ],
+                        [
+                            35816.153846,
+                            31252.0
+                        ],
+                        [
+                            33986.153846,
+                            31252.0
+                        ],
+                        [
+                            33986.153846,
+                            24508.0
+                        ],
+                        [
+                            28486.153846,
+                            24508.0
+                        ],
+                        [
+                            28486.153846,
+                            13648.0
+                        ],
+                        [
+                            26909.230769,
+                            13648.0
+                        ],
+                        [
+                            26909.230769,
+                            7500.0
+                        ],
+                        [
+                            24709.230769,
+                            7500.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "mixer_1",
+                    "port": "1"
+                }
+            ],
+            "name": "channel_8",
+            "id": "channel_8",
+            "source": {
+                "component": "nozzle_droplet_generator_1",
+                "port": "3"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 400,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    19800.0,
+                    30452.0
+                ],
+                "end": [
+                    25256.153846,
+                    18392.0
+                ],
+                "wayPoints": [
+                    [
+                        19800.0,
+                        30452.0
+                    ],
+                    [
+                        19800.0,
+                        31652.0
+                    ],
+                    [
+                        23800.0,
+                        31652.0
+                    ],
+                    [
+                        23800.0,
+                        26640.0
+                    ],
+                    [
+                        23426.153846,
+                        26640.0
+                    ],
+                    [
+                        23426.153846,
+                        25908.0
+                    ],
+                    [
+                        22600.0,
+                        25908.0
+                    ],
+                    [
+                        22600.0,
+                        25852.0
+                    ],
+                    [
+                        22026.153846,
+                        25852.0
+                    ],
+                    [
+                        22026.153846,
+                        16792.0
+                    ],
+                    [
+                        25256.153846,
+                        16792.0
+                    ],
+                    [
+                        25256.153846,
+                        18392.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            19800.0,
+                            30452.0
+                        ],
+                        [
+                            19800.0,
+                            31652.0
+                        ]
+                    ],
+                    [
+                        [
+                            19800.0,
+                            31652.0
+                        ],
+                        [
+                            23800.0,
+                            31652.0
+                        ]
+                    ],
+                    [
+                        [
+                            23800.0,
+                            31652.0
+                        ],
+                        [
+                            23800.0,
+                            26640.0
+                        ]
+                    ],
+                    [
+                        [
+                            23800.0,
+                            26640.0
+                        ],
+                        [
+                            23426.153846,
+                            26640.0
+                        ]
+                    ],
+                    [
+                        [
+                            23426.153846,
+                            26640.0
+                        ],
+                        [
+                            23426.153846,
+                            25908.0
+                        ]
+                    ],
+                    [
+                        [
+                            23426.153846,
+                            25908.0
+                        ],
+                        [
+                            22600.0,
+                            25908.0
+                        ]
+                    ],
+                    [
+                        [
+                            22600.0,
+                            25908.0
+                        ],
+                        [
+                            22600.0,
+                            25852.0
+                        ]
+                    ],
+                    [
+                        [
+                            22600.0,
+                            25852.0
+                        ],
+                        [
+                            22026.153846,
+                            25852.0
+                        ]
+                    ],
+                    [
+                        [
+                            22026.153846,
+                            25852.0
+                        ],
+                        [
+                            22026.153846,
+                            16792.0
+                        ]
+                    ],
+                    [
+                        [
+                            22026.153846,
+                            16792.0
+                        ],
+                        [
+                            25256.153846,
+                            16792.0
+                        ]
+                    ],
+                    [
+                        [
+                            25256.153846,
+                            16792.0
+                        ],
+                        [
+                            25256.153846,
+                            18392.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "nozzle_droplet_generator_1",
+                        "port": "3"
+                    },
+                    "sink": {
+                        "component": "mixer_1",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            19800.0,
+                            30452.0
+                        ],
+                        [
+                            19800.0,
+                            31652.0
+                        ],
+                        [
+                            23800.0,
+                            31652.0
+                        ],
+                        [
+                            23800.0,
+                            26640.0
+                        ],
+                        [
+                            23426.153846,
+                            26640.0
+                        ],
+                        [
+                            23426.153846,
+                            25908.0
+                        ],
+                        [
+                            22600.0,
+                            25908.0
+                        ],
+                        [
+                            22600.0,
+                            25852.0
+                        ],
+                        [
+                            22026.153846,
+                            25852.0
+                        ],
+                        [
+                            22026.153846,
+                            16792.0
+                        ],
+                        [
+                            25256.153846,
+                            16792.0
+                        ],
+                        [
+                            25256.153846,
+                            18392.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "mixer_2",
+                    "port": "1"
+                }
+            ],
+            "name": "channel_9",
+            "id": "channel_9",
+            "source": {
+                "component": "nozzle_droplet_generator_2",
+                "port": "3"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 400,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    53315.384615999996,
+                    38440.0
+                ],
+                "end": [
+                    37216.153846,
+                    21648.0
+                ],
+                "wayPoints": [
+                    [
+                        53315.384615999996,
+                        38440.0
+                    ],
+                    [
+                        53315.384615999996,
+                        39640.0
+                    ],
+                    [
+                        48015.384615999996,
+                        39640.0
+                    ],
+                    [
+                        48015.384615999996,
+                        39368.0
+                    ],
+                    [
+                        40446.153846,
+                        39368.0
+                    ],
+                    [
+                        40446.153846,
+                        20048.0
+                    ],
+                    [
+                        37216.153846,
+                        20048.0
+                    ],
+                    [
+                        37216.153846,
+                        21648.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            53315.384615999996,
+                            38440.0
+                        ],
+                        [
+                            53315.384615999996,
+                            39640.0
+                        ]
+                    ],
+                    [
+                        [
+                            53315.384615999996,
+                            39640.0
+                        ],
+                        [
+                            48015.384615999996,
+                            39640.0
+                        ]
+                    ],
+                    [
+                        [
+                            48015.384615999996,
+                            39640.0
+                        ],
+                        [
+                            48015.384615999996,
+                            39368.0
+                        ]
+                    ],
+                    [
+                        [
+                            48015.384615999996,
+                            39368.0
+                        ],
+                        [
+                            40446.153846,
+                            39368.0
+                        ]
+                    ],
+                    [
+                        [
+                            40446.153846,
+                            39368.0
+                        ],
+                        [
+                            40446.153846,
+                            20048.0
+                        ]
+                    ],
+                    [
+                        [
+                            40446.153846,
+                            20048.0
+                        ],
+                        [
+                            37216.153846,
+                            20048.0
+                        ]
+                    ],
+                    [
+                        [
+                            37216.153846,
+                            20048.0
+                        ],
+                        [
+                            37216.153846,
+                            21648.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "nozzle_droplet_generator_2",
+                        "port": "3"
+                    },
+                    "sink": {
+                        "component": "mixer_2",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            53315.384615999996,
+                            38440.0
+                        ],
+                        [
+                            53315.384615999996,
+                            39640.0
+                        ],
+                        [
+                            48015.384615999996,
+                            39640.0
+                        ],
+                        [
+                            48015.384615999996,
+                            39368.0
+                        ],
+                        [
+                            40446.153846,
+                            39368.0
+                        ],
+                        [
+                            40446.153846,
+                            20048.0
+                        ],
+                        [
+                            37216.153846,
+                            20048.0
+                        ],
+                        [
+                            37216.153846,
+                            21648.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "nozzle_droplet_generator_1",
+                    "port": "1"
+                }
+            ],
+            "name": "channel_10",
+            "id": "channel_10",
+            "source": {
+                "component": "port_6",
+                "port": "1"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 400,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    8100.0,
+                    47140.0
+                ],
+                "end": [
+                    19800.0,
+                    29852.0
+                ],
+                "wayPoints": [
+                    [
+                        8100.0,
+                        47140.0
+                    ],
+                    [
+                        5200.0,
+                        47140.0
+                    ],
+                    [
+                        5200.0,
+                        31240.0
+                    ],
+                    [
+                        8000.0,
+                        31240.0
+                    ],
+                    [
+                        8000.0,
+                        30252.0
+                    ],
+                    [
+                        11000.0,
+                        30252.0
+                    ],
+                    [
+                        11000.0,
+                        29052.0
+                    ],
+                    [
+                        12200.0,
+                        29052.0
+                    ],
+                    [
+                        12200.0,
+                        28752.0
+                    ],
+                    [
+                        15000.0,
+                        28752.0
+                    ],
+                    [
+                        15000.0,
+                        28708.0
+                    ],
+                    [
+                        16109.230769,
+                        28708.0
+                    ],
+                    [
+                        16109.230769,
+                        28652.0
+                    ],
+                    [
+                        19800.0,
+                        28652.0
+                    ],
+                    [
+                        19800.0,
+                        29852.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            8100.0,
+                            47140.0
+                        ],
+                        [
+                            5200.0,
+                            47140.0
+                        ]
+                    ],
+                    [
+                        [
+                            5200.0,
+                            47140.0
+                        ],
+                        [
+                            5200.0,
+                            31240.0
+                        ]
+                    ],
+                    [
+                        [
+                            5200.0,
+                            31240.0
+                        ],
+                        [
+                            8000.0,
+                            31240.0
+                        ]
+                    ],
+                    [
+                        [
+                            8000.0,
+                            31240.0
+                        ],
+                        [
+                            8000.0,
+                            30252.0
+                        ]
+                    ],
+                    [
+                        [
+                            8000.0,
+                            30252.0
+                        ],
+                        [
+                            11000.0,
+                            30252.0
+                        ]
+                    ],
+                    [
+                        [
+                            11000.0,
+                            30252.0
+                        ],
+                        [
+                            11000.0,
+                            29052.0
+                        ]
+                    ],
+                    [
+                        [
+                            11000.0,
+                            29052.0
+                        ],
+                        [
+                            12200.0,
+                            29052.0
+                        ]
+                    ],
+                    [
+                        [
+                            12200.0,
+                            29052.0
+                        ],
+                        [
+                            12200.0,
+                            28752.0
+                        ]
+                    ],
+                    [
+                        [
+                            12200.0,
+                            28752.0
+                        ],
+                        [
+                            15000.0,
+                            28752.0
+                        ]
+                    ],
+                    [
+                        [
+                            15000.0,
+                            28752.0
+                        ],
+                        [
+                            15000.0,
+                            28708.0
+                        ]
+                    ],
+                    [
+                        [
+                            15000.0,
+                            28708.0
+                        ],
+                        [
+                            16109.230769,
+                            28708.0
+                        ]
+                    ],
+                    [
+                        [
+                            16109.230769,
+                            28708.0
+                        ],
+                        [
+                            16109.230769,
+                            28652.0
+                        ]
+                    ],
+                    [
+                        [
+                            16109.230769,
+                            28652.0
+                        ],
+                        [
+                            19800.0,
+                            28652.0
+                        ]
+                    ],
+                    [
+                        [
+                            19800.0,
+                            28652.0
+                        ],
+                        [
+                            19800.0,
+                            29852.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "port_6",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "nozzle_droplet_generator_1",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            8100.0,
+                            47140.0
+                        ],
+                        [
+                            5200.0,
+                            47140.0
+                        ],
+                        [
+                            5200.0,
+                            31240.0
+                        ],
+                        [
+                            8000.0,
+                            31240.0
+                        ],
+                        [
+                            8000.0,
+                            30252.0
+                        ],
+                        [
+                            11000.0,
+                            30252.0
+                        ],
+                        [
+                            11000.0,
+                            29052.0
+                        ],
+                        [
+                            12200.0,
+                            29052.0
+                        ],
+                        [
+                            12200.0,
+                            28752.0
+                        ],
+                        [
+                            15000.0,
+                            28752.0
+                        ],
+                        [
+                            15000.0,
+                            28708.0
+                        ],
+                        [
+                            16109.230769,
+                            28708.0
+                        ],
+                        [
+                            16109.230769,
+                            28652.0
+                        ],
+                        [
+                            19800.0,
+                            28652.0
+                        ],
+                        [
+                            19800.0,
+                            29852.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "nozzle_droplet_generator_2",
+                    "port": "1"
+                }
+            ],
+            "name": "channel_11",
+            "id": "channel_11",
+            "source": {
+                "component": "port_7",
+                "port": "1"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 400,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    53315.384615999996,
+                    57940.0
+                ],
+                "end": [
+                    53315.384615999996,
+                    37840.0
+                ],
+                "wayPoints": [
+                    [
+                        53315.384615999996,
+                        57940.0
+                    ],
+                    [
+                        53315.384615999996,
+                        50040.0
+                    ],
+                    [
+                        54515.384615999996,
+                        50040.0
+                    ],
+                    [
+                        54515.384615999996,
+                        47768.0
+                    ],
+                    [
+                        56215.384615999996,
+                        47768.0
+                    ],
+                    [
+                        56215.384615999996,
+                        45640.0
+                    ],
+                    [
+                        57315.384615999996,
+                        45640.0
+                    ],
+                    [
+                        57315.384615999996,
+                        36640.0
+                    ],
+                    [
+                        53315.384615999996,
+                        36640.0
+                    ],
+                    [
+                        53315.384615999996,
+                        37840.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            53315.384615999996,
+                            57940.0
+                        ],
+                        [
+                            53315.384615999996,
+                            50040.0
+                        ]
+                    ],
+                    [
+                        [
+                            53315.384615999996,
+                            50040.0
+                        ],
+                        [
+                            54515.384615999996,
+                            50040.0
+                        ]
+                    ],
+                    [
+                        [
+                            54515.384615999996,
+                            50040.0
+                        ],
+                        [
+                            54515.384615999996,
+                            47768.0
+                        ]
+                    ],
+                    [
+                        [
+                            54515.384615999996,
+                            47768.0
+                        ],
+                        [
+                            56215.384615999996,
+                            47768.0
+                        ]
+                    ],
+                    [
+                        [
+                            56215.384615999996,
+                            47768.0
+                        ],
+                        [
+                            56215.384615999996,
+                            45640.0
+                        ]
+                    ],
+                    [
+                        [
+                            56215.384615999996,
+                            45640.0
+                        ],
+                        [
+                            57315.384615999996,
+                            45640.0
+                        ]
+                    ],
+                    [
+                        [
+                            57315.384615999996,
+                            45640.0
+                        ],
+                        [
+                            57315.384615999996,
+                            36640.0
+                        ]
+                    ],
+                    [
+                        [
+                            57315.384615999996,
+                            36640.0
+                        ],
+                        [
+                            53315.384615999996,
+                            36640.0
+                        ]
+                    ],
+                    [
+                        [
+                            53315.384615999996,
+                            36640.0
+                        ],
+                        [
+                            53315.384615999996,
+                            37840.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "0",
+            "paths": [
+                {
+                    "source": {
+                        "component": "port_7",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "nozzle_droplet_generator_2",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            53315.384615999996,
+                            57940.0
+                        ],
+                        [
+                            53315.384615999996,
+                            50040.0
+                        ],
+                        [
+                            54515.384615999996,
+                            50040.0
+                        ],
+                        [
+                            54515.384615999996,
+                            47768.0
+                        ],
+                        [
+                            56215.384615999996,
+                            47768.0
+                        ],
+                        [
+                            56215.384615999996,
+                            45640.0
+                        ],
+                        [
+                            57315.384615999996,
+                            45640.0
+                        ],
+                        [
+                            57315.384615999996,
+                            36640.0
+                        ],
+                        [
+                            53315.384615999996,
+                            36640.0
+                        ],
+                        [
+                            53315.384615999996,
+                            37840.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "valve_0",
+                    "port": "1"
+                }
+            ],
+            "name": "Ctrlchannel_0",
+            "id": "Ctrlchannel_0",
+            "source": {
+                "component": "Cport_0",
+                "port": "1"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 400,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    32386.153846,
+                    17548.0
+                ],
+                "end": [
+                    32386.153846,
+                    24508.0
+                ],
+                "wayPoints": [
+                    [
+                        32386.153846,
+                        17548.0
+                    ],
+                    [
+                        32386.153846,
+                        24508.0
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            32386.153846,
+                            17548.0
+                        ],
+                        [
+                            32386.153846,
+                            24508.0
+                        ]
+                    ]
+                ]
+            },
+            "layer": "1",
+            "paths": [
+                {
+                    "source": {
+                        "component": "Cport_0",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "valve_0",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            32386.153846,
+                            17548.0
+                        ],
+                        [
+                            32386.153846,
+                            24508.0
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        },
+        {
+            "sinks": [
+                {
+                    "component": "valve_1",
+                    "port": "1"
+                }
+            ],
+            "name": "Ctrlchannel_1",
+            "id": "Ctrlchannel_1",
+            "source": {
+                "component": "Cport_1",
+                "port": "1"
+            },
+            "params": {
+                "connectionSpacing": 1000,
+                "channelWidth": 400,
+                "width": 400,
+                "crossSection": 1,
+                "start": [
+                    26856.153846,
+                    34140.0
+                ],
+                "end": [
+                    25256.153846,
+                    25670.31670765292
+                ],
+                "wayPoints": [
+                    [
+                        26856.153846,
+                        34140.0
+                    ],
+                    [
+                        26856.153846,
+                        25670.31670765292
+                    ],
+                    [
+                        25256.153846,
+                        25670.31670765292
+                    ]
+                ],
+                "segments": [
+                    [
+                        [
+                            26856.153846,
+                            34140.0
+                        ],
+                        [
+                            26856.153846,
+                            25670.31670765292
+                        ]
+                    ],
+                    [
+                        [
+                            26856.153846,
+                            25670.31670765292
+                        ],
+                        [
+                            25256.153846,
+                            25670.31670765292
+                        ]
+                    ]
+                ]
+            },
+            "layer": "1",
+            "paths": [
+                {
+                    "source": {
+                        "component": "Cport_1",
+                        "port": "1"
+                    },
+                    "sink": {
+                        "component": "valve_1",
+                        "port": "1"
+                    },
+                    "wayPoints": [
+                        [
+                            26856.153846,
+                            34140.0
+                        ],
+                        [
+                            26856.153846,
+                            25670.31670765292
+                        ],
+                        [
+                            25256.153846,
+                            25670.31670765292
+                        ]
+                    ]
+                }
+            ],
+            "entity": "CHANNEL"
+        }
+    ],
+    "params": {
+        "x-span": 70915.384616,
+        "y-span": 63640.0,
+        "length": 70915.384616
+    },
+    "layers": [
+        {
+            "name": "FLOW_0",
+            "id": "0",
+            "type": "FLOW",
+            "params": {},
+            "group": "0"
+        },
+        {
+            "name": "CONTROL_0",
+            "id": "1",
+            "type": "CONTROL",
+            "params": {},
+            "group": "0"
+        }
+    ],
+    "features": [],
+    "version": "1.2",
+    "valves": [
+        {
+            "componentid": "valve_0",
+            "connectionid": "channel_7",
+            "type": "NORMALLY_OPEN"
+        },
+        {
+            "componentid": "valve_1",
+            "connectionid": "channel_6",
+            "type": "NORMALLY_OPEN"
+        }
+    ],
+    "isPnR": true,
+    "layoutConstraints": [],
+    "position_reference": "center",
+    "IsPlacedAndRouted": true
+}
