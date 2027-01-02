@@ -77,7 +77,7 @@ Focused re-run suite: **`Literature_Benchmarks/`** (literature devices 1–3), *
 poetry run ./sh_scripts/run_all_Quick_Test.sh
 ```
 
-Results: `Results/Quick_Test/<Category>/<Stem>/` (`*_PR.json` only; fluigi polish off). Not part of `run_all_Quick_Examples.sh`.
+Results: `Results/Quick_Test/<Category>/<Stem>/` (`*_PR.json` only; fluigi polish off). Not part of `run_all_Quick_Examples.sh`. The stored `Quick_Test` and `Quick_Examples` layouts were placed on 2027-01-01 with `TREE_PLACE_REFINE=1` (14/14 and 27/27 ok).
 
 ### Results/
 
